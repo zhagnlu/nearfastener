@@ -8,7 +8,14 @@
         "hex",
         "countersunk",
         "pan",
-        "cylindrical"
+        "cylindrical",
+        "large-round",
+        "raised-countersunk",
+        "t-head",
+        "hammer-head",
+        "eye",
+        "twelve-point",
+        "button"
       ]
     },
     {
@@ -19,7 +26,8 @@
         "hex-socket",
         "phillips",
         "slotted",
-        "hexalobular"
+        "hexalobular",
+        "external-twelve-point"
       ]
     }
   ],
@@ -412,6 +420,41 @@
       "parentId": "washers",
       "aliases": [],
       "imageKind": "generated"
+    },
+    {
+      "id": "raised-countersunk-screws",
+      "title": "Raised Countersunk Screws",
+      "description": "Conical seating with a slightly domed top; the head remains above the surface.",
+      "kind": "head-style",
+      "navigationGroup": "head-style",
+      "aliases": [
+        "半沉头螺钉",
+        "半沉头螺栓",
+        "丸皿ねじ",
+        "oval head screws"
+      ],
+      "image": "/assets/products/head-style-expansion/raised-countersunk-screw-v1.jpg",
+      "path": "/products/raised-countersunk-screws",
+      "parentId": "screws",
+      "status": "published"
+    },
+    {
+      "id": "hexalobular-screws",
+      "title": "Hexalobular Screws",
+      "description": "Six-lobe socket screws in pan and countersunk head styles.",
+      "kind": "drive-type",
+      "navigationGroup": "drive-type",
+      "aliases": [
+        "梅花螺钉",
+        "梅花螺丝",
+        "内梅花",
+        "Torx",
+        "six-lobe socket screws"
+      ],
+      "image": "/assets/products/head-style-expansion/hexalobular-pan-head-screw-v1.jpg",
+      "path": "/products/hexalobular-screws",
+      "parentId": "screws",
+      "status": "published"
     }
   ],
   "products": [
@@ -801,7 +844,7 @@
       "id": "socket-button-screw",
       "path": "/product/socket-button-screw",
       "title": "Socket Button Head Screws",
-      "description": "Internal hexagon drive for machine assembly; choose the head profile to suit clearance and seating requirements.",
+      "description": "Button head with an internal hexagon socket. Confirm the profile on your drawing; pan and button heads are not interchangeable.",
       "standard": "Drawing / specification",
       "image": "/assets/products/screw-families/socket-button-screw-photo.jpg",
       "status": "published",
@@ -809,12 +852,27 @@
       "categoryIds": [
         "hex-socket-screws"
       ],
-      "attributes": {},
+      "attributes": {
+        "headStyle": [
+          "button"
+        ],
+        "driveType": [
+          "hex-socket"
+        ]
+      },
       "detail": {
         "specifications": [
           [
             "Product family",
             "Socket Button Head Screws"
+          ],
+          [
+            "Head style",
+            "Button head"
+          ],
+          [
+            "Drive type",
+            "Hexagon socket"
           ],
           [
             "Dimensions and tolerances",
@@ -833,6 +891,10 @@
           {
             "title": "Ordering information",
             "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "Button head with an internal hexagon socket. Confirm the profile on your drawing; pan and button heads are not interchangeable."
           }
         ],
         "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
@@ -1991,6 +2053,475 @@
           {
             "title": "Ordering information",
             "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "large-round-head-bolt",
+      "path": "/product/large-round-head-bolt",
+      "title": "Large Round Head Bolts",
+      "description": "Wide round heads for broad bearing surfaces. Specify the neck geometry and anti-rotation arrangement on your drawing.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/head-style-expansion/large-round-head-bolt-v1.jpg",
+      "status": "published",
+      "primaryCategoryId": "special-bolts",
+      "categoryIds": [
+        "special-bolts"
+      ],
+      "attributes": {
+        "headStyle": [
+          "large-round"
+        ]
+      },
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Large Round Head Bolts"
+          ],
+          [
+            "Head style",
+            "Wide round head"
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "Wide round heads for broad bearing surfaces. Specify the neck geometry and anti-rotation arrangement on your drawing."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "raised-countersunk-screw",
+      "path": "/product/raised-countersunk-screw",
+      "title": "Raised Countersunk Screws",
+      "description": "Conical seating with a slightly domed top. Confirm the countersink, head projection and drive; this head does not sit fully flush.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/head-style-expansion/raised-countersunk-screw-v1.jpg",
+      "status": "published",
+      "primaryCategoryId": "machine-screws",
+      "categoryIds": [
+        "machine-screws",
+        "raised-countersunk-screws",
+        "hex-socket-screws"
+      ],
+      "attributes": {
+        "headStyle": [
+          "raised-countersunk"
+        ],
+        "driveType": [
+          "hex-socket"
+        ]
+      },
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Raised Countersunk Screws"
+          ],
+          [
+            "Head style",
+            "Raised countersunk head"
+          ],
+          [
+            "Drive type",
+            "Hexagon socket"
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "Conical seating with a slightly domed top. Confirm the countersink, head projection and drive; this head does not sit fully flush."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "t-head-bolt",
+      "path": "/product/t-head-bolt",
+      "title": "T-Head Bolts",
+      "description": "A broad rectangular head locates in a matching T-slot. Specify slot width, undercut dimensions and neck clearance.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/head-style-expansion/t-head-bolt-v1.jpg",
+      "status": "published",
+      "primaryCategoryId": "special-bolts",
+      "categoryIds": [
+        "special-bolts"
+      ],
+      "attributes": {
+        "headStyle": [
+          "t-head"
+        ]
+      },
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "T-Head Bolts"
+          ],
+          [
+            "Head style",
+            "Rectangular T-head"
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "A broad rectangular head locates in a matching T-slot. Specify slot width, undercut dimensions and neck clearance."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "hammer-head-bolt",
+      "path": "/product/hammer-head-bolt",
+      "title": "Hammer Head Bolts",
+      "description": "An elongated head for insert-and-turn slot connections. Confirm the slot opening, rotation clearance and final bearing contact.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/head-style-expansion/hammer-head-bolt-v1.jpg",
+      "status": "published",
+      "primaryCategoryId": "special-bolts",
+      "categoryIds": [
+        "special-bolts"
+      ],
+      "attributes": {
+        "headStyle": [
+          "hammer-head"
+        ]
+      },
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Hammer Head Bolts"
+          ],
+          [
+            "Head style",
+            "Elongated hammer head"
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "An elongated head for insert-and-turn slot connections. Confirm the slot opening, rotation clearance and final bearing contact."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "swing-bolt",
+      "path": "/product/swing-bolt",
+      "title": "Swing Bolts",
+      "description": "A flat eye head with a transverse hole for pivoting connections. Specify pin diameter, eye thickness and movement clearance.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/head-style-expansion/swing-bolt-v1.jpg",
+      "status": "published",
+      "primaryCategoryId": "special-bolts",
+      "categoryIds": [
+        "special-bolts"
+      ],
+      "attributes": {
+        "headStyle": [
+          "eye"
+        ]
+      },
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Swing Bolts"
+          ],
+          [
+            "Head style",
+            "Flat eye with through-hole"
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "A flat eye head with a transverse hole for pivoting connections. Specify pin diameter, eye thickness and movement clearance."
+          },
+          {
+            "title": "Ordering information",
+            "text": "Swing bolts are hinge fasteners, not lifting eye bolts. Lifting use requires a separately specified and rated product."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "hexalobular-pan-head-screw",
+      "path": "/product/hexalobular-pan-head-screw",
+      "title": "Hexalobular Pan Head Screws",
+      "description": "Pan head machine screws with a six-lobe internal drive. Confirm driver size, head clearance and thread engagement.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/head-style-expansion/hexalobular-pan-head-screw-v1.jpg",
+      "status": "published",
+      "primaryCategoryId": "machine-screws",
+      "categoryIds": [
+        "machine-screws",
+        "hexalobular-screws"
+      ],
+      "attributes": {
+        "headStyle": [
+          "pan"
+        ],
+        "driveType": [
+          "hexalobular"
+        ]
+      },
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Hexalobular Pan Head Screws"
+          ],
+          [
+            "Head style",
+            "Pan head"
+          ],
+          [
+            "Drive type",
+            "Hexalobular (six-lobe) socket"
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "Pan head machine screws with a six-lobe internal drive. Confirm driver size, head clearance and thread engagement."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "hexalobular-countersunk-screw",
+      "path": "/product/hexalobular-countersunk-screw",
+      "title": "Hexalobular Countersunk Screws",
+      "description": "Flat countersunk heads with a six-lobe internal drive. Match the countersink and driver to the screw before assembly.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/head-style-expansion/hexalobular-countersunk-screw-v1.jpg",
+      "status": "published",
+      "primaryCategoryId": "machine-screws",
+      "categoryIds": [
+        "machine-screws",
+        "hexalobular-screws",
+        "countersunk-screws"
+      ],
+      "attributes": {
+        "headStyle": [
+          "countersunk"
+        ],
+        "driveType": [
+          "hexalobular"
+        ]
+      },
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Hexalobular Countersunk Screws"
+          ],
+          [
+            "Head style",
+            "Flat countersunk head"
+          ],
+          [
+            "Drive type",
+            "Hexalobular (six-lobe) socket"
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "Flat countersunk heads with a six-lobe internal drive. Match the countersink and driver to the screw before assembly."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "twelve-point-bolt",
+      "path": "/product/twelve-point-bolt",
+      "title": "Twelve-Point Head Bolts",
+      "description": "External twelve-point heads for matching sockets. Confirm head profile, flange dimensions and tool access on your drawing.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/head-style-expansion/twelve-point-bolt-v1.jpg",
+      "status": "published",
+      "primaryCategoryId": "special-bolts",
+      "categoryIds": [
+        "special-bolts"
+      ],
+      "attributes": {
+        "headStyle": [
+          "twelve-point"
+        ],
+        "driveType": [
+          "external-twelve-point"
+        ]
+      },
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Twelve-Point Head Bolts"
+          ],
+          [
+            "Head style",
+            "External twelve-point head"
+          ],
+          [
+            "Drive type",
+            "External twelve-point head"
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          },
+          {
+            "title": "Assembly notes",
+            "text": "External twelve-point heads for matching sockets. Confirm head profile, flange dimensions and tool access on your drawing."
           }
         ],
         "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."

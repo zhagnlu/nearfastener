@@ -1,0 +1,130 @@
+{
+  "created": "2026-11-27",
+  "tool": "built-in image_gen",
+  "kind": "AI appearance illustrations, not factory photographs or dimensional drawings",
+  "referenceStyle": "Existing site catalog: silver steel on warm beige tabletop, blurred warm workshop, soft window light.",
+  "images": [
+    {
+      "productId": "large-round-head-bolt",
+      "path": "/assets/products/head-style-expansion/large-round-head-bolt-v1.jpg",
+      "sourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-42c1fd55-1836-44a5-b5bd-60ed44444294.png",
+      "prompt": "Use case: product-mockup. Asset type: one individual fastener catalog image for an existing industrial website. Landscape 3:2, photorealistic silver steel product on a warm beige lightly textured tabletop, softly blurred warm neutral workshop background, soft window light from upper left. Product fills 65 percent of frame, centered, complete shape visible with ample margins, macro three-quarter angle showing the head geometry clearly and shaft extending diagonally back. No packaging, text, letters, dimensions, logos, watermarks, tools or extra parts. This is an appearance illustration, not a certified dimensional drawing. Subject: one large round mushroom head bolt with a wide smooth shallow domed circular head, completely plain unbroken top without any slot or socket, circular bearing underside and a ROUND smooth neck directly below the head continuing into a threaded shank. The head is much wider than the shaft. No square neck, no hex head, no flange-step head; clearly distinguish this from a carriage bolt.",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "siteDimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "visualReview": "Reviewed individual output for head silhouette, drive or eye geometry, separation from adjacent product families, complete framing and consistency with existing catalog style; appearance reference only."
+    },
+    {
+      "productId": "raised-countersunk-screw",
+      "path": "/assets/products/head-style-expansion/raised-countersunk-screw-v1.jpg",
+      "sourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-be31e9bc-4b1f-4c43-8580-97bf66108c77.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied individual raised countersunk machine screw image. Change ONLY the screw's internal drive recess from Phillips cross to a clean regular internal hexagon socket with six straight sides. Keep the warm beige tabletop, blurred workshop, lighting, camera, full shaft, fine machine threads, blunt end, silver steel and head outer geometry unchanged. Preserve the raised countersunk head: conical underside and slightly domed top, not a flat countersunk head. No cross recess or star recess, text, watermark or tools. Maintain landscape 3:2.",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "siteDimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "draftSourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-3ab69567-36c5-4c63-886f-ecb24022bbb9.png",
+      "generationPrompt": "Use case: product-mockup. Asset type: one individual fastener catalog image for an existing industrial website. Landscape 3:2, photorealistic silver steel product on a warm beige lightly textured tabletop, softly blurred warm neutral workshop background, soft window light from upper left. Product fills 65 percent of frame, centered, complete shape visible with ample margins, macro three-quarter angle showing the head geometry clearly and shaft extending diagonally back. No packaging, text, letters, dimensions, logos, watermarks, tools or extra parts. This is an appearance illustration, not a certified dimensional drawing. Subject: one raised countersunk (oval head) machine screw with a clear Phillips cross recess. The head has a conical tapered countersunk underside and a slightly raised shallow domed top, both geometries visible in the same three-quarter side view. A full machine-threaded blunt-ended shaft extends from the narrow base of the conical underside. Not a flat countersunk head, not an ordinary pan head.",
+      "visualReview": "Reviewed individual output for head silhouette, drive or eye geometry, separation from adjacent product families, complete framing and consistency with existing catalog style; appearance reference only."
+    },
+    {
+      "productId": "t-head-bolt",
+      "path": "/assets/products/head-style-expansion/t-head-bolt-v1.jpg",
+      "sourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-d301c00e-266b-4439-995f-c181c68a1d23.png",
+      "prompt": "Use case: product-mockup. Asset type: one individual fastener catalog image for an existing industrial website. Landscape 3:2, photorealistic silver steel product on a warm beige lightly textured tabletop, softly blurred warm neutral workshop background, soft window light from upper left. Product fills 65 percent of frame, centered, complete shape visible with ample margins, macro three-quarter angle showing the head geometry clearly and shaft extending diagonally back. No packaging, text, letters, dimensions, logos, watermarks, tools or extra parts. This is an appearance illustration, not a certified dimensional drawing. Subject: one T-head T-slot bolt for machine table clamping. Head is a broad flat rectangular block with parallel straight sides, distinctly wider than it is thick; a ROUND shaft joins the CENTER of its broad underside at a perfect right angle, forming a clear letter-T shape in side profile. A short smooth round neck transitions into a uniform machine-threaded shank. Show the flat rectangular head and central perpendicular shaft clearly; no hexagon, no recess, no separate nuts, no bent shank.",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "siteDimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "visualReview": "Reviewed individual output for head silhouette, drive or eye geometry, separation from adjacent product families, complete framing and consistency with existing catalog style; appearance reference only."
+    },
+    {
+      "productId": "hammer-head-bolt",
+      "path": "/assets/products/head-style-expansion/hammer-head-bolt-v1.jpg",
+      "sourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-cdb6c78f-a86a-4736-81cd-2dc5c2ae1be6.png",
+      "prompt": "Use case: product-mockup. Asset type: one individual fastener catalog image for an existing industrial website. Landscape 3:2, photorealistic silver steel product on a warm beige lightly textured tabletop, softly blurred warm neutral workshop background, soft window light from upper left. Product fills 65 percent of frame, centered, complete shape visible with ample margins, macro three-quarter angle showing the head geometry clearly and shaft extending diagonally back. No packaging, text, letters, dimensions, logos, watermarks, tools or extra parts. This is an appearance illustration, not a certified dimensional drawing. Subject: one hammer-head quick-insert slot bolt. Head is a slim elongated rectangular oblong crossbar with gently beveled ends; it is narrow enough to insert into a slot, and is visibly much narrower in its short dimension than a conventional broad T-slot bolt head. One round machine-threaded shaft attaches at the center of the head's underside, perpendicular to the flat crossbar. The elongated head lies transverse to the shaft like a hammer head. Show elongated head and perpendicular shaft clearly. No actual hammer, no curved hooks, no hexagon or square head, no socket, no nuts.",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "siteDimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "visualReview": "Reviewed individual output for head silhouette, drive or eye geometry, separation from adjacent product families, complete framing and consistency with existing catalog style; appearance reference only."
+    },
+    {
+      "productId": "swing-bolt",
+      "path": "/assets/products/head-style-expansion/swing-bolt-v1.jpg",
+      "sourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-3b13ba85-2c2a-4d61-90f0-58e38cb71792.png",
+      "prompt": "Use case: product-mockup. Asset type: one individual fastener catalog image for an existing industrial website. Landscape 3:2, photorealistic silver steel product on a warm beige lightly textured tabletop, softly blurred warm neutral workshop background, soft window light from upper left. Product fills 65 percent of frame, centered, complete shape visible with ample margins, macro three-quarter angle showing the head geometry clearly and shaft extending diagonally back. No packaging, text, letters, dimensions, logos, watermarks, tools or extra parts. This is an appearance illustration, not a certified dimensional drawing. Subject: one solid machined swing bolt, also known as an eye-end hinge bolt: a flattened round disk-shaped eye head, shaped like a thick circular lug with flat parallel side faces and one centered smooth cylindrical through-hole. The threaded round shank extends radially from the edge of the round eye head, with a short smooth round neck, same continuous piece of metal. Show the large through-hole clearly, camera looking obliquely through it. This is a flat pierced hinge lug NOT a toroidal lifting eye ring. No lifting shoulder or flange, no hex head, no nuts or actual hinge.",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "siteDimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "visualReview": "Reviewed individual output for head silhouette, drive or eye geometry, separation from adjacent product families, complete framing and consistency with existing catalog style; appearance reference only."
+    },
+    {
+      "productId": "hexalobular-pan-head-screw",
+      "path": "/assets/products/head-style-expansion/hexalobular-pan-head-screw-v1.jpg",
+      "sourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-1395c28b-815f-42bb-ad3a-10940615a92e.png",
+      "prompt": "Use case: product-mockup. Asset type: one individual fastener catalog image for an existing industrial website. Landscape 3:2, photorealistic silver steel product on a warm beige lightly textured tabletop, softly blurred warm neutral workshop background, soft window light from upper left. Product fills 65 percent of frame, centered, complete shape visible with ample margins, macro three-quarter angle showing the head geometry clearly and shaft extending diagonally back. No packaging, text, letters, dimensions, logos, watermarks, tools or extra parts. This is an appearance illustration, not a certified dimensional drawing. Subject: one pan head machine screw with a clearly visible INTERNAL SIX-LOBE STAR (hexalobular/Torx) recess. Exactly six smooth rounded lobes, not a hexagon and not a Phillips cross and not twelve points. Pan head has a flat bearing underside, low cylindrical circular side wall and gently rounded top, normal pan head diameter. Full uniform machine thread ends bluntly. Camera faces the head sufficiently to make the six-lobed drive unmistakable.",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "siteDimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "visualReview": "Reviewed individual output for head silhouette, drive or eye geometry, separation from adjacent product families, complete framing and consistency with existing catalog style; appearance reference only."
+    },
+    {
+      "productId": "hexalobular-countersunk-screw",
+      "path": "/assets/products/head-style-expansion/hexalobular-countersunk-screw-v1.jpg",
+      "sourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-de4bfcb6-b510-4d53-b5ec-017efb4cdabd.png",
+      "prompt": "Use case: product-mockup. Asset type: one individual fastener catalog image for an existing industrial website. Landscape 3:2, photorealistic silver steel product on a warm beige lightly textured tabletop, softly blurred warm neutral workshop background, soft window light from upper left. Product fills 65 percent of frame, centered, complete shape visible with ample margins, macro three-quarter angle showing the head geometry clearly and shaft extending diagonally back. No packaging, text, letters, dimensions, logos, watermarks, tools or extra parts. This is an appearance illustration, not a certified dimensional drawing. Subject: one flat countersunk head machine screw with a clearly visible INTERNAL SIX-LOBE STAR (hexalobular/Torx) recess. Exactly six smooth rounded lobes, not a hexagon, not a Phillips cross, and not twelve points. Wide flat circular top face, conical tapered underside narrowing into the fully machine-threaded blunt-ended shaft. Camera shows both flat circular top with six-lobed recess and conical countersunk underside. Top is flat, not domed or raised.",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "siteDimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "visualReview": "Reviewed individual output for head silhouette, drive or eye geometry, separation from adjacent product families, complete framing and consistency with existing catalog style; appearance reference only."
+    },
+    {
+      "productId": "twelve-point-bolt",
+      "path": "/assets/products/head-style-expansion/twelve-point-bolt-v1.jpg",
+      "sourcePng": "/Users/zhanglu/.codex/generated_images/01a17734-d442-7010-9c4d-062d24feec79/exec-c8a6c165-cacc-4d1e-9eab-cf56d53b61e7.png",
+      "prompt": "Use case: product-mockup. Asset type: one individual fastener catalog image for an existing industrial website. Landscape 3:2, photorealistic silver steel product on a warm beige lightly textured tabletop, softly blurred warm neutral workshop background, soft window light from upper left. Product fills 65 percent of frame, centered, complete shape visible with ample margins, macro three-quarter angle showing the head geometry clearly and shaft extending diagonally back. No packaging, text, letters, dimensions, logos, watermarks, tools or extra parts. This is an appearance illustration, not a certified dimensional drawing. Subject: one external twelve-point head flange bolt: precisely TWELVE external evenly spaced wrenching points around the head (a double-hex external profile), solid flat head top with NO internal recess or hole, circular integral flange immediately beneath head, machine-threaded round shaft. Use oblique near-head-on view so entire twelve-point outline is visible and countable, shaft recedes diagonally away. It must be an EXTERNAL twelve-point socket-wrench head, not an external six-sided hexagon, not an internal star drive, and not a gear with many teeth.",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "siteDimensions": {
+        "width": 1200,
+        "height": 800
+      },
+      "visualReview": "Reviewed individual output for head silhouette, drive or eye geometry, separation from adjacent product families, complete framing and consistency with existing catalog style; appearance reference only."
+    }
+  ]
+}

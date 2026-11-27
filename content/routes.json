@@ -341,7 +341,7 @@
   },
   "/product/socket-button-screw": {
     "title": "Socket Button Head Screws | Near Fastener",
-    "description": "Internal hexagon drive for machine assembly; choose the head profile to suit clearance and seating requirements.",
+    "description": "Button head with an internal hexagon socket. Confirm the profile on your drawing; pan and button heads are not interchangeable.",
     "file": "product/socket-button-screw.html",
     "catalogGenerated": true
   },
@@ -607,6 +607,66 @@
     "title": "Structural Flat Washers | Near Fastener",
     "description": "Thick flat washers for structural assemblies; confirm dimensions, hardness and assembly specification.",
     "file": "product/structural-washer.html",
+    "catalogGenerated": true
+  },
+  "/products/raised-countersunk-screws": {
+    "title": "Raised Countersunk Screws | Near Fastener",
+    "description": "Conical seating with a slightly domed top; the head remains above the surface.",
+    "file": "products/raised-countersunk-screws.html",
+    "catalogGenerated": true
+  },
+  "/products/hexalobular-screws": {
+    "title": "Hexalobular Screws | Near Fastener",
+    "description": "Six-lobe socket screws in pan and countersunk head styles.",
+    "file": "products/hexalobular-screws.html",
+    "catalogGenerated": true
+  },
+  "/product/large-round-head-bolt": {
+    "title": "Large Round Head Bolts | Near Fastener",
+    "description": "Wide round heads for broad bearing surfaces. Specify the neck geometry and anti-rotation arrangement on your drawing.",
+    "file": "product/large-round-head-bolt.html",
+    "catalogGenerated": true
+  },
+  "/product/raised-countersunk-screw": {
+    "title": "Raised Countersunk Screws | Near Fastener",
+    "description": "Conical seating with a slightly domed top. Confirm the countersink, head projection and drive; this head does not sit fully flush.",
+    "file": "product/raised-countersunk-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/t-head-bolt": {
+    "title": "T-Head Bolts | Near Fastener",
+    "description": "A broad rectangular head locates in a matching T-slot. Specify slot width, undercut dimensions and neck clearance.",
+    "file": "product/t-head-bolt.html",
+    "catalogGenerated": true
+  },
+  "/product/hammer-head-bolt": {
+    "title": "Hammer Head Bolts | Near Fastener",
+    "description": "An elongated head for insert-and-turn slot connections. Confirm the slot opening, rotation clearance and final bearing contact.",
+    "file": "product/hammer-head-bolt.html",
+    "catalogGenerated": true
+  },
+  "/product/swing-bolt": {
+    "title": "Swing Bolts | Near Fastener",
+    "description": "A flat eye head with a transverse hole for pivoting connections. Specify pin diameter, eye thickness and movement clearance.",
+    "file": "product/swing-bolt.html",
+    "catalogGenerated": true
+  },
+  "/product/hexalobular-pan-head-screw": {
+    "title": "Hexalobular Pan Head Screws | Near Fastener",
+    "description": "Pan head machine screws with a six-lobe internal drive. Confirm driver size, head clearance and thread engagement.",
+    "file": "product/hexalobular-pan-head-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/hexalobular-countersunk-screw": {
+    "title": "Hexalobular Countersunk Screws | Near Fastener",
+    "description": "Flat countersunk heads with a six-lobe internal drive. Match the countersink and driver to the screw before assembly.",
+    "file": "product/hexalobular-countersunk-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/twelve-point-bolt": {
+    "title": "Twelve-Point Head Bolts | Near Fastener",
+    "description": "External twelve-point heads for matching sockets. Confirm head profile, flange dimensions and tool access on your drawing.",
+    "file": "product/twelve-point-bolt.html",
     "catalogGenerated": true
   }
 }
