@@ -4,7 +4,7 @@ import site from '../content/site.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { localizedPath, resolvePageRequest, renderFragments } from '../scripts/localization.mjs';
+import { localizedPath, resolvePageRequest, renderFragments, escapeHtml } from '../scripts/localization.mjs';
 import test from 'node:test';
 import { languages, root, readCatalog } from '../scripts/build-locales.mjs';
 
@@ -49,7 +49,9 @@ test('every route has nine complete HTML pages without runtime translation packs
     for (const [path, page] of Object.entries(routes)) {
       const html = await readFile(join(root, 'static-site', localizedPath(path, code), 'index.html'), 'utf8');
       assert.ok(html.includes(`<html lang="${code}" dir="${code === 'ar' ? 'rtl' : 'ltr'}">`));
-      assert.ok(html.includes(pageSeo(path, page, catalog, site, routes, code).title.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')));
+      const seo = pageSeo(path, page, catalog, site, routes, code);
+      assert.ok(html.includes(`<title>${escapeHtml(seo.title)}</title>`));
+      assert.ok(html.includes(`<meta name="description" content="${escapeHtml(seo.description)}">`));
       assert.ok(!html.includes('i18n.js') && !html.includes('/locales/'));
       const links = [...html.matchAll(/data-language="([^"]+)"/g)];
       assert.equal(links.length, languages.length, `${code} ${path}`);
