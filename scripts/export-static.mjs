@@ -89,7 +89,23 @@ for (const route of Object.keys(routes)) {
   const file = join(out, route.slice(1), 'index.html');
   const target = relative(dirname(file), join(out, localizedPath(route, 'en'), 'index.html'));
   await mkdir(dirname(file), { recursive: true });
-  await writeFile(file, `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${target}"><title>Redirect</title></head><body><a href="${target}">Continue</a><script>const q=new URLSearchParams(location.search);const codes=${JSON.stringify(languages)};const code=codes.find(c=>c.toLowerCase()===q.get('lang')?.toLowerCase())||'en';q.delete('lang');const paths=${JSON.stringify(Object.fromEntries(languages.map(code => [code, relative(dirname(file), join(out, localizedPath(route, code), 'index.html'))])))};location.replace(paths[code]+(q.size?'?'+q:'')+location.hash);</script></body></html>`);
+  const paths = Object.fromEntries(languages.map(code => [
+    code.toLowerCase(), relative(dirname(file), join(out, localizedPath(route, code), 'index.html')),
+  ]));
+  // Redirect before the first paint. Keep the refresh fallback for script-free browsers.
+  await writeFile(file, `<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = ${JSON.stringify(paths)};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=${target}"></noscript>
+</head><body></body></html>`);
 }
 await writeFile(join(out, '404.html'), '<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title><h1>404</h1>');
 console.log(`Exported ${Object.keys(routes).length * languages.length} language pages to ${out}`);

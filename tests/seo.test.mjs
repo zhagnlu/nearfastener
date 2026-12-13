@@ -171,3 +171,28 @@ test('language SEO localizes visible fields without translating schema vocabular
     assert.equal(graph.find(item => item['@type'] === 'BreadcrumbList').itemListElement.at(-1).item, seo.canonical);
   }
 });
+
+test('legacy entries redirect before painting any text and preserve language, query and fragment', async () => {
+  const { runInNewContext } = await import('node:vm');
+  for (const route of Object.keys(routes)) {
+    const base = route === '/' ? '/' : route + '/';
+    const html = await readFile(new URL('../static-site' + base + 'index.html', import.meta.url), 'utf8');
+    assert.match(html, /<body>\s*<\/body>/);
+    assert.doesNotMatch(html, /Continue/i);
+    const fallback = html.match(/<noscript><meta http-equiv="refresh" content="0;url=([^"]+)">/)[1];
+    const url = new URL(base, settings.url);
+    assert.equal(new URL(fallback, url).pathname, '/en' + base + 'index.html');
+    const script = html.match(/<head>[^]*?<script>([^]*?)<\/script>[^]*?<\/head>/)[1];
+    for (const [protocol, search, expected] of [
+      ['https:', '', '/en' + base],
+      ['https:', '?lang=zh-CN&product_id=bolt', '/zh-cn' + base + '?product_id=bolt'],
+      ['https:', '?lang=constructor', '/en' + base],
+      ['file:', '?lang=fr', '/fr' + base + 'index.html'],
+    ]) {
+      let target;
+      const location = { protocol, search, hash: '#spec', replace(value) { target = value; } };
+      runInNewContext(script, { location, URLSearchParams });
+      assert.equal(new URL(target, url).href, settings.url + expected + '#spec');
+    }
+  }
+});
