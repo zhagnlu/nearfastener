@@ -1,1 +1,13 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=../en/rfq/index.html"><title>Redirect</title></head><body><a href="../en/rfq/index.html">Continue</a><script>const q=new URLSearchParams(location.search);const codes=["en","zh-CN","es","fr","de","pt","ru","ar","ja"];const code=codes.find(c=>c.toLowerCase()===q.get('lang')?.toLowerCase())||'en';q.delete('lang');const paths={"en":"../en/rfq/index.html","zh-CN":"../zh-cn/rfq/index.html","es":"../es/rfq/index.html","fr":"../fr/rfq/index.html","de":"../de/rfq/index.html","pt":"../pt/rfq/index.html","ru":"../ru/rfq/index.html","ar":"../ar/rfq/index.html","ja":"../ja/rfq/index.html"};location.replace(paths[code]+(q.size?'?'+q:'')+location.hash);</script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = {"en":"../en/rfq/index.html","zh-cn":"../zh-cn/rfq/index.html","es":"../es/rfq/index.html","fr":"../fr/rfq/index.html","de":"../de/rfq/index.html","pt":"../pt/rfq/index.html","ru":"../ru/rfq/index.html","ar":"../ar/rfq/index.html","ja":"../ja/rfq/index.html"};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=../en/rfq/index.html"></noscript>
+</head><body></body></html>

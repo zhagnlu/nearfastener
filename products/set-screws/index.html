@@ -1,1 +1,13 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=../../en/products/set-screws/index.html"><title>Redirect</title></head><body><a href="../../en/products/set-screws/index.html">Continue</a><script>const q=new URLSearchParams(location.search);const codes=["en","zh-CN","es","fr","de","pt","ru","ar","ja"];const code=codes.find(c=>c.toLowerCase()===q.get('lang')?.toLowerCase())||'en';q.delete('lang');const paths={"en":"../../en/products/set-screws/index.html","zh-CN":"../../zh-cn/products/set-screws/index.html","es":"../../es/products/set-screws/index.html","fr":"../../fr/products/set-screws/index.html","de":"../../de/products/set-screws/index.html","pt":"../../pt/products/set-screws/index.html","ru":"../../ru/products/set-screws/index.html","ar":"../../ar/products/set-screws/index.html","ja":"../../ja/products/set-screws/index.html"};location.replace(paths[code]+(q.size?'?'+q:'')+location.hash);</script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = {"en":"../../en/products/set-screws/index.html","zh-cn":"../../zh-cn/products/set-screws/index.html","es":"../../es/products/set-screws/index.html","fr":"../../fr/products/set-screws/index.html","de":"../../de/products/set-screws/index.html","pt":"../../pt/products/set-screws/index.html","ru":"../../ru/products/set-screws/index.html","ar":"../../ar/products/set-screws/index.html","ja":"../../ja/products/set-screws/index.html"};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=../../en/products/set-screws/index.html"></noscript>
+</head><body></body></html>

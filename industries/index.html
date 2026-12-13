@@ -1,1 +1,13 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=../en/industries/index.html"><title>Redirect</title></head><body><a href="../en/industries/index.html">Continue</a><script>const q=new URLSearchParams(location.search);const codes=["en","zh-CN","es","fr","de","pt","ru","ar","ja"];const code=codes.find(c=>c.toLowerCase()===q.get('lang')?.toLowerCase())||'en';q.delete('lang');const paths={"en":"../en/industries/index.html","zh-CN":"../zh-cn/industries/index.html","es":"../es/industries/index.html","fr":"../fr/industries/index.html","de":"../de/industries/index.html","pt":"../pt/industries/index.html","ru":"../ru/industries/index.html","ar":"../ar/industries/index.html","ja":"../ja/industries/index.html"};location.replace(paths[code]+(q.size?'?'+q:'')+location.hash);</script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = {"en":"../en/industries/index.html","zh-cn":"../zh-cn/industries/index.html","es":"../es/industries/index.html","fr":"../fr/industries/index.html","de":"../de/industries/index.html","pt":"../pt/industries/index.html","ru":"../ru/industries/index.html","ar":"../ar/industries/index.html","ja":"../ja/industries/index.html"};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=../en/industries/index.html"></noscript>
+</head><body></body></html>
