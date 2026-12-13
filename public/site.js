@@ -14,6 +14,14 @@ function initNearFastener() {
   const header = document.querySelector('header');
   const main = document.querySelector('main');
   const toggle = header?.querySelector('button');
+  if (location.protocol === 'file:') {
+    document.querySelectorAll('[data-offline-href], [data-offline-action]').forEach((node) => {
+      for (const attr of ['href', 'action']) {
+        const value = node.getAttribute(`data-offline-${attr}`);
+        if (value) node.setAttribute(attr, value);
+      }
+    });
+  }
   const desktopNav = header?.querySelector('nav');
   const route = document.querySelector('[data-page-path]')?.getAttribute('data-page-path') || location.pathname;
 
@@ -202,6 +210,7 @@ function initNearFastener() {
         submitting = true;
         button.disabled = true;
         showFeedback('Submitting your request...');
+        window.NearFastenerAnalytics?.track('rfq_submit');
         HTMLFormElement.prototype.submit.call(form);
         return;
       }

@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import { splitLocalePath } from "../scripts/localization.mjs";
 import { dictionaryFor } from "./lib/localization";
 import SiteEnhancements from "./SiteEnhancements";
+import site from "../content/site.json";
+import { analyticsConfig } from "../scripts/analytics.mjs";
+
+const analytics = analyticsConfig(site);
 
 export const metadata: Metadata = {
   title: "Custom Fasteners & OEM Bulk Supply | Near Fastener",
@@ -24,6 +28,7 @@ export default async function RootLayout({
       <head>
         <link rel="stylesheet" href="/site.css" />
         <link rel="stylesheet" href="/replica.css" />
+        {analytics && <script defer src="/analytics.js" data-measurement-id={analytics.measurementId} data-analytics-host={analytics.host} />}
       </head>
       <body>
         <a className="skip-link" href="#main-content">{dictionaryFor(language)["Skip to content"] || "Skip to content"}</a>

@@ -1,3 +1,16 @@
+import { parseFragment, serialize } from 'parse5';
+import en from '../content/locales/en.json' with { type: 'json' };
+import zh from '../content/locales/zh-CN.json' with { type: 'json' };
+import es from '../content/locales/es.json' with { type: 'json' };
+import fr from '../content/locales/fr.json' with { type: 'json' };
+import de from '../content/locales/de.json' with { type: 'json' };
+import pt from '../content/locales/pt.json' with { type: 'json' };
+import ru from '../content/locales/ru.json' with { type: 'json' };
+import ar from '../content/locales/ar.json' with { type: 'json' };
+import ja from '../content/locales/ja.json' with { type: 'json' };
+
+const dictionaries = { en, 'zh-CN': zh, es, fr, de, pt, ru, ar, ja };
+export const translator = (language = 'en') => (text) => dictionaries[language]?.[text] ?? text;
 export const languages = ['en', 'zh-CN', 'es', 'fr', 'de', 'pt', 'ru', 'ar', 'ja'];
 export const languageNames = ['English', '简体中文', 'Español', 'Français', 'Deutsch', 'Português', 'Русский', 'العربية', '日本語'];
 export const escapeHtml = (s) => String(s).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -8,7 +21,7 @@ export function splitLocalePath(pathname) {
   const language = languages.find(code => code.toLowerCase() === parts[1]?.toLowerCase());
   return { language, path: language ? '/' + parts.slice(2).join('/') : clean };
 }
-export function localizedPath(path, language) {
+export function localizedPath(path, language = 'en') {
   const [, pathname, suffix] = path.match(/^([^?#]*)(.*)$/);
   const bare = splitLocalePath(pathname).path;
   return `/${language.toLowerCase()}${bare === '/' ? '/' : bare + '/'}${suffix}`;
@@ -26,28 +39,20 @@ export function resolvePageRequest(pathname, search, routes) {
   return { language: code, path, canonical, redirect: pathname !== canonical || hadLang ? canonical + (query ? '?' + query : '') : null };
 }
 export const translate = (text, dictionary) => dictionary[text] || text;
-// Translate text tokens and user-facing attributes at render/build time. Never rewrite markup as translated text.
-export function localizeHtml(html, language, dictionary, routes) {
-  const text = (value) => {
-    const decoded = decodeHtml(value);
-    const key = decoded.trim();
-    return key && dictionary[key] ? escapeHtml(decoded.replace(key, () => dictionary[key])) : value;
-  };
-  let ignored = 0;
-  return html.split(/(<[^>]+>)/g).map(token => {
-    if (!token.startsWith('<')) return ignored ? token : text(token);
-    if (/^<\/(script|style|textarea)\b/i.test(token)) ignored--;
-    else if (/^<(script|style|textarea)\b/i.test(token)) ignored++;
-    if (ignored) return token;
-    return token.replace(/\b(placeholder|aria-label|alt|title|data-product-title)="([^"]*)"/g, (_, attr, value) => `${attr}="${text(value)}"`)
-      .replace(/\b(href|action)="(\/[^"?#]*)([^"]*)"/g, (match, attr, path, suffix) => routes[path] ? `data-route="${path}" ${attr}="${localizedPath(path, language)}${suffix}"` : match);
-  }).join('');
-}
 export function languageMenu(path, language, dictionary) {
-  return `<div class="language-switcher"><details class="language-menu"><summary>${languageNames[languages.indexOf(language)]}</summary><nav aria-label="${escapeHtml(translate('Language', dictionary))}">${languages.map((code, index) => `<a data-language="${code}" lang="${code}" hreflang="${code}" href="${localizedPath(path, code)}"${code === language ? ' aria-current="page"' : ''}>${languageNames[index]}</a>`).join('')}</nav></details></div>`;
+  return `<div class="language-switcher"><details class="language-menu"><summary>${languageNames[languages.indexOf(language)]}</summary><nav aria-label="${escapeHtml(translate('Language', dictionary))}">${languages.map((code, index) => `<a data-language-code="${code}" data-language="${code}" lang="${code}" hreflang="${code}" href="${localizedPath(path, code)}"${code === language ? ' aria-current="page"' : ''}>${languageNames[index]}</a>`).join('')}</nav></details></div>`;
 }
 export function renderFragments(header, body, footer, path, language, dictionary, routes) {
-  const markup = localizeHtml(header + body + footer, language, dictionary, routes);
+  const markup = localizeHtml(header + body + footer, language, node => {
+    for (const attr of [...node.attrs]) {
+      if (!['href', 'action'].includes(attr.name)) continue;
+      const [path] = attr.value.split(/[?#]/);
+      if (routes[path]) {
+        node.attrs.push({ name: "data-route", value: path });
+        attr.value = localizedPath(attr.value, language);
+      }
+    }
+  }, text => translate(text, dictionary));
   // Place the ordinary link menu before the existing mobile toggle.
   return markup.replace(/<button\b/, languageMenu(path, language, dictionary) + '<button');
 }
@@ -56,4 +61,22 @@ export function interactionMessages(dictionary, keys) {
 }
 export function messageKeys(behavior) {
   return [...new Set(['Toggle menu', 'Close menu', 'Request a Quote', 'Contact Us', ...[...behavior.matchAll(/\bt\('([^']+)'\)|showFeedback\('([^']+)'\)|validationMessage = '([^']+)'/g)].map(match => match[1] || match[2] || match[3])])];
+}
+export const resolveLocalizedPath = splitLocalePath;
+// Parse text and attributes as HTML so entities, URLs, form values and scripts remain intact.
+export function localizeHtml(html, language = 'en', transform, t = translator(language)) {
+  const fragment = parseFragment(html);
+  function visit(node, ignored = false) {
+    const attrs = node.attrs ?? [];
+    const skip = ignored || ['script', 'style', 'textarea'].includes(node.tagName) || attrs.some(attr => attr.name === 'data-no-translate');
+    if (node.nodeName === '#text' && !skip) {
+      const text = node.value.trim();
+      if (text) node.value = node.value.replace(text, () => t(text));
+    }
+    if (!skip) for (const attr of attrs) if (['alt', 'title', 'placeholder', 'aria-label', 'data-product-title'].includes(attr.name)) attr.value = t(attr.value);
+    if (node.tagName) transform?.(node);
+    for (const child of node.childNodes ?? []) visit(child, skip);
+  }
+  visit(fragment);
+  return serialize(fragment);
 }

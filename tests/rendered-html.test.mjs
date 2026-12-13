@@ -1,5 +1,8 @@
+import { pageSeo } from '../scripts/seo.mjs';
+import catalog from '../content/catalog.json' with { type: 'json' };
+import site from '../content/site.json' with { type: 'json' };
 import { languages, localizedPath } from '../scripts/localization.mjs';
-import { readCatalog } from '../scripts/build-locales.mjs';
+
 import assert from 'node:assert/strict';
 import { readFile, access } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -42,13 +45,13 @@ test('the deployable worker renders every configured route and returns 404 for u
   const env = { ASSETS: { fetch: async () => new Response('Not found', { status: 404 }) } };
   const context = { waitUntil() {}, passThroughOnException() {} };
   for (const language of languages) {
-    const dictionary = await readCatalog(language);
+
     for (const [path, page] of Object.entries(routes)) {
       const url = localizedPath(path, language);
       const response = await worker.fetch(new Request(`http://localhost${url}`, { headers: { accept: 'text/html' } }), env, context);
       assert.equal(response.status, 200, url);
       const html = await response.text();
-      assert.ok(html.includes(dictionary[page.title].replaceAll('&', '&amp;')), `${url} has wrong metadata`);
+      assert.ok(html.includes(pageSeo(path, page, catalog, site, routes, language).title.replaceAll('&', '&amp;')), `${url} has wrong metadata`);
       assert.ok(html.includes(`lang="${language}"`), `${url} has wrong HTML language`);
       assert.match(html, /id="main-content"/, url);
       assert.match(html, /data-language="zh-CN"/, url);

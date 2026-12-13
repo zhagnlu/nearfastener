@@ -23,7 +23,8 @@ test('expanded public families contain products and new details carry their RFQ 
   for (const id of ['pan-head-machine-screw', 'self-tapping-screw', 'cone-point-set-screw', 'cup-point-set-screw', 'dog-point-set-screw', 'hex-flange-bolt', 'carriage-bolt', 'anchor-bolt', 'lock-nut', 'flange-nut', 'coupling-nut', 'spring-washer', 'structural-washer']) {
     const html = pages.get(`/product/${id}`).html;
     assert.ok(html.includes(`name="product_id" value="${id}"`), id);
-    assert.ok(html.includes('AI-generated product visualization'), id);
+    assert.ok(html.includes(`src="${source.products.find((product) => product.id === id).image}"`), id);
+    assert.doesNotMatch(html, /AI-(?:generated|retouched)/, id);
   }
 });
 
@@ -59,7 +60,7 @@ test('one countersunk hex-socket product can belong to two categories and is cou
   catalog.products.push(product);
   const pages = catalogPages(catalog, { ...routes, [product.path]: { file: 'product/sample-screw.html' } });
   assert.equal(productsForCategory(catalog, 'screws').length, 1);
-  for (const id of ['screws', 'countersunk-screws', 'hex-socket-screws']) assert.equal(pages.get(`/products/${id}`).html.match(/href="\/product\/sample-screw"/g).length, 1);
+  for (const id of ['screws', 'countersunk-screws', 'hex-socket-screws']) assert.equal(pages.get(`/products/${id}`).html.match(/<a class="catalog-card[^"]*" href="\/product\/sample-screw"/g).length, 1);
   assert.ok(pages.get('/products').html.includes('href="/products/screws"'));
   assert.ok(pages.get('/products/countersunk-screws').html.includes('href="/products/screws"'));
 });

@@ -39,6 +39,8 @@ next-env.d.ts
 /dist/
 /.wrangler/
 /outputs/
+/output/
+/.playwright-cli/
 /work/
 /reference/
 /static-site/
@@ -48,3 +50,5 @@ next-env.d.ts
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
+
+/tmp/pdfs/

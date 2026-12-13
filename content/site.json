@@ -1,6 +1,17 @@
 {
   "name": "Near Fastener",
+  "analytics": {
+    "measurementId": null
+  },
   "url": "https://www.nearfastener.com",
   "email": "info@nearfastener.com",
-  "defaultImage": "/assets/products/custom-fasteners/custom-fastener-family-hero-v2.jpg"
+  "telephone": "+8613813096295",
+  "foundingDate": "1991",
+  "address": {
+    "streetAddress": "Shiqiu Industrial Zone, Lishui District",
+    "addressLocality": "Nanjing",
+    "addressRegion": "Jiangsu",
+    "addressCountry": "CN"
+  },
+  "defaultImage": "/assets/products/custom-fasteners/custom-fastener-family-hero-1536-v1.webp"
 }

@@ -1,7 +1,10 @@
+import { pageSeo } from '../scripts/seo.mjs';
+import catalog from '../content/catalog.json' with { type: 'json' };
+import site from '../content/site.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { localizedPath, resolvePageRequest, localizeHtml } from '../scripts/localization.mjs';
+import { localizedPath, resolvePageRequest, renderFragments } from '../scripts/localization.mjs';
 import test from 'node:test';
 import { languages, root, readCatalog } from '../scripts/build-locales.mjs';
 
@@ -43,18 +46,17 @@ test('every language has complete dictionaries and preserves technical identifie
 test('every route has nine complete HTML pages without runtime translation packs', async () => {
   const routes = JSON.parse(await readFile(join(root, 'content/routes.json'), 'utf8'));
   for (const code of languages) {
-    const dictionary = await readCatalog(code);
     for (const [path, page] of Object.entries(routes)) {
       const html = await readFile(join(root, 'static-site', localizedPath(path, code), 'index.html'), 'utf8');
       assert.ok(html.includes(`<html lang="${code}" dir="${code === 'ar' ? 'rtl' : 'ltr'}">`));
-      assert.ok(html.includes(dictionary[page.title].replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')));
+      assert.ok(html.includes(pageSeo(path, page, catalog, site, routes, code).title.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')));
       assert.ok(!html.includes('i18n.js') && !html.includes('/locales/'));
       const links = [...html.matchAll(/data-language="([^"]+)"/g)];
       assert.equal(links.length, languages.length, `${code} ${path}`);
       for (const [, target] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
         if (target.startsWith('#') || /^[a-z]+:/i.test(target)) continue;
         const file = new URL(target, 'file://' + join(root, 'static-site', localizedPath(path, code), 'index.html'));
-        await readFile(file).catch(error => { throw new Error(`${code} ${path}: broken link ${target}: ${error.message}`); });
+        await readFile(file.pathname.endsWith("/") ? new URL("index.html", file) : file).catch(error => { throw new Error(`${code} ${path}: broken link ${target}: ${error.message}`); });
       }
     }
   }
@@ -71,7 +73,7 @@ test('language routing migrates old addresses and preserves query data', () => {
   assert.equal(resolvePageRequest('/ja/missing/', '', routes), null);
 });
 test('rendering escapes translations and localizes internal links only', () => {
-  const html = localizeHtml('<p>Hello</p><img alt="Hello" src="/assets/a.jpg"><a href="/rfq?product_id=x#form">Hello</a>', 'de', { Hello: '<Hallo & Welt>' }, { '/rfq': {} });
+  const html = renderFragments('', '', '<p>Hello</p><img alt="Hello" src="/assets/a.jpg"><a href="/rfq?product_id=x#form">Hello</a>', '/', 'de', { Hello: '<Hallo & Welt>' }, { '/rfq': {} });
   assert.match(html, /&lt;Hallo &amp; Welt&gt;/);
   assert.match(html, /href="\/de\/rfq\/\?product_id=x#form"/);
   assert.match(html, /src="\/assets\/a.jpg"/);

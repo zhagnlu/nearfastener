@@ -315,7 +315,7 @@
       "topic": "selection",
       "title": "SEMS Screws: Washer Configuration and Factory Ordering",
       "summary": "Specify the screw and washer combination together, then confirm assembly clearance, material, finish and batch demand.",
-      "image": "/assets/products/screw-families/sems-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/sems-screw-photo-black-oxide-v1.jpg",
       "relatedProducts": [
         "sems-screw",
         "captive-screw",
@@ -357,7 +357,8 @@
         {
           "id": "pencom",
           "label": "PENCOM — machine screw and SEMS configurations",
-          "url": "https://www.pencomsf.com/en/products/screws/machine-screws/"
+          "url": "https://www.pencomsf.com/en/products/screws/machine-screws/",
+          "public": false
         }
       ],
       "updated": "2026-10-09",
@@ -368,7 +369,7 @@
       "topic": "selection",
       "title": "Socket Cap, Button, Low and Countersunk Heads: How to Choose",
       "summary": "Compare head clearance, tool access and mounting geometry before specifying a screw for factory assembly.",
-      "image": "/assets/products/screw-families/socket-cap-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/socket-cap-screw-photo-black-oxide-v1.jpg",
       "relatedProducts": [
         "socket-cap-screw",
         "socket-button-screw",
@@ -429,7 +430,7 @@
       "topic": "custom",
       "title": "Custom Fastener RFQ Checklist for Factory Bulk Orders",
       "summary": "Prepare drawings, acceptance requirements and delivery information so a custom fastener enquiry can be reviewed efficiently.",
-      "image": "/assets/products/custom-fasteners/custom-fastener-family-hero-v2.jpg",
+      "image": "/assets/products/custom-fasteners/custom-fastener-family-hero-1536-v1.webp",
       "relatedProducts": [
         "sems-screw",
         "shoulder-screw",
@@ -472,7 +473,8 @@
         {
           "id": "pencom",
           "label": "PENCOM — machine screw and SEMS configurations",
-          "url": "https://www.pencomsf.com/en/products/screws/machine-screws/"
+          "url": "https://www.pencomsf.com/en/products/screws/machine-screws/",
+          "public": false
         }
       ],
       "updated": "2026-10-09",

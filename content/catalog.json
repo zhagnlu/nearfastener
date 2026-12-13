@@ -37,7 +37,7 @@
       "path": "/products/bolts",
       "title": "Bolts",
       "description": "Hex, special and anchor bolts, with options for structural and high-strength applications.",
-      "image": "/assets/products/hex-bolts/hex-head-bolt-steel-close-up-b894f812.jpg",
+      "image": "/assets/products/black-oxide/hex-head-bolt-steel-close-up-b894f812-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": null,
@@ -50,7 +50,7 @@
       "path": "/products/screws",
       "title": "Screws",
       "description": "Socket, machine, set, shoulder, thumb, assembly, self-tapping and self-drilling screws.",
-      "image": "/assets/products/screw-families/hex-socket-countersunk-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/hex-socket-countersunk-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": null,
@@ -64,7 +64,7 @@
       "path": "/products/nuts",
       "title": "Nuts",
       "description": "Hex, lock, flange and coupling nuts for bolt, stud and threaded-rod assemblies.",
-      "image": "/assets/products/hex-nuts/hex-nut-steel-machined-13f37182.jpg",
+      "image": "/assets/products/black-oxide/hex-nut-steel-machined-13f37182-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": null,
@@ -77,7 +77,7 @@
       "path": "/products/studs-and-rods",
       "title": "Studs and Threaded Rods",
       "description": "Stud bolts and threaded rods for project and assembly requirements.",
-      "image": "/assets/products/threaded-rods/studs-threaded-rods-pure-product-v2.jpg",
+      "image": "/assets/products/black-oxide/studs-threaded-rods-pure-product-v2-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": null,
@@ -102,18 +102,28 @@
       "path": "/products/custom-fasteners",
       "title": "Custom Fasteners",
       "description": "From custom screws and bolts to SEMS assemblies, we support OEM production and factory purchasing based on your drawings and requirements.",
-      "image": "/assets/products/custom-fasteners/custom-engineered-special-fasteners-f2c9f809.jpg",
+      "image": "/assets/products/black-oxide/custom-engineered-special-fasteners-f2c9f809-black-oxide-v1.jpg",
       "status": "published",
       "kind": "service",
       "parentId": null,
-      "aliases": []
+      "aliases": [],
+      "technicalGuides": [
+        {
+          "article": "custom-fastener-rfq-checklist",
+          "sections": [
+            "drawing",
+            "acceptance",
+            "delivery"
+          ]
+        }
+      ]
     },
     {
       "id": "hex-bolts",
       "path": "/products/hex-bolts",
       "title": "Hex Bolts",
       "description": "Standard and high strength hexagon head bolts for structural and general engineering applications.",
-      "image": "/assets/products/hex-bolts/hex-head-bolt-steel-close-up-b894f812.jpg",
+      "image": "/assets/products/black-oxide/hex-head-bolt-steel-close-up-b894f812-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "bolts",
@@ -121,6 +131,15 @@
         "外六角螺丝",
         "外六角螺栓",
         "External Hex Fasteners"
+      ],
+      "technicalGuides": [
+        {
+          "article": "bolt-property-classes",
+          "sections": [
+            "compare-classes",
+            "rfq-checklist"
+          ]
+        }
       ]
     },
     {
@@ -128,19 +147,29 @@
       "path": "/products/high-strength-bolts",
       "title": "High Strength Bolts",
       "description": "Grade 8.8/10.9/12.9 high strength hex bolts for steel structures, bridges, and heavy machinery.",
-      "image": "/assets/products/high-strength-bolts/large-hex-bolt-forged-steel-5eb223e6.jpg",
+      "image": "/assets/products/black-oxide/hex-nut-steel-machined-13f37182-black-oxide-v1.jpg",
       "status": "published",
       "kind": "performance",
       "parentId": "bolts",
       "aliases": [],
-      "navigationGroup": "performance"
+      "navigationGroup": "performance",
+      "technicalGuides": [
+        {
+          "article": "bolt-property-classes",
+          "sections": [
+            "read-markings",
+            "compare-classes",
+            "joint-selection"
+          ]
+        }
+      ]
     },
     {
       "id": "structural-bolts",
       "path": "/products/structural-bolts",
       "title": "Structural Bolts",
       "description": "Preloaded and non-preloaded structural bolt assemblies for steel construction per GB/T 1231 and ASTM A325.",
-      "image": "/assets/products/structural-bolts/structural-bolt-assembly-nut-washer-5e6908bd.jpg",
+      "image": "/assets/products/black-oxide/structural-bolt-assembly-nut-washer-5e6908bd-black-oxide-v1.jpg",
       "status": "published",
       "kind": "application",
       "parentId": "bolts",
@@ -152,7 +181,7 @@
       "path": "/products/hex-nuts",
       "title": "Hex Nuts",
       "description": "Standard and heavy hex nuts in carbon steel and alloy steel, Grades 4/8/10.",
-      "image": "/assets/products/hex-nuts/hex-nut-steel-machined-13f37182.jpg",
+      "image": "/assets/products/black-oxide/hex-nut-steel-machined-13f37182-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "nuts",
@@ -163,7 +192,7 @@
       "path": "/products/stud-bolts",
       "title": "Stud Bolts",
       "description": "Double-ended stud bolts with nuts for flange connections, pressure vessels, and high-temperature applications.",
-      "image": "/assets/products/stud-bolts/stud-bolt-threaded-rod-with-nuts-1f2e7f82.jpg",
+      "image": "/assets/products/black-oxide/stud-bolt-threaded-rod-with-nuts-1f2e7f82-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "studs-and-rods",
@@ -174,7 +203,7 @@
       "path": "/products/threaded-rods",
       "title": "Threaded Rods",
       "description": "Full-thread and double-thread rods in various lengths for construction and industrial applications.",
-      "image": "/assets/products/threaded-rods/studs-threaded-rods-pure-product-v2.jpg",
+      "image": "/assets/products/black-oxide/studs-threaded-rods-pure-product-v2-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "studs-and-rods",
@@ -186,7 +215,7 @@
       "path": "/products/anchor-bolts",
       "title": "Anchor Bolts",
       "description": "L-shaped, J-shaped, and headed anchor bolts for concrete foundations and steel column bases.",
-      "image": "/assets/products/catalog-expansion/anchor-bolt.jpg",
+      "image": "/assets/products/black-oxide/anchor-bolt-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "bolts",
@@ -198,7 +227,7 @@
       "path": "/products/countersunk-screws",
       "title": "Countersunk Screws",
       "description": "Countersunk head screws for flush-fitting connections.",
-      "image": "/assets/products/screw-families/hex-socket-countersunk-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/hex-socket-countersunk-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "head-style",
       "parentId": "screws",
@@ -213,7 +242,7 @@
       "path": "/products/hex-socket-screws",
       "title": "Hex Socket Screws",
       "description": "Screws with an internal hexagon drive.",
-      "image": "/assets/products/screw-families/socket-cap-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/socket-cap-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "drive-type",
       "parentId": "screws",
@@ -227,8 +256,8 @@
       "id": "machine-screws",
       "path": "/products/machine-screws",
       "title": "Machine Screws",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/screw-families/phillips-countersunk-screw-photo.jpg",
+      "description": "Machine-thread screws for tapped holes or matching nuts. Select the drive and head style for your assembly.",
+      "image": "/assets/products/black-oxide/phillips-countersunk-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "screws",
@@ -240,8 +269,8 @@
       "id": "set-screws",
       "path": "/products/set-screws",
       "title": "Set Screws",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/screw-families/flat-point-set-screw-photo.jpg",
+      "description": "Headless threaded fasteners with a flat contact end for locating or retaining components.",
+      "image": "/assets/products/black-oxide/flat-point-set-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "screws",
@@ -253,8 +282,8 @@
       "id": "shoulder-screws",
       "path": "/products/shoulder-screws",
       "title": "Shoulder Screws",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/screw-families/shoulder-screw-photo.jpg",
+      "description": "A smooth precision shank provides a locating surface. Confirm shank diameter, fit and thread dimensions on the drawing.",
+      "image": "/assets/products/black-oxide/shoulder-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "screws",
@@ -266,8 +295,8 @@
       "id": "thumb-screws",
       "path": "/products/thumb-screws",
       "title": "Thumb Screws",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/screw-families/knurled-thumb-screw-photo.jpg",
+      "description": "A knurled head supports manual adjustment and removable covers without a separate driver.",
+      "image": "/assets/products/black-oxide/knurled-thumb-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "screws",
@@ -279,21 +308,30 @@
       "id": "assembly-screws",
       "path": "/products/assembly-screws",
       "title": "Assembly and Captive Screws",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/screw-families/sems-screw-photo.jpg",
+      "description": "Assembly fasteners help retain washers or the screw itself during installation and maintenance.",
+      "image": "/assets/products/black-oxide/sems-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "screws",
       "aliases": [
         "组合与松不脱螺丝"
+      ],
+      "technicalGuides": [
+        {
+          "article": "sems-screw-selection",
+          "sections": [
+            "configuration",
+            "fit"
+          ]
+        }
       ]
     },
     {
       "id": "self-drilling-screws",
       "path": "/products/self-drilling-screws",
       "title": "Self-Drilling Screws",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/screw-families/countersunk-drilling-screw-photo.jpg",
+      "description": "A drill-point tip combines hole formation and fastening for compatible sheet assemblies. Match the screw to the substrate and thickness.",
+      "image": "/assets/products/black-oxide/countersunk-drilling-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "screws",
@@ -305,8 +343,8 @@
       "id": "special-bolts",
       "path": "/products/special-bolts",
       "title": "Special Head Bolts",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/screw-families/square-head-bolt-photo.jpg",
+      "description": "Special head profiles for equipment connections. Confirm the mating geometry and application requirements before ordering.",
+      "image": "/assets/products/black-oxide/square-head-bolt-photo-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "bolts",
@@ -318,8 +356,8 @@
       "id": "self-tapping-screws",
       "path": "/products/self-tapping-screws",
       "title": "Self-Tapping Screws",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/catalog-expansion/self-tapping-screw.jpg",
+      "description": "Pointed self-tapping screws; confirm substrate, pilot hole and engagement before selecting the thread.",
+      "image": "/assets/products/black-oxide/self-tapping-screw-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "screws",
@@ -330,8 +368,8 @@
       "id": "flange-bolts",
       "path": "/products/flange-bolts",
       "title": "Flange Bolts",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/catalog-expansion/hex-flange-bolt.jpg",
+      "description": "External hex head with an integral flange; confirm flange diameter, bearing surface and thread.",
+      "image": "/assets/products/black-oxide/hex-flange-bolt-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "bolts",
@@ -342,8 +380,8 @@
       "id": "carriage-bolts",
       "path": "/products/carriage-bolts",
       "title": "Carriage Bolts",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/catalog-expansion/carriage-bolt.jpg",
+      "description": "Round head with a square neck; confirm neck dimensions and the matching hole.",
+      "image": "/assets/products/black-oxide/carriage-bolt-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "bolts",
@@ -354,8 +392,8 @@
       "id": "lock-nuts",
       "path": "/products/lock-nuts",
       "title": "Lock Nuts",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/catalog-expansion/lock-nut.jpg",
+      "description": "Hex nuts with a nylon locking insert; confirm thread fit, temperature and assembly requirements.",
+      "image": "/assets/products/black-oxide/lock-nut-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "nuts",
@@ -366,8 +404,8 @@
       "id": "flange-nuts",
       "path": "/products/flange-nuts",
       "title": "Flange Nuts",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/catalog-expansion/flange-nut.jpg",
+      "description": "Hex nuts with an integral flange; specify flange dimensions and serrated or plain bearing surface.",
+      "image": "/assets/products/black-oxide/flange-nut-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "nuts",
@@ -378,8 +416,8 @@
       "id": "coupling-nuts",
       "path": "/products/coupling-nuts",
       "title": "Coupling Nuts",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/catalog-expansion/coupling-nut.jpg",
+      "description": "Elongated hex nuts for threaded connections; confirm length, thread engagement and alignment.",
+      "image": "/assets/products/black-oxide/coupling-nut-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "nuts",
@@ -390,7 +428,7 @@
       "id": "flat-washers",
       "path": "/products/flat-washers",
       "title": "Flat Washers",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
+      "description": "Standard flat washer per DIN 125 (ISO 7089), used with bolts and nuts to distribute load.",
       "image": "/assets/products/washers/flat-washer-din125-zinc-0ed0fd68.jpg",
       "status": "published",
       "kind": "type",
@@ -401,8 +439,8 @@
       "id": "spring-washers",
       "path": "/products/spring-washers",
       "title": "Spring Washers",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
-      "image": "/assets/products/catalog-expansion/spring-washer.jpg",
+      "description": "Split helical washers; specify dimensions and validate their suitability for the complete joint.",
+      "image": "/assets/products/black-oxide/spring-washer-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
       "parentId": "washers",
@@ -413,7 +451,7 @@
       "id": "structural-washers",
       "path": "/products/structural-washers",
       "title": "Structural Washers",
-      "description": "Product families for industrial fastening. Material, dimensions and finish are confirmed against your requirements.",
+      "description": "Thick flat washers for structural assemblies; confirm dimensions, hardness and assembly specification.",
       "image": "/assets/products/catalog-expansion/structural-washer.jpg",
       "status": "published",
       "kind": "type",
@@ -464,7 +502,7 @@
       "title": "GB/T 5782 Hex Head Bolt",
       "description": "Standard hex head bolt per GB/T 5782, widely used in general engineering and structural connections.",
       "standard": "GB/T 5782",
-      "image": "/assets/products/hex-bolts/hex-head-bolt-zinc-plated-ccd31d4c.jpg",
+      "image": "/assets/products/black-oxide/hex-head-bolt-ccd31d4c-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-bolts",
       "categoryIds": [
@@ -479,7 +517,17 @@
         ]
       },
       "displayFamilyId": "partial-thread-hex",
-      "displayFamilyTitle": "Hex Head Bolt (Partial Thread)"
+      "displayFamilyTitle": "Hex Head Bolt (Partial Thread)",
+      "technicalGuides": [
+        {
+          "article": "bolt-property-classes",
+          "sections": [
+            "compare-classes",
+            "joint-selection",
+            "rfq-checklist"
+          ]
+        }
+      ]
     },
     {
       "id": "din-931-hex-bolt",
@@ -487,7 +535,7 @@
       "title": "DIN 931 Hex Head Bolt",
       "description": "Partial thread hex head bolt per DIN 931 (ISO 4014), the most widely used bolt standard internationally.",
       "standard": "DIN 931 / ISO 4014",
-      "image": "/assets/products/hex-bolts/din931-partial-thread-hex-bolt-ac0fe916.jpg",
+      "image": "/assets/products/black-oxide/hex-head-bolt-ccd31d4c-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-bolts",
       "categoryIds": [
@@ -502,7 +550,16 @@
         ]
       },
       "displayFamilyId": "partial-thread-hex",
-      "displayFamilyTitle": "Hex Head Bolt (Partial Thread)"
+      "displayFamilyTitle": "Hex Head Bolt (Partial Thread)",
+      "technicalGuides": [
+        {
+          "article": "bolt-property-classes",
+          "sections": [
+            "joint-selection",
+            "rfq-checklist"
+          ]
+        }
+      ]
     },
     {
       "id": "din-933-hex-bolt",
@@ -510,7 +567,7 @@
       "title": "DIN 933 Full Thread Hex Bolt",
       "description": "Full thread hex head bolt per DIN 933 (ISO 4017), fully threaded for through-bolt connections.",
       "standard": "DIN 933 / ISO 4017",
-      "image": "/assets/products/catalog-expansion/full-thread-hex-bolt.jpg",
+      "image": "/assets/products/black-oxide/full-thread-hex-bolt-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-bolts",
       "categoryIds": [
@@ -553,7 +610,16 @@
           }
         ],
         "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
-      }
+      },
+      "technicalGuides": [
+        {
+          "article": "bolt-property-classes",
+          "sections": [
+            "joint-selection",
+            "rfq-checklist"
+          ]
+        }
+      ]
     },
     {
       "id": "iso-4014-hex-bolt",
@@ -561,7 +627,7 @@
       "title": "ISO 4014 Hex Head Bolt",
       "description": "International standard partial thread hex bolt per ISO 4014, equivalent to DIN 931.",
       "standard": "ISO 4014",
-      "image": "/assets/products/hex-bolts/iso4014-hex-bolt-partial-thread-413471ed.jpg",
+      "image": "/assets/products/black-oxide/iso4014-hex-bolt-partial-thread-413471ed-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-bolts",
       "categoryIds": [
@@ -584,7 +650,7 @@
       "title": "GB/T 5783 Full Thread Hex Bolt",
       "description": "Full thread hex head bolt per GB/T 5783 (ISO 4017), Chinese national standard for fully threaded bolts.",
       "standard": "GB/T 5783",
-      "image": "/assets/products/catalog-expansion/full-thread-hex-bolt.jpg",
+      "image": "/assets/products/black-oxide/full-thread-hex-bolt-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-bolts",
       "categoryIds": [
@@ -649,7 +715,18 @@
         "driveType": [
           "external-hex"
         ]
-      }
+      },
+      "technicalGuides": [
+        {
+          "article": "gb-t-32076-7-guide",
+          "sections": [
+            "scope",
+            "complete-assembly",
+            "installation",
+            "purchase-checklist"
+          ]
+        }
+      ]
     },
     {
       "id": "gb-t-1231-structural-bolt",
@@ -657,14 +734,24 @@
       "title": "GB/T 1231 Structural Bolt Assembly",
       "description": "High strength structural bolt assembly (bolt + nut + washers) per GB/T 1231 for preloaded steel structure connections.",
       "standard": "GB/T 1231",
-      "image": "/assets/products/structural-bolts/structural-bolt-assembly-gbt1231-16f4a007.jpg",
+      "image": "/assets/products/black-oxide/structural-bolt-assembly-gbt1231-16f4a007-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-bolts",
       "categoryIds": [
         "hex-bolts",
         "structural-bolts"
       ],
-      "attributes": {}
+      "attributes": {},
+      "technicalGuides": [
+        {
+          "article": "high-strength-coating-hydrogen-embrittlement",
+          "sections": [
+            "step-1",
+            "step-2",
+            "step-3"
+          ]
+        }
+      ]
     },
     {
       "id": "astm-a325-structural-bolt",
@@ -672,7 +759,7 @@
       "title": "ASTM A325 / F3125 Structural Bolt",
       "description": "Heavy hex structural bolt per ASTM A325 / F3125 for steel structure connections in North American standard projects.",
       "standard": "ASTM A325 / F3125",
-      "image": "/assets/products/structural-bolts/astm-a325-heavy-hex-structural-bolt-8c7b1586.jpg",
+      "image": "/assets/products/black-oxide/astm-a325-heavy-hex-structural-bolt-8c7b1586-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-bolts",
       "categoryIds": [
@@ -687,7 +774,7 @@
       "title": "GB/T 6170 Hex Nut",
       "description": "Standard hex nut per GB/T 6170 (ISO 4032), available in all sizes to match corresponding bolts.",
       "standard": "GB/T 6170 / ISO 4032",
-      "image": "/assets/products/hex-nuts/standard-hex-nut-zinc-fd045946.jpg",
+      "image": "/assets/products/black-oxide/standard-hex-nut-fd045946-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-nuts",
       "categoryIds": [
@@ -701,7 +788,7 @@
       "title": "ASTM A193/A194 Stud Bolt Assembly",
       "description": "Alloy steel stud bolt with heavy hex nuts for high-temperature and high-pressure flange connections.",
       "standard": "ASTM A193 B7 / A194 2H",
-      "image": "/assets/products/stud-bolts/stud-bolt-assembly-b7-2h-189724b0.jpg",
+      "image": "/assets/products/black-oxide/structural-bolt-assembly-gbt1231-16f4a007-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "stud-bolts",
       "categoryIds": [
@@ -715,7 +802,7 @@
       "title": "DIN 976 Threaded Rod",
       "description": "Full-thread steel rod per DIN 976, available in 1m/2m/3m lengths for construction and industrial use.",
       "standard": "DIN 976",
-      "image": "/assets/products/threaded-rods/threaded-rod-full-thread-zinc-18557509.jpg",
+      "image": "/assets/products/black-oxide/stud-bolt-threaded-rod-with-nuts-1f2e7f82-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "threaded-rods",
       "categoryIds": [
@@ -744,7 +831,7 @@
       "description": "A flush-fitting countersunk head with an internal hexagon drive. Specify your requirements for a quotation.",
       "standard": "ISO 10642:2026",
       "standardId": "iso-10642",
-      "image": "/assets/products/screw-families/hex-socket-countersunk-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/hex-socket-countersunk-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-socket-screws",
       "categoryIds": [
@@ -803,7 +890,7 @@
       "title": "Socket Head Cap Screws",
       "description": "Internal hexagon drive for machine assembly; choose the head profile to suit clearance and seating requirements.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/socket-cap-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/socket-cap-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-socket-screws",
       "categoryIds": [
@@ -846,7 +933,7 @@
       "title": "Socket Button Head Screws",
       "description": "Button head with an internal hexagon socket. Confirm the profile on your drawing; pan and button heads are not interchangeable.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/socket-button-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/socket-button-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-socket-screws",
       "categoryIds": [
@@ -908,7 +995,7 @@
       "title": "Low Head Socket Screws",
       "description": "Internal hexagon drive for machine assembly; choose the head profile to suit clearance and seating requirements.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/low-head-socket-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/low-head-socket-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-socket-screws",
       "categoryIds": [
@@ -951,7 +1038,7 @@
       "title": "Phillips Countersunk Screws",
       "description": "Machine-thread screws for tapped holes or matching nuts. Select the drive and head style for your assembly.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/phillips-countersunk-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/phillips-countersunk-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "machine-screws",
       "categoryIds": [
@@ -995,7 +1082,7 @@
       "title": "Slotted Cylindrical Head Screws",
       "description": "Machine-thread screws for tapped holes or matching nuts. Select the drive and head style for your assembly.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/slotted-cylinder-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/slotted-cylinder-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "machine-screws",
       "categoryIds": [
@@ -1038,7 +1125,7 @@
       "title": "Flat Point Socket Set Screws",
       "description": "Headless threaded fasteners with a flat contact end for locating or retaining components.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/flat-point-set-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/flat-point-set-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "set-screws",
       "categoryIds": [
@@ -1081,7 +1168,7 @@
       "title": "Shoulder Screws",
       "description": "A smooth precision shank provides a locating surface. Confirm shank diameter, fit and thread dimensions on the drawing.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/shoulder-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/shoulder-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "shoulder-screws",
       "categoryIds": [
@@ -1124,7 +1211,7 @@
       "title": "Knurled Thumb Screws",
       "description": "A knurled head supports manual adjustment and removable covers without a separate driver.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/knurled-thumb-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/knurled-thumb-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "thumb-screws",
       "categoryIds": [
@@ -1165,9 +1252,9 @@
       "id": "sems-screw",
       "path": "/product/sems-screw",
       "title": "SEMS Washer Assembly Screws",
-      "description": "Assembly fasteners help retain washers or the screw itself during installation and maintenance.",
+      "description": "Specify the screw and washer combination together, then confirm assembly clearance, material, finish and batch demand.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/sems-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/sems-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "assembly-screws",
       "categoryIds": [
@@ -1210,7 +1297,17 @@
         "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
       },
       "referenceListing": "https://guwanji.tmall.com/category-1237502200.htm",
-      "imageKind": "generated"
+      "imageKind": "generated",
+      "technicalGuides": [
+        {
+          "article": "sems-screw-selection",
+          "sections": [
+            "configuration",
+            "fit",
+            "batch"
+          ]
+        }
+      ]
     },
     {
       "id": "captive-screw",
@@ -1218,7 +1315,7 @@
       "title": "Captive Screws",
       "description": "Assembly fasteners help retain washers or the screw itself during installation and maintenance.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/captive-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/captive-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "assembly-screws",
       "categoryIds": [
@@ -1261,7 +1358,7 @@
       "title": "Socket Flange Head Screws",
       "description": "Internal hexagon drive for machine assembly; choose the head profile to suit clearance and seating requirements.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/hex-socket-flange-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/hex-socket-flange-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-socket-screws",
       "categoryIds": [
@@ -1304,7 +1401,7 @@
       "title": "Hex Head Fitted Bolts",
       "description": "A smooth precision shank provides a locating surface. Confirm shank diameter, fit and thread dimensions on the drawing.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/fitted-hex-bolt-photo.jpg",
+      "image": "/assets/products/black-oxide/fitted-hex-bolt-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "hex-bolts",
       "categoryIds": [
@@ -1347,7 +1444,7 @@
       "title": "Square Head Bolts",
       "description": "Special head profiles for equipment connections. Confirm the mating geometry and application requirements before ordering.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/square-head-bolt-photo.jpg",
+      "image": "/assets/products/black-oxide/square-head-bolt-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "special-bolts",
       "categoryIds": [
@@ -1433,7 +1530,7 @@
       "title": "Countersunk Self-Drilling Screws",
       "description": "A drill-point tip combines hole formation and fastening for compatible sheet assemblies. Match the screw to the substrate and thickness.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/countersunk-drilling-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/countersunk-drilling-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "self-drilling-screws",
       "categoryIds": [
@@ -1476,7 +1573,7 @@
       "title": "Hex Head Self-Drilling Screws",
       "description": "A drill-point tip combines hole formation and fastening for compatible sheet assemblies. Match the screw to the substrate and thickness.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/screw-families/hex-head-drilling-screw-photo.jpg",
+      "image": "/assets/products/black-oxide/hex-head-drilling-screw-photo-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "self-drilling-screws",
       "categoryIds": [
@@ -1519,7 +1616,7 @@
       "title": "Phillips Pan Head Machine Screws",
       "description": "Phillips pan head with machine thread; confirm head clearance, thread pitch and mating hole.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/pan-head-machine-screw.jpg",
+      "image": "/assets/products/black-oxide/pan-head-machine-screw-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "machine-screws",
       "categoryIds": [
@@ -1561,7 +1658,7 @@
       "title": "Self-Tapping Screws",
       "description": "Pointed self-tapping screws; confirm substrate, pilot hole and engagement before selecting the thread.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/self-tapping-screw.jpg",
+      "image": "/assets/products/black-oxide/self-tapping-screw-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "self-tapping-screws",
       "categoryIds": [
@@ -1603,7 +1700,7 @@
       "title": "Cone Point Socket Set Screws",
       "description": "Headless socket screws with a cone point; specify the mating recess and positioning requirement.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/cone-point-set-screw.jpg",
+      "image": "/assets/products/black-oxide/cone-point-set-screw-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "set-screws",
       "categoryIds": [
@@ -1645,7 +1742,7 @@
       "title": "Cup Point Socket Set Screws",
       "description": "Headless socket screws with a cup point; confirm the contact surface and holding requirement.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/cup-point-set-screw.jpg",
+      "image": "/assets/products/black-oxide/cup-point-set-screw-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "set-screws",
       "categoryIds": [
@@ -1687,7 +1784,7 @@
       "title": "Dog Point Socket Set Screws",
       "description": "Headless socket screws with a cylindrical dog point; specify tip diameter, length and mating feature.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/dog-point-set-screw.jpg",
+      "image": "/assets/products/black-oxide/dog-point-set-screw-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "set-screws",
       "categoryIds": [
@@ -1729,7 +1826,7 @@
       "title": "Hex Flange Bolts",
       "description": "External hex head with an integral flange; confirm flange diameter, bearing surface and thread.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/hex-flange-bolt.jpg",
+      "image": "/assets/products/black-oxide/hex-flange-bolt-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "flange-bolts",
       "categoryIds": [
@@ -1771,7 +1868,7 @@
       "title": "Carriage Bolts",
       "description": "Round head with a square neck; confirm neck dimensions and the matching hole.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/carriage-bolt.jpg",
+      "image": "/assets/products/black-oxide/carriage-bolt-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "carriage-bolts",
       "categoryIds": [
@@ -1813,7 +1910,7 @@
       "title": "L and J Anchor Bolts",
       "description": "Bent foundation bolts; specify L or J shape, bend dimensions, embedded length and exposed thread.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/anchor-bolt.jpg",
+      "image": "/assets/products/black-oxide/anchor-bolt-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "anchor-bolts",
       "categoryIds": [
@@ -1855,7 +1952,7 @@
       "title": "Nylon Insert Lock Nuts",
       "description": "Hex nuts with a nylon locking insert; confirm thread fit, temperature and assembly requirements.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/lock-nut.jpg",
+      "image": "/assets/products/black-oxide/lock-nut-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "lock-nuts",
       "categoryIds": [
@@ -1897,7 +1994,7 @@
       "title": "Hex Flange Nuts",
       "description": "Hex nuts with an integral flange; specify flange dimensions and serrated or plain bearing surface.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/flange-nut.jpg",
+      "image": "/assets/products/black-oxide/flange-nut-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "flange-nuts",
       "categoryIds": [
@@ -1939,7 +2036,7 @@
       "title": "Hex Coupling Nuts",
       "description": "Elongated hex nuts for threaded connections; confirm length, thread engagement and alignment.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/coupling-nut.jpg",
+      "image": "/assets/products/black-oxide/coupling-nut-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "coupling-nuts",
       "categoryIds": [
@@ -1981,7 +2078,7 @@
       "title": "Split Spring Washers",
       "description": "Split helical washers; specify dimensions and validate their suitability for the complete joint.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/catalog-expansion/spring-washer.jpg",
+      "image": "/assets/products/black-oxide/spring-washer-black-oxide-v1.jpg",
       "status": "published",
       "primaryCategoryId": "spring-washers",
       "categoryIds": [
