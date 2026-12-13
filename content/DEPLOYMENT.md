@@ -5,7 +5,7 @@
 ## 发布流程
 
 ```text
-main 或其他开发分支：源码修改 → commit
+main：修改并提交 → fetch → rebase origin/main → push origin main
   → npm run build:ecs：构建、静态导出、测试
   → 本地预览 static-site/
   → npm run publish:ecs：提交静态产物到 push_remote 并推送
@@ -134,7 +134,7 @@ ECS公网IP ssh-ed25519 服务器公钥完整字符串
 
 ## 日常构建、预览与发布
 
-1. 在开发分支完成修改，提交代码，保持工作区干净。
+1. 在 main 提交修改，保持工作区干净。所有源码分支发布前执行 `git fetch origin` 和 `git rebase origin/main`。如用临时分支，变基后切回 main 并执行 `git merge --ff-only <分支名>`。执行 `git push origin main`，确认远端 main 与源码提交一致。
 2. 执行 `npm run build:ecs`。若生成的已跟踪文件有更新，先检查并提交，再重新构建。
 3. 执行下面命令，打开 http://localhost:8000/ 预览。停止预览服务器用 Ctrl+C。
 

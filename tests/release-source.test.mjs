@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { mkdtempSync, rmSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { checkReleaseSource } from '../scripts/release-source.mjs';
+
+test('release checks the live main tip and rejects stale builds and divergent histories', t => {
+  const root = mkdtempSync(join(tmpdir(), 'nearfastener-check-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const remote = join(root, 'remote');
+  const cwd = join(root, 'local');
+  const git = (...args) => execFileSync('git', ['-c', 'user.name=Test', '-c', 'user.email=test@example.com', '-c', 'commit.gpgsign=false', ...args], { cwd: root, encoding: 'utf8' }).trim();
+  const local = (...args) => git('-C', cwd, ...args);
+  git('init', '-q', '-b', 'main', remote);
+  git('-C', remote, 'commit', '-qm', 'initial', '--allow-empty');
+  git('clone', '-q', remote, cwd);
+  const expected = checkReleaseSource(cwd);
+  assert.equal(checkReleaseSource(cwd, { publish: true, expected }), expected);
+  git('-C', remote, 'commit', '-qm', 'concurrent update', '--allow-empty');
+  assert.throws(() => checkReleaseSource(cwd, { publish: true, expected }), /remote main/);
+  local('switch', '-qc', 'feature');
+  local('commit', '-qm', 'local change', '--allow-empty');
+  assert.throws(() => checkReleaseSource(cwd), /rebase/);
+  local('merge', '-q', '--no-edit', 'origin/main');
+  assert.throws(() => checkReleaseSource(cwd), /linear/);
+  local('switch', '-q', 'main');
+  local('rebase', '-q', 'origin/main');
+  local('commit', '-qm', 'linear change', '--allow-empty');
+  assert.equal(checkReleaseSource(cwd), local('rev-parse', 'HEAD'));
+  assert.throws(() => checkReleaseSource(cwd, { publish: true }), /remote main/);
+  assert.throws(() => checkReleaseSource(cwd, { expected }), /Source changed/);
+  local('switch', '-qc', 'push_remote');
+  assert.throws(() => checkReleaseSource(cwd), /source branch/);
+});

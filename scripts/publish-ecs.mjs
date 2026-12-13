@@ -1,3 +1,4 @@
+import { checkReleaseSource } from './release-source.mjs';
 import { execFileSync } from 'node:child_process';
 import { cpSync, mkdtempSync, mkdirSync, rmSync, existsSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -8,9 +9,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const branch = 'push_remote';
 const dryRun = process.argv.includes('--dry-run');
 const git = (args, cwd = root) => execFileSync('git', args, { cwd, encoding: 'utf8' }).trim();
-if (git(['branch', '--show-current']) === branch) throw new Error('Run publishing from the development branch, not push_remote.');
-if (git(['status', '--porcelain'])) throw new Error('Commit development changes before publishing.');
-const sourceCommit = git(['rev-parse', 'HEAD']);
+const sourceCommit = checkReleaseSource(root, { publish: !dryRun });
 const origin = git(['remote', 'get-url', 'origin']);
 if (!existsSync(join(root, 'static-site/index.html'))) throw new Error('Static export is missing index.html.');
 const marker = join(root, 'static-site/.ecs-build.json');
@@ -44,6 +43,7 @@ try {
     git(['commit', '-m', `Publish static website from ${sourceCommit.slice(0, 7)}`], publishRoot);
     if (dryRun) console.log('Dry run passed: static-only publication commit prepared; nothing pushed.');
     else {
+      checkReleaseSource(root, { publish: true, expected: sourceCommit });
       // No force push: concurrent remote changes cause a safe rejection.
       execFileSync('git', ['push', 'origin', `HEAD:refs/heads/${branch}`], { cwd: publishRoot, stdio: 'inherit' });
       console.log(`Published ${sourceCommit.slice(0, 7)} to ${branch}. ECS workflow will sync the files.`);
