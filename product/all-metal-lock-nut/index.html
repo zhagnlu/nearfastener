@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = {"en":"../../en/product/all-metal-lock-nut/index.html","zh-cn":"../../zh-cn/product/all-metal-lock-nut/index.html","es":"../../es/product/all-metal-lock-nut/index.html","fr":"../../fr/product/all-metal-lock-nut/index.html","de":"../../de/product/all-metal-lock-nut/index.html","pt":"../../pt/product/all-metal-lock-nut/index.html","ru":"../../ru/product/all-metal-lock-nut/index.html","ar":"../../ar/product/all-metal-lock-nut/index.html","ja":"../../ja/product/all-metal-lock-nut/index.html"};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=../../en/product/all-metal-lock-nut/index.html"></noscript>
+</head><body></body></html>

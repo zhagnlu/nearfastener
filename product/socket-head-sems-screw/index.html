@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = {"en":"../../en/product/socket-head-sems-screw/index.html","zh-cn":"../../zh-cn/product/socket-head-sems-screw/index.html","es":"../../es/product/socket-head-sems-screw/index.html","fr":"../../fr/product/socket-head-sems-screw/index.html","de":"../../de/product/socket-head-sems-screw/index.html","pt":"../../pt/product/socket-head-sems-screw/index.html","ru":"../../ru/product/socket-head-sems-screw/index.html","ar":"../../ar/product/socket-head-sems-screw/index.html","ja":"../../ja/product/socket-head-sems-screw/index.html"};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=../../en/product/socket-head-sems-screw/index.html"></noscript>
+</head><body></body></html>

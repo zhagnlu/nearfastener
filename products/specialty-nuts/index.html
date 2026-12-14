@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = {"en":"../../en/products/specialty-nuts/index.html","zh-cn":"../../zh-cn/products/specialty-nuts/index.html","es":"../../es/products/specialty-nuts/index.html","fr":"../../fr/products/specialty-nuts/index.html","de":"../../de/products/specialty-nuts/index.html","pt":"../../pt/products/specialty-nuts/index.html","ru":"../../ru/products/specialty-nuts/index.html","ar":"../../ar/products/specialty-nuts/index.html","ja":"../../ja/products/specialty-nuts/index.html"};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=../../en/products/specialty-nuts/index.html"></noscript>
+</head><body></body></html>

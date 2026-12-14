@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = {"en":"../../en/product/hex-head-sems-bolt/index.html","zh-cn":"../../zh-cn/product/hex-head-sems-bolt/index.html","es":"../../es/product/hex-head-sems-bolt/index.html","fr":"../../fr/product/hex-head-sems-bolt/index.html","de":"../../de/product/hex-head-sems-bolt/index.html","pt":"../../pt/product/hex-head-sems-bolt/index.html","ru":"../../ru/product/hex-head-sems-bolt/index.html","ar":"../../ar/product/hex-head-sems-bolt/index.html","ja":"../../ja/product/hex-head-sems-bolt/index.html"};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=../../en/product/hex-head-sems-bolt/index.html"></noscript>
+</head><body></body></html>

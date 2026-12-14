@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><title>Near Fastener</title>
+<script>
+const paths = {"en":"../../en/product/external-tooth-washer/index.html","zh-cn":"../../zh-cn/product/external-tooth-washer/index.html","es":"../../es/product/external-tooth-washer/index.html","fr":"../../fr/product/external-tooth-washer/index.html","de":"../../de/product/external-tooth-washer/index.html","pt":"../../pt/product/external-tooth-washer/index.html","ru":"../../ru/product/external-tooth-washer/index.html","ar":"../../ar/product/external-tooth-washer/index.html","ja":"../../ja/product/external-tooth-washer/index.html"};
+const query = new URLSearchParams(location.search);
+const code = (query.get('lang') || 'en').toLowerCase();
+query.delete('lang');
+const path = Object.hasOwn(paths, code) ? paths[code] : paths.en;
+const destination = location.protocol === 'file:' ? path : path.replace(/index[.]html$/, '');
+location.replace(destination + (query.size ? '?' + query : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=../../en/product/external-tooth-washer/index.html"></noscript>
+</head><body></body></html>
