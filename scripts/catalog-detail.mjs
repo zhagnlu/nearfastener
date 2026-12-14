@@ -6,9 +6,11 @@ const breadcrumb = (items, title) => `<nav class="catalog-breadcrumb product-bre
 const note = (item) => `<article class="product-note"><h2>${e(item.title)}</h2><p>${e(item.text)}</p></article>`;
 const frame = (title, intro, crumbs, body) => `<main id="main-content" class="flex-1"><div class="pt-20"><section class="product-heading"><div class="max-w-max-content mx-auto px-4 lg:px-8">${breadcrumb(crumbs, title)}<h1>${e(title)}</h1><p>${e(intro)}</p></div></section><section class="product-body max-w-max-content mx-auto px-4 lg:px-8">${body}</section></div></main>\n`;
 
-export function productHeader(catalog, product) {
-  const category = catalog.categories.find(item => item.id === product.primaryCategoryId);
-  return productConfigurator(product, productBreadcrumb(catalog, product), category.title, e);
+export function productPage(catalog, product, specs, body) {
+  return `<main id="main-content" class="flex-1 sc-page"><div class="sc-container">
+      ${productConfigurator(product, productBreadcrumb(catalog, product), specs, e)}
+      ${body}
+      ${productSupport(catalog, product)}</div></main>\n`;
 }
 
 export function productBreadcrumb(catalog, product) {
@@ -54,14 +56,14 @@ export function detailPages(catalog) {
     const standard = (catalog.standards ?? []).find((item) => item.id === product.standardId);
     const technicalNote = standard?.notes.find((item) => item.id === detail.standardNoteId);
     const memberships = product.categoryIds.map(id => categories.get(id)).filter(item => item.status === 'published');
-    const specs = detail.specifications.map(([label, value]) => `<div><dt>${e(label)}</dt><dd>${e(value)}</dd></div>`).join('');
-    const html = `<main id="main-content" class="flex-1 sc-page"><div class="max-w-max-content mx-auto px-4 lg:px-8">
-      ${productHeader(catalog, product)}
-      <section class="sc-review"><h2>Specifications</h2><dl class="product-specs">${specs}</dl>
-      ${standard ? `<a class="product-secondary" href="${e(standard.path)}">Read the standard guide</a>` : ''}</section>
-      <div class="product-classification"><h2>Browse by category</h2><div class="product-tags">${memberships.map(link).join('')}</div></div>
-      <div class="product-notes">${detail.notes.map(note).join('')}${technicalNote ? note(technicalNote) : ''}</div>
-      ${productSupport(catalog, product)}</div></main>\n`;
+    const specs = detail.specifications
+      .filter(([label, value]) => label !== 'Product family' || value !== product.title)
+      .map(([label, value]) => `<div><dt>${e(label)}</dt><dd>${e(value)}</dd></div>`).join('');
+    const review = `<section class="sc-review"><h2>Specifications</h2><dl class="product-specs">${specs}</dl>
+      ${standard ? `<a class="product-secondary" href="${e(standard.path)}">Read the standard guide</a>` : ''}</section>`;
+    const body = `<div class="product-classification"><h2>Browse by category</h2><div class="product-tags">${memberships.map(link).join('')}</div></div>
+      <div class="product-notes">${detail.notes.map(note).join('')}${technicalNote ? note(technicalNote) : ''}</div>`;
+    const html = productPage(catalog, product, review, body);
     pages.set(product.path, { title: `${product.title} | Near Fastener`, description: product.description, file: `${product.path.slice(1)}.html`, catalogGenerated: true, html });
   }
   for (const standard of catalog.standards ?? []) {

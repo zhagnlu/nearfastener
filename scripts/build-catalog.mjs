@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { catalogPages, categoryFacts, homepageCategories, footerCategories } from './catalog.mjs';
 import { customManufacturing } from './custom-manufacturing.mjs';
 import { aboutProductionStory, manufacturingProcessPage, productionMeta, productionRoute } from './manufacturing-gallery.mjs';
-import { rfqContext, productHeader } from './catalog-detail.mjs';
+import { rfqContext, productPage } from './catalog-detail.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 export async function buildCatalog() {
@@ -35,11 +35,9 @@ export async function buildCatalog() {
     const file = join(root, 'content/pages', routes[product.path].file);
     const html = await readFile(file, 'utf8');
     const editable = html.match(/<!-- product-content:start -->[\s\S]*?<!-- product-content:end -->/);
-    if (!editable) throw new Error(`Missing editable product content in ${file}`);
-    const updated = `<main id="main-content" class="flex-1 sc-page"><div class="max-w-max-content mx-auto px-4 lg:px-8">
-      ${productHeader(catalog, product)}
-      ${editable[0]}
-      ${productSupport(catalog, product)}</div></main>\n`;
+    const specs = html.match(/<!-- product-specs:start -->[\s\S]*?<!-- product-specs:end -->/);
+    if (!editable || !specs) throw new Error(`Missing editable product content in ${file}`);
+    const updated = productPage(catalog, product, specs[0], editable[0]);
     if (updated !== html) await writeFile(file, updated);
   }
   for (const [path, meta] of Object.entries(routes).filter(([path, meta]) => path.startsWith('/standards/') && !meta.catalogGenerated)) {

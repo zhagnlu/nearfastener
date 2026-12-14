@@ -122,12 +122,12 @@ function initNearFastener() {
     return value && value.length <= 32 && Number(value) > 0 && Number.isFinite(Number(value)) ? [label + ' ' + value] : [];
   });
   document.querySelectorAll('[data-product-config]').forEach(form => {
-    // Keep floating contact links clear of the quote controls on narrow screens.
+    // Keep floating contact links clear of product details and quote controls.
     if ('IntersectionObserver' in window) {
       const visibility = new IntersectionObserver(([entry]) => {
         form.classList.toggle('sc-in-view', entry.isIntersecting);
       });
-      visibility.observe(form);
+      visibility.observe(form.closest('.sc-grid'));
     }
     const sizes = form.querySelector('.sc-sizes');
     const buttons = form.querySelectorAll('[data-size]');

@@ -60,7 +60,7 @@ function threadControls(mode) {
   </fieldset>`;
 }
 
-export function productConfigurator(product, crumbs, category, escape) {
+export function productConfigurator(product, crumbs, specs, escape) {
   const {selection, detail} = product;
   if (!selection || !['select','full','partial',undefined].includes(selection.thread)) {
     throw new Error('Missing or invalid selection profile: ' + product.id);
@@ -82,17 +82,19 @@ export function productConfigurator(product, crumbs, category, escape) {
     ['surface_treatment','Surface Treatment',null,'',custom ? ['Black Oxide','Zinc Plated','Zinc Flake'] : []],
     ['quantity','Quantity',null,'type="number" min="1" step="1"'],
   ];
-  return `${crumbs}
+  return `<div class="sc-heading">${crumbs}
+      <h1>${title}</h1>
+      <p class="sc-intro">${intro}</p>
+    </div>
     <div class="sc-grid">
       <div class="sc-media"><img src="${escape(product.image)}" width="1200" height="800" alt="${title}">
         ${dimensionGuide(selection.shape, selection.thread === 'partial', dims)}
       </div>
-      <section class="sc-config">
-        <p class="sc-kicker">${escape(custom ? category : product.standard)}</p><h1>${title}</h1>
-        <p class="sc-intro">${intro}</p>
+      <div class="sc-config">
+        ${specs}
         <form action="/rfq" method="get" data-product-request data-product-config>
           <input type="hidden" name="product_id" value="${escape(product.id)}"><input type="hidden" name="lang" value="en" data-request-language><input type="hidden" name="length_unit" value="${selection.inch ? 'in' : 'mm'}">
-          <h2>Specify your requirement</h2>
+          <h2>Request a Quote</h2>
           <div class="sc-fields${dims.length === 3 || dims.length === 5 ? '' : ' sc-pairs'}">${dims.slice(0,dims.length === 5 ? 3 : dims.length).map(field).join('')}</div>${dims.length === 5 ? `<div class="sc-fields sc-pairs">${dims.slice(3).map(field).join('')}</div>` : ''}
           ${shortcuts(selection,escape)}
           ${threadControls(selection.thread)}
@@ -101,6 +103,6 @@ export function productConfigurator(product, crumbs, category, escape) {
           <button class="product-button" type="submit">Continue to RFQ</button>
           <p class="sc-help">${escape(detail?.availability ?? 'Sizes in the standard are reference information. Availability and lead time are confirmed with your quotation.')}</p>
         </form>
-      </section>
+      </div>
     </div>`.replace(/^[ \t]+$/gm, '');
 }

@@ -59,6 +59,21 @@ test('static RFQ uses its canonical directory and retains an offline file fallba
   assert.ok(rfq.includes(`data-rfq-product-id="${id}"`));
 });
 
+test('all product layouts put the title before the image and specifications before the quote form', async () => {
+  for (const item of catalog.products.filter((item) => item.status === 'published')) {
+    const html = await readFile(resolve(root, 'content/pages', routes[item.path].file), 'utf8');
+    const sections = ['class="sc-heading"', '<h1>', 'class="sc-media"', 'class="sc-config"', 'class="sc-review"',
+      item.detail ? 'class="product-specs"' : '<table', 'data-product-config'];
+    let previous = -1;
+    for (const section of sections) {
+      const index = html.indexOf(section);
+      assert.ok(index > previous, `${item.id}: missing or misplaced ${section}`);
+      previous = index;
+    }
+    assert.equal(html.match(/<h1>/g)?.length, 1, item.id);
+  }
+});
+
 test('all product pages carry identity and specification fields into RFQ', async () => {
   for (const item of catalog.products.filter((item) => item.status === 'published')) {
     const html = await readFile(resolve(root, 'content/pages', routes[item.path].file), 'utf8');
