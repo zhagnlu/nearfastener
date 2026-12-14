@@ -508,6 +508,7 @@
       "categoryIds": [
         "hex-bolts"
       ],
+      "selection": {"shape": "hex", "thread": "partial", "diameters": {"partial": ["M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48"]}},
       "attributes": {
         "headStyle": [
           "hex"
@@ -541,6 +542,7 @@
       "categoryIds": [
         "hex-bolts"
       ],
+      "selection": {"shape": "hex", "thread": "partial", "diameters": {"partial": ["M5", "M6", "M8", "M10", "M12", "M14", "M16", "M20", "M24", "M27", "M30", "M36", "M42", "M48"]}},
       "attributes": {
         "headStyle": [
           "hex"
@@ -573,6 +575,7 @@
       "categoryIds": [
         "hex-bolts"
       ],
+      "selection": {"shape": "hex", "thread": "full", "diameters": {"full": ["M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30"]}},
       "attributes": {
         "headStyle": [
           "hex"
@@ -633,6 +636,7 @@
       "categoryIds": [
         "hex-bolts"
       ],
+      "selection": {"shape": "hex", "thread": "partial", "diameters": {"any": ["M5", "M6", "M8", "M10", "M12", "M16", "M20", "M24", "M30", "M36", "M42"]}},
       "attributes": {
         "headStyle": [
           "hex"
@@ -656,6 +660,7 @@
       "categoryIds": [
         "hex-bolts"
       ],
+      "selection": {"shape": "hex", "thread": "full", "diameters": {"full": ["M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48"]}},
       "attributes": {
         "headStyle": [
           "hex"
@@ -708,6 +713,7 @@
         "hex-bolts",
         "high-strength-bolts"
       ],
+      "selection": {"shape": "hex", "diameters": {"any": ["M39", "M42", "M48", "M52", "M56", "M64"]}},
       "attributes": {
         "headStyle": [
           "hex"
@@ -741,6 +747,7 @@
         "hex-bolts",
         "structural-bolts"
       ],
+      "selection": {"shape": "hex", "diameters": {"any": ["M12", "M16", "M20", "M22", "M24", "M27", "M30"]}},
       "attributes": {},
       "technicalGuides": [
         {
@@ -766,6 +773,7 @@
         "hex-bolts",
         "structural-bolts"
       ],
+      "selection": {"shape": "hex", "inch": true, "diameters": {"any": ["1/2\"", "5/8\"", "3/4\"", "7/8\"", "1\"", "1-1/8\"", "1-1/4\"", "1-3/8\"", "1-1/2\""]}},
       "attributes": {}
     },
     {
@@ -780,6 +788,7 @@
       "categoryIds": [
         "hex-nuts"
       ],
+      "selection": {"shape": "nut", "diameters": {"any": ["M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48", "M52", "M56", "M60", "M64"]}},
       "attributes": {}
     },
     {
@@ -794,6 +803,7 @@
       "categoryIds": [
         "stud-bolts"
       ],
+      "selection": {"shape": "rod", "inch": true, "diameters": {"any": ["1/2\"", "5/8\"", "3/4\"", "1\"", "1-1/4\"", "1-1/2\"", "2\"", "2-1/2\"", "3\"", "4\""]}},
       "attributes": {}
     },
     {
@@ -808,6 +818,7 @@
       "categoryIds": [
         "threaded-rods"
       ],
+      "selection": {"shape": "rod", "thread": "full", "diameters": {"any": ["M6", "M8", "M10", "M12", "M16", "M20", "M24", "M30", "M36"]}},
       "attributes": {}
     },
     {
@@ -822,6 +833,7 @@
       "categoryIds": [
         "flat-washers"
       ],
+      "selection": {"shape": "washer", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36"]}},
       "attributes": {}
     },
     {
@@ -838,6 +850,7 @@
         "countersunk-screws",
         "hex-socket-screws"
       ],
+      "selection": {"shape": "sunk", "thread": "select"},
       "attributes": {
         "headStyle": [
           "countersunk"
@@ -896,6 +909,7 @@
       "categoryIds": [
         "hex-socket-screws"
       ],
+      "selection": {"shape": "socket", "thread": "select", "diameters": {"full": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M36"], "partial": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M36", "M42", "M48"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -939,6 +953,7 @@
       "categoryIds": [
         "hex-socket-screws"
       ],
+      "selection": {"shape": "button", "thread": "select", "diameters": {"full": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16"]}},
       "attributes": {
         "headStyle": [
           "button"
@@ -1001,6 +1016,7 @@
       "categoryIds": [
         "hex-socket-screws"
       ],
+      "selection": {"shape": "low", "thread": "select", "diameters": {"full": ["M5", "M6", "M8", "M10", "M12"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1045,6 +1061,7 @@
         "machine-screws",
         "countersunk-screws"
       ],
+      "selection": {"shape": "crossSunk", "thread": "select", "diameters": {"full": ["M3", "M4", "M5", "M6", "M8"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1088,6 +1105,7 @@
       "categoryIds": [
         "machine-screws"
       ],
+      "selection": {"shape": "slot", "thread": "select", "diameters": {"full": ["M8"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1131,6 +1149,7 @@
       "categoryIds": [
         "set-screws"
       ],
+      "selection": {"shape": "flat", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M16"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1174,6 +1193,7 @@
       "categoryIds": [
         "shoulder-screws"
       ],
+      "selection": {"shape": "shoulder", "diameters": {"any": ["M8", "M10", "M12", "M16"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1217,6 +1237,7 @@
       "categoryIds": [
         "thumb-screws"
       ],
+      "selection": {"shape": "thumb"},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1260,6 +1281,7 @@
       "categoryIds": [
         "assembly-screws"
       ],
+      "selection": {"shape": "sems", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1321,6 +1343,7 @@
       "categoryIds": [
         "assembly-screws"
       ],
+      "selection": {"shape": "captive"},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1364,6 +1387,7 @@
       "categoryIds": [
         "hex-socket-screws"
       ],
+      "selection": {"shape": "socketFlange", "thread": "select"},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1407,6 +1431,7 @@
       "categoryIds": [
         "hex-bolts"
       ],
+      "selection": {"shape": "fitted", "diameters": {"any": ["M8", "M10", "M12", "M14", "M16", "M18", "M20", "M24"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1450,6 +1475,7 @@
       "categoryIds": [
         "special-bolts"
       ],
+      "selection": {"shape": "square", "thread": "select"},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1493,6 +1519,7 @@
       "categoryIds": [
         "special-bolts"
       ],
+      "selection": {"shape": "eye", "diameters": {"any": ["M8", "M10", "M12", "M14", "M16", "M20", "M24", "M27", "M30", "M36", "M42", "M48", "M56", "M64"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1536,6 +1563,7 @@
       "categoryIds": [
         "self-drilling-screws"
       ],
+      "selection": {"shape": "drillSunk", "diameters": {"any": ["ST4.2", "ST4.8"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1579,6 +1607,7 @@
       "categoryIds": [
         "self-drilling-screws"
       ],
+      "selection": {"shape": "drill", "diameters": {"any": ["ST4.6", "ST4.8", "ST5.5", "ST6.3"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1622,6 +1651,7 @@
       "categoryIds": [
         "machine-screws"
       ],
+      "selection": {"shape": "pan", "thread": "select", "diameters": {"full": ["M3", "M4", "M5", "M6", "M8"], "partial": ["M5", "M6"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1664,6 +1694,7 @@
       "categoryIds": [
         "self-tapping-screws"
       ],
+      "selection": {"shape": "tap", "diameters": {"any": ["ST2.9", "ST3", "ST3.5", "ST3.9", "ST4", "ST4.2", "ST4.8", "ST5", "ST6", "ST6.3"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1706,6 +1737,7 @@
       "categoryIds": [
         "set-screws"
       ],
+      "selection": {"shape": "cone", "diameters": {"any": ["M4", "M5", "M6", "M8", "M10", "M12", "M14"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1748,6 +1780,7 @@
       "categoryIds": [
         "set-screws"
       ],
+      "selection": {"shape": "cup", "diameters": {"any": ["M4", "M5", "M6", "M8", "M10", "M12", "M16"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1790,6 +1823,7 @@
       "categoryIds": [
         "set-screws"
       ],
+      "selection": {"shape": "dog", "diameters": {"any": ["M4", "M5", "M6", "M8", "M10", "M12", "M16", "M20"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1832,6 +1866,7 @@
       "categoryIds": [
         "flange-bolts"
       ],
+      "selection": {"shape": "flange", "thread": "select", "diameters": {"partial": ["M5", "M8", "M10", "M12", "M14", "M16"], "full": ["M5", "M6", "M8", "M10", "M12", "M14", "M16"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1874,6 +1909,7 @@
       "categoryIds": [
         "carriage-bolts"
       ],
+      "selection": {"shape": "carriage", "thread": "select", "diameters": {"full": ["M6", "M8", "M10", "M12"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1916,6 +1952,7 @@
       "categoryIds": [
         "anchor-bolts"
       ],
+      "selection": {"shape": "anchor", "diameters": {"any": ["M16", "M20", "M24", "M27", "M30"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1958,6 +1995,7 @@
       "categoryIds": [
         "lock-nuts"
       ],
+      "selection": {"shape": "lock", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2000,6 +2038,7 @@
       "categoryIds": [
         "flange-nuts"
       ],
+      "selection": {"shape": "flangeNut", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M24"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2042,6 +2081,7 @@
       "categoryIds": [
         "coupling-nuts"
       ],
+      "selection": {"shape": "coupling", "diameters": {"any": ["M6", "M8", "M10", "M12"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2084,6 +2124,7 @@
       "categoryIds": [
         "spring-washers"
       ],
+      "selection": {"shape": "split", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48", "M56"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2126,6 +2167,7 @@
       "categoryIds": [
         "structural-washers"
       ],
+      "selection": {"shape": "washer"},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2168,6 +2210,7 @@
       "categoryIds": [
         "special-bolts"
       ],
+      "selection": {"shape": "round", "thread": "select"},
       "attributes": {
         "headStyle": [
           "large-round"
@@ -2224,6 +2267,7 @@
         "raised-countersunk-screws",
         "hex-socket-screws"
       ],
+      "selection": {"shape": "raised"},
       "attributes": {
         "headStyle": [
           "raised-countersunk"
@@ -2285,6 +2329,7 @@
       "categoryIds": [
         "special-bolts"
       ],
+      "selection": {"shape": "tee", "thread": "select", "diameters": {"full": ["M6", "M8", "M10", "M12", "M14", "M16"], "partial": ["M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M36"]}},
       "attributes": {
         "headStyle": [
           "t-head"
@@ -2339,6 +2384,7 @@
       "categoryIds": [
         "special-bolts"
       ],
+      "selection": {"shape": "hammer", "thread": "select"},
       "attributes": {
         "headStyle": [
           "hammer-head"
@@ -2393,6 +2439,7 @@
       "categoryIds": [
         "special-bolts"
       ],
+      "selection": {"shape": "swing"},
       "attributes": {
         "headStyle": [
           "eye"
@@ -2452,6 +2499,7 @@
         "machine-screws",
         "hexalobular-screws"
       ],
+      "selection": {"shape": "starPan", "thread": "select"},
       "attributes": {
         "headStyle": [
           "pan"
@@ -2515,6 +2563,7 @@
         "hexalobular-screws",
         "countersunk-screws"
       ],
+      "selection": {"shape": "starSunk", "thread": "select"},
       "attributes": {
         "headStyle": [
           "countersunk"
@@ -2576,6 +2625,7 @@
       "categoryIds": [
         "special-bolts"
       ],
+      "selection": {"shape": "twelve", "thread": "select"},
       "attributes": {
         "headStyle": [
           "twelve-point"

@@ -338,3 +338,84 @@ body:has([data-rfq-submit]) .whatsapp-float { bottom: calc(28px + env(safe-area-
   .production-photo h3 { font-size:1.15rem; margin-bottom:10px; }
   .workshop-preview { padding-block:40px; }
 }
+
+/* Socket head cap screw detail */
+.sc-page { padding-block: 108px 64px; color: #152b42; }
+.sc-page .product-breadcrumb { color: #596c7e; font-size: 13px; margin-bottom: 26px; }
+.sc-page .product-breadcrumb a:hover { color: #ae510f; }
+.sc-grid { display:grid; grid-template-columns: 1fr 1fr; gap: clamp(32px,5vw,84px); }
+.sc-grid > *, .sc-fields label { min-width:0; }
+.sc-media img { width:100%; height:auto; aspect-ratio: 1.51; object-fit:cover; border-radius:10px; }
+.sc-drawing { margin:18px 0 0; padding:18px 24px; background-color:#f6f9fc; background-image:linear-gradient(#32587808 1px,transparent 1px),linear-gradient(90deg,#32587808 1px,transparent 1px); background-size:18px 18px; border:1px solid #dfe6ed; border-radius:10px; }
+.sc-drawing figcaption { font-weight:650; font-size:15px; }
+.sc-drawing svg { width:100%; max-height:164px; margin:6px auto; }
+.sc-drawing div { display:flex; gap:24px; justify-content:center; color:#485e74; font-size:13px; }
+.sc-drawing b:before {content:attr(data-symbol); color:#ac4c08; font:700 15px monospace; margin-inline-end:8px;}
+.sc-kicker { color:#a34909; font-size:13px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; display:flex; align-items:center; gap:10px; }
+.sc-kicker:before {content:''; width:26px; height:3px; background:#d17824;}
+.sc-config h1 {font-size:clamp(32px,3.1vw,46px); line-height:1.15; font-weight:750; margin:12px 0; letter-spacing:-.025em;}
+.sc-intro,.sc-help {color:#50657a; line-height:1.65;}
+.sc-config form { border-top:1px solid #dde4ed; margin-top:22px; padding-top:20px; }
+.sc-config h2,.sc-review h2 {font-size:20px;font-weight:700; margin-bottom:15px;}
+.sc-fields { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px; }
+.sc-fields span { display:block; font-size:14px; font-weight:600; margin-bottom:6px; }
+.sc-fields input { width:100%; border:1px solid #bccad7; border-radius:5px; padding:9px 12px; background:white; color:#152b42; }
+.sc-fields input:focus { outline:2px solid #d27926; outline-offset:1px; }
+.sc-sizes:not([hidden]) { display:flex; flex-wrap:wrap; gap:7px; margin-top:10px; }
+.sc-sizes button {font:600 13px system-ui; padding:7px 12px; background:#f5f8fb; border:1px solid #d8e1e9; border-radius:5px; cursor:pointer; }
+.sc-sizes:not([hidden]) {display:grid; grid-template-columns:repeat(9,minmax(0,1fr));}
+.sc-sizes p {grid-column:1/-1; font-size:13px; line-height:1.5; color:#50657a;}
+.sc-sizes button {padding-inline:0;}
+.sc-sizes button[hidden] {display:none;}
+@media(max-width:1100px){.sc-sizes:not([hidden]) {grid-template-columns:repeat(6,minmax(0,1fr));}}
+.sc-sizes button:hover,.sc-sizes button[aria-pressed=true] {background:#fff3e6;border-color:#c45a0c;color:#9e4200;}
+.sc-pairs {grid-template-columns:repeat(2,minmax(0,1fr));margin:18px 0;}
+.sc-config output:not(:empty) {display:block; font-size:14px; font-weight:600; overflow-wrap:anywhere; margin-bottom:14px;}
+.sc-config .product-button {width:100%;background:#b85209; font-size:16px; }
+.sc-config .product-button:after { content:'→';margin-inline-start:14px; }
+.sc-config .product-button:hover {background:#933b06;}
+.sc-help {font-size:13px; margin-top:10px;}
+.sc-review {margin-top:42px; border-top:1px solid #dbe4ec; padding-top:26px;}
+.sc-review .product-specs > div {grid-template-columns:1fr 2.5fr;}
+@media(max-width:900px){
+  .sc-grid {grid-template-columns:1fr;gap:20px;}
+  .sc-page {padding-top:86px;}
+  .sc-media {display:contents;}
+  .sc-media img {max-height:340px;}
+  .sc-drawing {order:3; margin:0; padding:14px;}
+  .sc-page .product-breadcrumb {margin-bottom:16px;gap:6px;font-size:12px;}
+  .sc-fields {gap:10px;align-items:end;}
+  .sc-fields input {padding:10px 8px;font-size:16px;}
+  .sc-sizes button {padding:9px 0;}
+  .sc-config h1 {font-size:29px;}
+  .sc-review .product-specs > div {grid-template-columns:1fr;gap:4px;}
+}
+@media(max-width:1200px){
+  body:has(.sc-in-view) :is(.quick-contact,.whatsapp-float) {display:none;}
+}
+.sc-drawing figcaption {display:flex; justify-content:space-between; gap:10px; align-items:baseline;}
+.sc-drawing small {font-weight:400; color:#526679;}
+.sc-drawing div {flex-wrap:wrap; gap:10px 20px;}
+.sc-drawing strong:not(:empty) {margin-inline-start:6px; color:#9f4605; overflow-wrap:anywhere;}
+.sc-thread {margin-top:16px;min-width:0;}
+.sc-thread legend,.sc-thread-length span {font-size:14px; font-weight:600; margin-bottom:6px;}
+.sc-switch {display:flex; padding:4px; border-radius:7px; background:#eef3f7; gap:4px;}
+.sc-switch label {flex:1; position:relative; display:flex; cursor:pointer;}
+.sc-switch input {position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer;}
+.sc-switch span {display:grid; place-items:center; width:100%; font-size:14px; text-align:center; padding:7px 2px; border-radius:5px; color:#465e73;}
+.sc-switch input:checked + span {color:white; background:#183551; font-weight:600;}
+.sc-switch input:focus-visible + span {outline:2px solid #c45a0c;outline-offset:2px;}
+.sc-thread-length:not([hidden]) {display:flex; align-items:center; gap:16px; margin-top:10px;}
+.sc-thread-length input {border:1px solid #bccad7; border-radius:5px; padding:8px 10px; width:38%;}
+.sc-thread-length span {margin:0;}
+.sc-config output:not(:empty) {border-inline-start:3px solid #c66212; padding:9px 12px; background:#f6f8fb;line-height:1.6;}
+@media(min-width:901px){.sc-media {align-self:start; position:sticky; top:98px;}}
+.sc-page :is(h1,h2,h3,p,td,dd,span,strong) { overflow-wrap:anywhere; }
+.sc-page .product-classification h2,.sc-page .product-notes h2 {font-size:20px; font-weight:700; margin-bottom:12px;}
+.sc-page .product-breadcrumb a {min-width:0; overflow-wrap:anywhere;}
+.sc-review td {white-space:normal; width:auto;}
+.sc-config .sc-inch:not([hidden]) {grid-template-columns:repeat(auto-fit,minmax(74px,1fr));}
+.sc-fields {align-items:end;}
+.sc-media img {object-fit:contain; background:#f7f8fa;}
+.sc-drawing div>span {min-width:0;}
+@media(max-width:640px){.sc-page .sc-review td:first-child {max-width:38vw;}}

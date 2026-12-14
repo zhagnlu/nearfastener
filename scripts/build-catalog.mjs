@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { catalogPages, categoryFacts, homepageCategories, footerCategories } from './catalog.mjs';
 import { customManufacturing } from './custom-manufacturing.mjs';
 import { aboutProductionStory, manufacturingProcessPage, productionMeta, productionRoute } from './manufacturing-gallery.mjs';
-import { rfqContext, productBreadcrumb, productRequest } from './catalog-detail.mjs';
+import { rfqContext, productHeader } from './catalog-detail.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 export async function buildCatalog() {
@@ -34,11 +34,12 @@ export async function buildCatalog() {
   for (const product of catalog.products.filter((item) => item.status === 'published' && !item.detail)) {
     const file = join(root, 'content/pages', routes[product.path].file);
     const html = await readFile(file, 'utf8');
-    let updated = html.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/, productBreadcrumb(catalog, product));
-    updated = updated.replaceAll('href="/rfq"', `href="/rfq?product_id=${encodeURIComponent(product.id)}"`);
-    const requestMarker = /<!-- product-request:start -->[\s\S]*?<!-- product-request:end -->/;
-    const requestBlock = `<!-- product-request:start --><div class="max-w-max-content mx-auto px-4 lg:px-8 pb-12">${productSupport(catalog, product)}${productRequest(product)}</div><!-- product-request:end -->`;
-    updated = requestMarker.test(updated) ? updated.replace(requestMarker, requestBlock) : updated.replace('</main>', `${requestBlock}</main>`);
+    const editable = html.match(/<!-- product-content:start -->[\s\S]*?<!-- product-content:end -->/);
+    if (!editable) throw new Error(`Missing editable product content in ${file}`);
+    const updated = `<main id="main-content" class="flex-1 sc-page"><div class="max-w-max-content mx-auto px-4 lg:px-8">
+      ${productHeader(catalog, product)}
+      ${editable[0]}
+      ${productSupport(catalog, product)}</div></main>\n`;
     if (updated !== html) await writeFile(file, updated);
   }
   for (const [path, meta] of Object.entries(routes).filter(([path, meta]) => path.startsWith('/standards/') && !meta.catalogGenerated)) {

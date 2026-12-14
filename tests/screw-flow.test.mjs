@@ -64,6 +64,28 @@ test('all product pages carry identity and specification fields into RFQ', async
     const html = await readFile(resolve(root, 'content/pages', routes[item.path].file), 'utf8');
     assert.equal((html.match(/data-product-request/g) ?? []).length, 1, item.id);
     assert.ok(html.includes(`name="product_id" value="${item.id}"`), item.id);
-    for (const name of ['diameter', 'length', 'material', 'property_class', 'surface_treatment', 'quantity']) assert.ok(html.includes(`name="${name}"`), `${item.id}/${name}`);
+    const common = ['diameter', 'material', 'property_class', 'surface_treatment', 'quantity'];
+    const dimensions = item.id.includes('washer') ? ['bore','outside','thickness']
+      : item.id.includes('nut') ? ['height','thread_pitch']
+      : item.id === 'shoulder-screw' ? ['shoulder_d','shoulder_l','thread_pitch']
+      : ['length'];
+    for (const name of [...common, ...dimensions]) assert.ok(html.includes(`name="${name}"`), `${item.id}/${name}`);
+    assert.equal(html.includes('name="length"'), dimensions.includes('length'), item.id);
+    assert.equal(html.includes('name="thread_type"'), !!item.selection.thread, item.id);
+    assert.equal(html.includes('name="length_unit" value="in"'), item.id.includes('astm'), item.id);
+    if (item.id.includes('washer')) assert.ok(!html.includes('name="thread_pitch"'));
+    assert.match(html, /class="sc-drawing"/);
   }
+});
+
+test('size shortcuts are restricted to the matching product and thread group', () => {
+  const pages = catalogPages(catalog, routes);
+  const detail = id => pages.get('/product/' + id).html;
+  assert.match(detail('socket-cap-screw'), /data-size="M48" data-threads="partial"/);
+  assert.match(detail('socket-cap-screw'), /data-size="M6" data-threads="full partial"/);
+  assert.match(detail('self-tapping-screw'), /data-size="ST4.2"/);
+  assert.doesNotMatch(detail('hex-head-drilling-screw'), /data-size="M/);
+  assert.doesNotMatch(detail('square-head-bolt'), /data-size=/);
+  assert.doesNotMatch(detail('din-933-hex-bolt'), /value="partial"/);
+  assert.match(detail('din-933-hex-bolt'), /name="thread_type" value="full"/);
 });

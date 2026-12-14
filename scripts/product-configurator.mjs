@@ -1,0 +1,91 @@
+import { dimensionGuide } from './dimension-guide.mjs';
+
+const decimal = 'type="number" min="0.01" step="any"';
+function field([name, label, , attrs = '', options = []]) {
+  return `<label><span>${label}</span><input name="${name}" maxlength="160" ${attrs} ${options.length ? `list="sc-${name}"` : ''}>
+  ${options.length ? `<datalist id="sc-${name}">${options.map(value => `<option>${value}</option>`).join('')}</datalist>` : ''}</label>`;
+}
+
+function measurements({shape, inch}) {
+  const diameter = ['diameter','Diameter','d','dir="ltr"'];
+  const pitch = ['thread_pitch','Thread Pitch','P',decimal + ' placeholder="mm"'];
+  const length = ['length','Length (mm)','L',decimal];
+  if (inch) return [diameter,['length','Length (in)','L','dir="ltr"'],['thread_pitch','Threads per inch','TPI','type="number" min="1" step="1"']];
+  if (['nut','flangeNut','coupling','lock'].includes(shape)) return [diameter,pitch,['height','Nut height (mm)','m',decimal]];
+  if (['washer','split'].includes(shape)) return [
+    ['diameter','Bolt size','M','dir="ltr"'],['bore','Inside diameter (mm)','d',decimal],
+    ['outside','Outside diameter (mm)','D',decimal],['thickness','Thickness (mm)','t',decimal],
+  ];
+  if (shape === 'shoulder') return [diameter, pitch,['shoulder_d','Shoulder diameter (mm)','D',decimal],['shoulder_l','Shoulder length (mm)','L',decimal]];
+  if (['tap','drill','drillSunk'].includes(shape)) return [diameter,length];
+  return [diameter,length,pitch];
+}
+
+function shortcuts({diameters = {}, inch, thread}, escape) {
+  const sizes = [...new Set(Object.values(diameters).flat())];
+  if (!sizes.length) return '';
+  if (!inch) sizes.sort((a,b) => a.localeCompare(b, 'en', {numeric:true}));
+  const buttons = sizes.map(size => {
+    const types = Object.keys(diameters).filter(type => diameters[type].includes(size));
+    return `<button type="button" dir="ltr" data-size="${escape(size)}" data-threads="${types.join(' ')}" aria-pressed="false">${escape(size)}</button>`;
+  });
+  return `<div class="sc-sizes${inch ? ' sc-inch' : ''}" hidden>
+  <p>${thread === 'select' ? 'Suggested diameters vary by thread type. Enter other sizes manually. Availability is subject to review.' : 'Reference sizes only. Enter other sizes manually. Availability is subject to review.'}</p>
+  ${buttons.join('')}</div>`;
+}
+
+function threadControls(mode) {
+  if (!mode) return '';
+  const choices = [['','To be confirmed'],['full','Full thread'],['partial','Partial thread']];
+  const picker = mode === 'select' ? `<div class="sc-switch">${choices.map(([value,label]) =>
+    `<label><input type="radio" name="thread_type" value="${value}"${!value ? ' checked' : ''}><span>${label}</span></label>`
+  ).join('')}</div>` : `<input type="hidden" name="thread_type" value="${mode}"><strong>${mode === 'full' ? 'Full thread' : 'Partial thread'}</strong>`;
+  return `<fieldset class="sc-thread" hidden><legend>Thread</legend>${picker}
+    <label class="sc-thread-length" hidden><span>Threaded length (mm)</span><input ${decimal} name="thread_length" disabled></label>
+  </fieldset>`;
+}
+
+export function productConfigurator(product, crumbs, category, escape) {
+  const {selection, detail} = product;
+  if (!selection || !['select','full','partial',undefined].includes(selection.thread)) {
+    throw new Error('Missing or invalid selection profile: ' + product.id);
+  }
+  for (const [group, values] of Object.entries(selection.diameters ?? {})) {
+    if (!['any','partial','full'].includes(group) || !Array.isArray(values) ||
+        !values.every(size => typeof size === 'string' && size.trim()) || new Set(values).size !== values.length) {
+      throw new Error('Invalid diameter suggestions: ' + product.id);
+    }
+  }
+  const dims = measurements(selection);
+  const title = escape(product.title);
+  const intro = selection.shape === 'socket' ? 'Measure length from under the head. Check head clearance and access for the hex key.' : escape(product.description);
+  const washer = ['washer','split'].includes(selection.shape);
+  const custom = product.standard === 'Drawing / specification';
+  const fields = [
+    ['material','Material',null,'',custom ? ['Carbon Steel','Alloy Steel','Stainless steel'] : []],
+    ['property_class',washer ? 'Hardness' : 'Property Class'],
+    ['surface_treatment','Surface Treatment',null,'',custom ? ['Black Oxide','Zinc Plated','Zinc Flake'] : []],
+    ['quantity','Quantity',null,'type="number" min="1" step="1"'],
+  ];
+  return `${crumbs}
+    <div class="sc-grid">
+      <div class="sc-media"><img src="${escape(product.image)}" width="1200" height="800" alt="${title}">
+        ${dimensionGuide(selection.shape, selection.thread === 'partial', dims)}
+      </div>
+      <section class="sc-config">
+        <p class="sc-kicker">${escape(custom ? category : product.standard)}</p><h1>${title}</h1>
+        <p class="sc-intro">${intro}</p>
+        <form action="/rfq" method="get" data-product-request data-product-config>
+          <input type="hidden" name="product_id" value="${escape(product.id)}"><input type="hidden" name="lang" value="en" data-request-language><input type="hidden" name="length_unit" value="${selection.inch ? 'in' : 'mm'}">
+          <h2>Specify your requirement</h2>
+          <div class="sc-fields${dims.length === 3 ? '' : ' sc-pairs'}">${dims.map(field).join('')}</div>
+          ${shortcuts(selection,escape)}
+          ${threadControls(selection.thread)}
+          <div class="sc-fields sc-pairs">${fields.map(field).join('')}</div>
+          <output dir="auto" aria-live="polite"></output>
+          <button class="product-button" type="submit">Continue to RFQ</button>
+          <p class="sc-help">${escape(detail?.availability ?? 'Sizes in the standard are reference information. Availability and lead time are confirmed with your quotation.')}</p>
+        </form>
+      </section>
+    </div>`.replace(/^[ \t]+$/gm, '');
+}

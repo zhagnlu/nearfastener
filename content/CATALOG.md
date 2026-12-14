@@ -106,3 +106,10 @@
 大圆头、T 型头、锤头、活节和十二角头归入特殊头型螺栓。T 型头与锤头分别说明槽内配合和旋转空间；活节与吊环分别维护，活节页不作吊装承诺。原有半圆头内六角保留产品 ID 与 URL，补充头型及驱动属性，说明不能仅凭“盘头”俗称将不同轮廓直接互换。对照表见 `docs/head-style-coverage.md`。
 
 新增效果图保存在 `public/assets/products/head-style-expansion/*-v1.jpg`，内置 image_gen 原始 PNG、完整提示词与实际尺寸记录于 `head-style-expansion-imagery.json`。照片风格沿用暖灰台面和柔和车间背景；页面显示 AI 外观效果图说明，不作为加工尺寸或实拍凭据。未新增未经确认的标准编号、尺寸范围或性能等级。
+
+## 产品选型与尺寸图（2026-12-14）
+
+- 在产品的 `selection` 中选择 `shape`，对应 `scripts/dimension-guide.mjs` 的示意图。图形只说明填写位置，不提供加工尺寸或公差。
+- `diameters` 按 `full`、`partial` 或 `any` 保存原样显示的询价建议。无可靠对照时省略，保留手动输入。区分 M、ST、英寸和垫圈配套规格，禁止以快捷按钮推断库存、可用长度、螺距或认证。数据来源见内部调研记录。
+- `thread` 可为 `select`、`full`、`partial` 或省略。固定牙型不提供切换。英制产品设 `inch: true`。询价单将附加尺寸写入可编辑的留言。
+- `scripts/product-configurator.mjs` 生成选型区。无 `detail` 的手写详情页仅编辑 `<!-- product-content:start -->` 和 `<!-- product-content:end -->` 之间的规格表和扩展内容。区间外由构建脚本重建。
