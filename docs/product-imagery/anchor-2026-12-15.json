@@ -1,0 +1,21 @@
+{
+  "tool": "built-in image_gen",
+  "kind": "Illustrative render only",
+  "output": "1200x800 WebP",
+  "items": [
+    {
+      "n": 37,
+      "id": "anchor-bolt",
+      "source": "/assets/products/black-oxide/anchor-bolt-black-oxide-v1.jpg",
+      "original": "original/anchor-bolt-black-oxide-v1.jpg",
+      "status": "摆放复核",
+      "duplicate": false,
+      "candidate": "37.png",
+      "prompt": "Edit this reference industrial photograph to solve the impossible levitating long stems. Change camera angle COMPLETELY to a straight-down 90 degree overhead flat lay photograph: the entire frame is the single continuous warm honey tan workshop tabletop from the source with a subtle worn wood grain. No horizon, no window visible, no distant background, no wall, no table edge, no props. Lay BOTH black steel foundation anchor bolts absolutely FLAT on this surface in the same horizontal plane, their entire lengths and threaded tips in contact with the tabletop. Photograph exactly TWO separate solid round rods. Landscape 3:2. Arrange one above the other like two parallel horizontal lines running from LEFT to RIGHT, offset enough so bends do not overlap. Left ends are bent, the long straight shanks run horizontally to the right and only the last 23% of each at far right has crisp fine external machine threading. Upper rod is a true L anchor with a clean 90 degree radiused bend at left into a short perpendicular leg pointing toward the top edge of the frame. Lower rod is a true J anchor with one smooth planar 180-degree rounded hook at left curling up and returning a short distance parallel to the long straight shank, open gap. All ends blunt. Preserve the reference dark satin forged black oxide metal tones, consistent stock diameters and realistic length to thickness proportions. No nuts or washers. Entire lengths sharp and uncropped, 10% margins. Soft overhead light. IMPORTANT: thin very tight dark contact shadows hugging the underside silhouette continuously along BOTH entire rods, including the threaded tips, no detached or long cast shadows. No lettering or graphics.\n",
+      "note": "原图仅弯头贴住台面，两根长杆向上倾斜却没有支撑。候选图采用正上方俯拍，L 型在上，J 型在下，两根平放。",
+      "output": "/assets/products/anchor-bolts/anchor-bolt-overhead-v20261215.webp",
+      "input": "reference/information-research/geometry-2026-12-15/37.png",
+      "sha256": "96394963a9c337cb54e2e9b6648dd6436112f411a4156f540e8367408063417b"
+    }
+  ]
+}

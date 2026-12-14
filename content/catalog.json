@@ -215,7 +215,7 @@
       "path": "/products/anchor-bolts",
       "title": "Anchor Bolts",
       "description": "L-shaped, J-shaped, and headed anchor bolts for concrete foundations and steel column bases.",
-      "image": "/assets/products/black-oxide/anchor-bolt-black-oxide-v1.jpg",
+      "image": "/assets/products/anchor-bolts/anchor-bolt-overhead-v20261215.webp",
       "status": "published",
       "kind": "type",
       "parentId": "bolts",
@@ -1979,7 +1979,7 @@
       "title": "L and J Anchor Bolts",
       "description": "Bent foundation bolts; specify L or J shape, bend dimensions, embedded length and exposed thread.",
       "standard": "Drawing / specification",
-      "image": "/assets/products/black-oxide/anchor-bolt-black-oxide-v1.jpg",
+      "image": "/assets/products/anchor-bolts/anchor-bolt-overhead-v20261215.webp",
       "status": "published",
       "primaryCategoryId": "anchor-bolts",
       "categoryIds": [
