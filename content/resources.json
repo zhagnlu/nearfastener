@@ -536,7 +536,7 @@
       "topic": "finishes",
       "title": "High-Strength Fastener Coatings: Hydrogen Embrittlement Review",
       "summary": "Review coating processes, inspection requirements and application conditions together before placing a bulk order.",
-      "image": "/assets/products/high-strength-bolts/high-strength-hex-bolt-42crmo-63a7ff09.jpg",
+      "image": "/assets/products/hex-bolts/gb-t-32076-7-high-strength-bolt-v20261215.webp",
       "updated": "2026-10-09",
       "relatedProducts": [
         "gb-t-32076-7-high-strength-bolt",
@@ -578,7 +578,8 @@
           "label": "High-Strength Fastener Coatings: Hydrogen Embrittlement Review — Bossard",
           "url": "https://www.bossard.com/global-en/knowledge-hub/resources/download-center/white-papers/hydrogen-embrittlement/"
         }
-      ]
+      ],
+      "imageKind": "generated"
     }
   ]
 }
