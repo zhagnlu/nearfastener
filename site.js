@@ -104,6 +104,80 @@ function initNearFastener() {
     });
   }
 
+  const threadDescription = (type, length) => {
+    if (type === 'full') return t('Full thread');
+    if (type !== 'partial') return '';
+    return t('Partial thread') + (length && /^\d+(?:\.\d+)?$/.test(length) ? ' · ' + t('Threaded length (mm)') + ' ' + length : '');
+  };
+  const extraDimensions = {
+    height: t('Nut height (mm)'), bore: t('Inside diameter (mm)'), outside: t('Outside diameter (mm)'),
+    thickness: t('Thickness (mm)'), shoulder_d: t('Shoulder diameter (mm)'), shoulder_l: t('Shoulder length (mm)'),
+  };
+  const dimensionNotes = get => Object.entries(extraDimensions).flatMap(([name,label]) => {
+    const value = get(name);
+    return value && value.length <= 32 && Number(value) > 0 && Number.isFinite(Number(value)) ? [label + ' ' + value] : [];
+  });
+  document.querySelectorAll('[data-product-config]').forEach(form => {
+    // Keep floating contact links clear of the quote controls on narrow screens.
+    if ('IntersectionObserver' in window) {
+      const visibility = new IntersectionObserver(([entry]) => {
+        form.classList.toggle('sc-in-view', entry.isIntersecting);
+      });
+      visibility.observe(form);
+    }
+    const sizes = form.querySelector('.sc-sizes');
+    const buttons = form.querySelectorAll('[data-size]');
+    const field = name => form.elements.namedItem(name)?.value.trim() || '';
+    const update = () => {
+      const type = field('thread_type');
+      // Keep custom input intact when the buyer changes thread type.
+      buttons.forEach(button => {
+        button.hidden = Boolean(type) && !button.dataset.threads.split(' ').includes(type);
+        button.setAttribute('aria-pressed', String(button.dataset.size === field('diameter').toUpperCase()));
+      });
+      if (sizes) sizes.hidden = !Array.from(buttons).some(button => !button.hidden);
+      const partial = type === 'partial';
+      const threaded = form.elements.namedItem('thread_length');
+      if (threaded) threaded.disabled = !partial;
+      if (threaded) threaded.parentElement.hidden = !partial;
+      const length = Number(field('length'));
+      const threadLength = Number(field('thread_length'));
+      const invalid = partial && length > 0 && threadLength >= length;
+      threaded?.setCustomValidity(invalid ? t('Threaded length must be shorter than the screw length.') : '');
+      const drawing = form.closest('.sc-grid').querySelector('.sc-drawing');
+      drawing.querySelectorAll('[data-reading]').forEach(node => {
+        node.textContent = field(node.dataset.reading);
+      });
+      const outside = form.elements.namedItem('outside');
+      outside?.setCustomValidity(field('outside') && Number(field('outside')) <= Number(field('bore'))
+        ? t('Outside diameter must exceed inside diameter.') : '');
+      const hatch = drawing.querySelector('[data-hatch]');
+      if (hatch && threaded) {
+        const left = Number(hatch.dataset.left), right = Number(hatch.dataset.right);
+        const ratio = partial ? (!invalid && length && threadLength ? threadLength / length : 0.6) : 1;
+        const start = Math.min(right - 10, Math.round(right - (right - left) * ratio));
+        const lines = [];
+        for (let x = right-2; x >= start+6; x -= 9) lines.push(`M${x} 51l-6 48`);
+        hatch.querySelector('path').setAttribute('d', `M${start} 56H${right}M${start} 94H${right}M${start} 51V99${lines.join('')}`);
+      }
+      const dimensions = [field('diameter'), field('length') && field('length') + ' ' + field('length_unit')].filter(Boolean).join(' × ');
+      const pitch = field('thread_pitch');
+      form.querySelector('output').textContent = [
+        dimensions, pitch && (field('length_unit') === 'in' ? pitch + ' TPI' : 'P ' + pitch + ' mm'),
+        ...dimensionNotes(field), threadDescription(type, field('thread_length')), field('material'),
+        field('property_class'), field('surface_treatment'), field('quantity') && t('Quantity') + ' ' + field('quantity'),
+      ].filter(Boolean).join('  /  ');
+    };
+    buttons.forEach(button => button.addEventListener('click', () => {
+      form.elements.namedItem('diameter').value = button.dataset.size;
+      update();
+    }));
+    const threads = form.querySelector('.sc-thread');
+    if (threads) threads.hidden = false;
+    form.addEventListener('input', update);
+    update();
+  });
+
   document.querySelectorAll('[data-preview-form]').forEach((form) => {
     if (form.dataset.previewForm === 'rfq') {
       const params = new URLSearchParams(location.search);
@@ -111,6 +185,14 @@ function initNearFastener() {
       if (product) {
         form.querySelector('[data-rfq-context]').hidden = false;
         product.hidden = false;
+        if (product.dataset.rfqProductId.includes('washer')) {
+          form.querySelector('label[for="field-property_class"]').textContent = t('Hardness');
+          form.elements.namedItem('property_class').removeAttribute('placeholder');
+          form.querySelector('label[for="field-diameter"]').textContent = t('Bolt size');
+        }
+        const notes = [threadDescription(params.get('thread_type'), params.get('thread_length')), ...dimensionNotes(name => params.get(name))].filter(Boolean);
+        const message = form.elements.namedItem('message');
+        if (notes.length && !message.value) message.value = notes.join('\n');
         const productField = form.elements.namedItem('product');
         const automaticTitle = product.dataset.productTitle;
         productField.value = automaticTitle;
@@ -118,6 +200,10 @@ function initNearFastener() {
         for (const name of ['diameter', 'length', 'thread_pitch', 'material', 'property_class', 'surface_treatment', 'quantity']) {
           const value = params.get(name);
           if (value && value.length <= 160) {
+            if (params.get('length_unit') === 'in' && ['length','thread_pitch'].includes(name)) {
+              form.elements.namedItem(name).value = value + (name === 'length' ? ' in' : ' TPI');
+              continue;
+            }
             form.elements.namedItem(name).value = name === 'length' && params.get('length_unit') === 'mm' && /^\d+(?:\.\d+)?$/.test(value) ? `${value} mm` : value;
           }
         }
