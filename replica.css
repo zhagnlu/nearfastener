@@ -340,23 +340,29 @@ body:has([data-rfq-submit]) .whatsapp-float { bottom: calc(28px + env(safe-area-
 }
 
 /* Socket head cap screw detail */
-.sc-page { padding-block: 108px 64px; color: #152b42; }
-.sc-page .product-breadcrumb { color: #596c7e; font-size: 13px; margin-bottom: 26px; }
-.sc-page .product-breadcrumb a:hover { color: #ae510f; }
-.sc-grid { display:grid; grid-template-columns: 1fr 1fr; gap: clamp(32px,5vw,84px); }
+.sc-page {padding-block:64px; color:#152b42;}
+@media(min-width:1024px){.sc-page {padding-top:80px;}}
+.sc-container {width:90%; max-width:1180px; margin-inline:auto;}
+.sc-heading {
+  padding-block:18px 26px; background:#152740; color:white;
+  box-shadow:0 0 0 100vmax #152740; clip-path:inset(0 -100vmax);
+}
+.sc-heading .product-breadcrumb {color:#bccad9; font-size:13px; margin:0;}
+.sc-heading h1 {font-size:clamp(30px,3vw,38px); line-height:1.14; font-weight:750; letter-spacing:-.035em; margin:18px 0 8px;}
+.sc-intro {color:#dce6f1; line-height:1.55;}
+.sc-grid {display:grid; grid-template-columns:42% minmax(0,1fr); gap:42px; margin-top:30px;}
 .sc-grid > *, .sc-fields label { min-width:0; }
-.sc-media img { width:100%; height:auto; aspect-ratio: 1.51; object-fit:cover; border-radius:10px; }
+.sc-media img { width:100%; height:auto; aspect-ratio: 1.51; border-radius:10px; }
 .sc-drawing { margin:18px 0 0; padding:18px 24px; background-color:#f6f9fc; background-image:linear-gradient(#32587808 1px,transparent 1px),linear-gradient(90deg,#32587808 1px,transparent 1px); background-size:18px 18px; border:1px solid #dfe6ed; border-radius:10px; }
 .sc-drawing figcaption { font-weight:650; font-size:15px; }
 .sc-drawing svg { width:100%; max-height:164px; margin:6px auto; }
 .sc-drawing div { display:flex; gap:24px; justify-content:center; color:#485e74; font-size:13px; }
 .sc-drawing b:before {content:attr(data-symbol); color:#ac4c08; font:700 15px monospace; margin-inline-end:8px;}
-.sc-kicker { color:#a34909; font-size:13px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; display:flex; align-items:center; gap:10px; }
-.sc-kicker:before {content:''; width:26px; height:3px; background:#d17824;}
-.sc-config h1 {font-size:clamp(32px,3.1vw,46px); line-height:1.15; font-weight:750; margin:12px 0; letter-spacing:-.025em;}
-.sc-intro,.sc-help {color:#50657a; line-height:1.65;}
-.sc-config form { border-top:1px solid #dde4ed; margin-top:22px; padding-top:20px; }
-.sc-config h2,.sc-review h2 {font-size:20px;font-weight:700; margin-bottom:15px;}
+.sc-help {color:#50657a; line-height:1.65;}
+.sc-config form {background:#f3f6fa; border:1px solid #d8e1ed; border-radius:10px; margin-top:22px; padding:20px;}
+.sc-config h2 {font-size:21px; line-height:1.25; font-weight:700; margin-bottom:15px; padding-inline-start:12px; border-inline-start:4px solid #ed7411;}
+.sc-review h2 {margin-bottom:10px;}
+.sc-review .product-secondary {display:inline-block; margin-top:12px;}
 .sc-fields { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px; }
 .sc-fields span { display:block; font-size:14px; font-weight:600; margin-bottom:6px; }
 .sc-fields input { width:100%; border:1px solid #bccad7; border-radius:5px; padding:9px 12px; background:white; color:#152b42; }
@@ -375,29 +381,37 @@ body:has([data-rfq-submit]) .whatsapp-float { bottom: calc(28px + env(safe-area-
 .sc-config .product-button:after { content:'→';margin-inline-start:14px; }
 .sc-config .product-button:hover {background:#933b06;}
 .sc-help {font-size:13px; margin-top:10px;}
-.sc-review {margin-top:42px; border-top:1px solid #dbe4ec; padding-top:26px;}
-.sc-review .product-specs > div {grid-template-columns:1fr 2.5fr;}
+.sc-review .product-specs > div {grid-template-columns:31% 1fr; padding:8px 0;}
+.sc-review table {width:100%; table-layout:fixed;}
+.sc-review td {padding-block:9px; white-space:normal; width:auto;}
+.sc-review td:first-child {width:34%; padding-inline:0 10px;}
 @media(max-width:900px){
-  .sc-grid {grid-template-columns:1fr;gap:20px;}
-  .sc-page {padding-top:86px;}
-  .sc-media {display:contents;}
+  .sc-container {width:calc(100% - 32px);}
+  .sc-heading {padding-block:14px 18px;}
+  .sc-heading h1 {font-size:28px; margin:12px 0 7px;}
+  .sc-heading .product-breadcrumb {gap:6px; font-size:13px;}
+  .sc-intro {font-size:14px;}
+  .sc-grid {grid-template-columns:minmax(0,1fr); gap:18px; margin-top:18px;}
+  .sc-media,.sc-config {display:contents;}
   .sc-media img {max-height:340px;}
   .sc-drawing {order:3; margin:0; padding:14px;}
-  .sc-page .product-breadcrumb {margin-bottom:16px;gap:6px;font-size:12px;}
+  .sc-config form {order:4; margin:0; padding:12px; min-width:0;}
   .sc-fields {gap:10px;align-items:end;}
   .sc-fields input {padding:10px 8px;font-size:16px;}
   .sc-sizes button {padding:9px 0;}
-  .sc-config h1 {font-size:29px;}
-  .sc-review .product-specs > div {grid-template-columns:1fr;gap:4px;}
 }
-@media(max-width:1200px){
-  body:has(.sc-in-view) :is(.quick-contact,.whatsapp-float) {display:none;}
+@media(max-width:480px){
+  .sc-media img {max-height:210px;}
+  .sc-review .product-specs > div {gap:10px;}
+  .sc-review td:first-child {width:39%;}
 }
+body:has(.sc-in-view) :is(.quick-contact,.whatsapp-float) {display:none;}
 .sc-drawing figcaption {display:flex; justify-content:space-between; gap:10px; align-items:baseline;}
 .sc-drawing small {font-weight:400; color:#526679;}
 .sc-drawing div {flex-wrap:wrap; gap:10px 20px;}
 .sc-drawing strong:not(:empty) {margin-inline-start:6px; color:#9f4605; overflow-wrap:anywhere;}
 .sc-thread {margin-top:16px;min-width:0;}
+.sc-thread legend::first-letter {text-transform:uppercase;}
 .sc-thread legend,.sc-thread-length span {font-size:14px; font-weight:600; margin-bottom:6px;}
 .sc-switch {display:flex; padding:4px; border-radius:7px; background:#eef3f7; gap:4px;}
 .sc-switch label {flex:1; position:relative; display:flex; cursor:pointer;}
@@ -413,9 +427,7 @@ body:has([data-rfq-submit]) .whatsapp-float { bottom: calc(28px + env(safe-area-
 .sc-page :is(h1,h2,h3,p,td,dd,span,strong) { overflow-wrap:anywhere; }
 .sc-page .product-classification h2,.sc-page .product-notes h2 {font-size:20px; font-weight:700; margin-bottom:12px;}
 .sc-page .product-breadcrumb a {min-width:0; overflow-wrap:anywhere;}
-.sc-review td {white-space:normal; width:auto;}
 .sc-config .sc-inch:not([hidden]) {grid-template-columns:repeat(auto-fit,minmax(74px,1fr));}
 .sc-fields {align-items:end;}
 .sc-media img {object-fit:contain; background:#f7f8fa;}
 .sc-drawing div>span {min-width:0;}
-@media(max-width:640px){.sc-page .sc-review td:first-child {max-width:38vw;}}
