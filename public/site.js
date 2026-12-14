@@ -110,6 +110,10 @@ function initNearFastener() {
     return t('Partial thread') + (length && /^\d+(?:\.\d+)?$/.test(length) ? ' · ' + t('Threaded length (mm)') + ' ' + length : '');
   };
   const extraDimensions = {
+    span: t('Wing span (mm)'), depth: t('Usable depth (mm)'), flats: t('Width across flats (mm)'),
+    slot: t('Slot width (mm)'), panel: t('Panel thickness (mm)'), side: t('Side length (mm)'),
+    thin: t('Thin edge (mm)'), thick: t('Thick edge (mm)'),
+    flat_od: t('Flat washer OD (mm)'), spring_od: t('Spring washer OD (mm)'),
     height: t('Nut height (mm)'), bore: t('Inside diameter (mm)'), outside: t('Outside diameter (mm)'),
     thickness: t('Thickness (mm)'), shoulder_d: t('Shoulder diameter (mm)'), shoulder_l: t('Shoulder length (mm)'),
   };
@@ -151,6 +155,10 @@ function initNearFastener() {
       const outside = form.elements.namedItem('outside');
       outside?.setCustomValidity(field('outside') && Number(field('outside')) <= Number(field('bore'))
         ? t('Outside diameter must exceed inside diameter.') : '');
+      form.elements.namedItem('thick')?.setCustomValidity(field('thick') && Number(field('thick')) <= Number(field('thin'))
+        ? t('The thick edge must be thicker than the thin edge.') : '');
+      form.elements.namedItem('side')?.setCustomValidity(field('side') && Number(field('side')) <= Number(field('bore'))
+        ? t('Side length must exceed inside diameter.') : '');
       const hatch = drawing.querySelector('[data-hatch]');
       if (hatch && threaded) {
         const left = Number(hatch.dataset.left), right = Number(hatch.dataset.right);
@@ -188,7 +196,8 @@ function initNearFastener() {
         if (product.dataset.rfqProductId.includes('washer')) {
           form.querySelector('label[for="field-property_class"]').textContent = t('Hardness');
           form.elements.namedItem('property_class').removeAttribute('placeholder');
-          form.querySelector('label[for="field-diameter"]').textContent = t('Bolt size');
+          form.querySelector('label[for="field-diameter"]').textContent = product.dataset.nominalSize ? t('Nominal size') : t('Bolt size');
+          if (product.dataset.nominalSize) form.elements.namedItem('diameter').removeAttribute('placeholder');
         }
         const notes = [threadDescription(params.get('thread_type'), params.get('thread_length')), ...dimensionNotes(name => params.get(name))].filter(Boolean);
         const message = form.elements.namedItem('message');

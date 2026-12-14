@@ -392,7 +392,7 @@
       "id": "lock-nuts",
       "path": "/products/lock-nuts",
       "title": "Lock Nuts",
-      "description": "Hex nuts with a nylon locking insert; confirm thread fit, temperature and assembly requirements.",
+      "description": "Compare nylon insert and all-metal locking designs.",
       "image": "/assets/products/black-oxide/lock-nut-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
@@ -428,7 +428,7 @@
       "id": "flat-washers",
       "path": "/products/flat-washers",
       "title": "Flat Washers",
-      "description": "Standard flat washer per DIN 125 (ISO 7089), used with bolts and nuts to distribute load.",
+      "description": "Compare standard, large and small outside diameters for the same bolt size.",
       "image": "/assets/products/washers/flat-washer-din125-zinc-0ed0fd68.jpg",
       "status": "published",
       "kind": "type",
@@ -493,6 +493,34 @@
       "path": "/products/hexalobular-screws",
       "parentId": "screws",
       "status": "published"
+    },
+    {
+      "id": "specialty-nuts",
+      "path": "/products/specialty-nuts",
+      "title": "Specialty Nuts",
+      "description": "Wing, cap, square, weld, rivet and T-slot nuts.",
+      "image": "/assets/products/nuts/wing-nut-v1.webp",
+      "status": "published",
+      "kind": "type",
+      "parentId": "nuts",
+      "aliases": [
+        "异型螺母"
+      ],
+      "imageKind": "generated"
+    },
+    {
+      "id": "specialty-washers",
+      "path": "/products/specialty-washers",
+      "title": "Specialty Washers",
+      "description": "Compare tapered, externally toothed and tabbed washer profiles.",
+      "image": "/assets/products/washers/external-tooth-washer-v1.webp",
+      "status": "published",
+      "kind": "type",
+      "parentId": "washers",
+      "aliases": [
+        "异型垫圈"
+      ],
+      "imageKind": "generated"
     }
   ],
   "products": [
@@ -2674,6 +2702,1007 @@
         "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
       },
       "imageKind": "generated"
+    },
+    {
+      "id": "wing-nut",
+      "path": "/product/wing-nut",
+      "title": "Wing Nuts",
+      "description": "Check the wing span and leave room for fingers to turn the nut.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/nuts/wing-nut-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "wing",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12",
+            "M14",
+            "M16"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Wing Nuts"
+          ],
+          [
+            "Assembly notes",
+            "Check the wing span and leave room for fingers to turn the nut."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "cap-nut",
+      "path": "/product/cap-nut",
+      "title": "Hex Cap Nuts",
+      "description": "Compare the exposed bolt length with the usable depth inside the dome.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/nuts/cap-nut-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "cap",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12",
+            "M14",
+            "M16",
+            "M18",
+            "M20",
+            "M22",
+            "M24"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Hex Cap Nuts"
+          ],
+          [
+            "Assembly notes",
+            "Compare the exposed bolt length with the usable depth inside the dome."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "square-nut",
+      "path": "/product/square-nut",
+      "title": "Square Nuts",
+      "description": "Match the width across flats and corner clearance to the recess.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/nuts/square-nut-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "squareNut",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Square Nuts"
+          ],
+          [
+            "Assembly notes",
+            "Match the width across flats and corner clearance to the recess."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "square-weld-nut",
+      "path": "/product/square-weld-nut",
+      "title": "Square Weld Nuts",
+      "description": "Send the panel hole size, sheet thickness and weld projection layout.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/nuts/square-weld-nut-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "weld",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Square Weld Nuts"
+          ],
+          [
+            "Assembly notes",
+            "Send the panel hole size, sheet thickness and weld projection layout."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "rivet-nut",
+      "path": "/product/rivet-nut",
+      "title": "Round Body Rivet Nuts",
+      "description": "Specify the panel thickness, hole diameter and clearance behind the sheet.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/nuts/rivet-nut-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "rivet",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M3",
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Round Body Rivet Nuts"
+          ],
+          [
+            "Assembly notes",
+            "Specify the panel thickness, hole diameter and clearance behind the sheet."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "t-slot-nut",
+      "path": "/product/t-slot-nut",
+      "title": "T-Slot Nuts",
+      "description": "Match the neck to the slot opening and the base to the wider channel below.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/nuts/t-slot-nut-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "slotNut",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M6",
+            "M8",
+            "M10",
+            "M12",
+            "M14",
+            "M16",
+            "M18",
+            "M20",
+            "M22",
+            "M24",
+            "M27",
+            "M30"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "T-Slot Nuts"
+          ],
+          [
+            "Assembly notes",
+            "Match the neck to the slot opening and the base to the wider channel below."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "all-metal-lock-nut",
+      "path": "/product/all-metal-lock-nut",
+      "title": "All-Metal Lock Nuts",
+      "description": "Specify the metal locking feature, mating thread and required torque test.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/nuts/all-metal-lock-nut-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "lock-nuts",
+      "categoryIds": [
+        "lock-nuts"
+      ],
+      "selection": {
+        "shape": "metalLock",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M3",
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12",
+            "M14",
+            "M16",
+            "M18",
+            "M20",
+            "M22",
+            "M24"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "All-Metal Lock Nuts"
+          ],
+          [
+            "Assembly notes",
+            "Specify the metal locking feature, mating thread and required torque test."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "large-flat-washer",
+      "path": "/product/large-flat-washer",
+      "title": "Large Series Flat Washers",
+      "description": "Check that the wider rim fits the bearing surface without touching nearby edges.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/washers/large-flat-washer-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "flat-washers",
+      "categoryIds": [
+        "flat-washers"
+      ],
+      "selection": {
+        "shape": "wide",
+        "family": "washer",
+        "diameters": {
+          "any": [
+            "6",
+            "8",
+            "10",
+            "12",
+            "14",
+            "16",
+            "20"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Large Series Flat Washers"
+          ],
+          [
+            "Assembly notes",
+            "Check that the wider rim fits the bearing surface without touching nearby edges."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "small-flat-washer",
+      "path": "/product/small-flat-washer",
+      "title": "Small Series Flat Washers",
+      "description": "For a recessed seat, provide the pocket diameter and depth as well as the bore.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/washers/small-flat-washer-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "flat-washers",
+      "categoryIds": [
+        "flat-washers"
+      ],
+      "selection": {
+        "shape": "narrow",
+        "family": "washer",
+        "diameters": {
+          "any": [
+            "6",
+            "8",
+            "10",
+            "12",
+            "16",
+            "20",
+            "24"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Small Series Flat Washers"
+          ],
+          [
+            "Assembly notes",
+            "For a recessed seat, provide the pocket diameter and depth as well as the bore."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "square-taper-washer",
+      "path": "/product/square-taper-washer",
+      "title": "Square Taper Washers",
+      "description": "Provide the square width, slope direction and thickness at both edges.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/washers/square-taper-washer-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-washers",
+      "categoryIds": [
+        "specialty-washers"
+      ],
+      "selection": {
+        "shape": "taper",
+        "family": "washer",
+        "diameters": {
+          "any": [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16",
+            "18",
+            "20",
+            "24",
+            "27",
+            "30",
+            "36"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Square Taper Washers"
+          ],
+          [
+            "Assembly notes",
+            "Provide the square width, slope direction and thickness at both edges."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "external-tooth-washer",
+      "path": "/product/external-tooth-washer",
+      "title": "External Tooth Washers",
+      "description": "Check the tooth envelope and whether the mating surface permits contact marks.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/washers/external-tooth-washer-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-washers",
+      "categoryIds": [
+        "specialty-washers"
+      ],
+      "selection": {
+        "shape": "tooth",
+        "family": "washer",
+        "diameters": {
+          "any": [
+            "5",
+            "6",
+            "8",
+            "10",
+            "12",
+            "16",
+            "18",
+            "20",
+            "22",
+            "24"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "External Tooth Washers"
+          ],
+          [
+            "Assembly notes",
+            "Check the tooth envelope and whether the mating surface permits contact marks."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "tab-washer",
+      "path": "/product/tab-washer",
+      "title": "Tab Washers for Round Nuts",
+      "description": "Match the inner tab to the shaft groove and the outer tabs to the nut slots.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/washers/tab-washer-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "specialty-washers",
+      "categoryIds": [
+        "specialty-washers"
+      ],
+      "selection": {
+        "shape": "tab",
+        "family": "washer",
+        "diameters": {
+          "any": [
+            "16",
+            "18",
+            "20",
+            "22",
+            "24",
+            "25",
+            "27",
+            "30",
+            "33",
+            "35",
+            "36",
+            "39",
+            "40",
+            "42",
+            "45",
+            "48",
+            "50",
+            "52",
+            "55",
+            "56",
+            "58",
+            "60",
+            "62",
+            "64",
+            "65",
+            "68",
+            "70",
+            "72",
+            "75",
+            "76",
+            "80",
+            "85",
+            "90",
+            "95",
+            "100",
+            "105",
+            "110",
+            "115",
+            "120",
+            "125",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170",
+            "180",
+            "190",
+            "200"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Tab Washers for Round Nuts"
+          ],
+          [
+            "Assembly notes",
+            "Match the inner tab to the shaft groove and the outer tabs to the nut slots."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated"
+    },
+    {
+      "id": "pan-head-sems-screw",
+      "path": "/product/pan-head-sems-screw",
+      "title": "Phillips Pan Head SEMS Screws",
+      "description": "Specify the Phillips recess and the spring and flat washer sizes under the pan head.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/assembly-screws/pan-head-sems-screw-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "assembly-screws",
+      "categoryIds": [
+        "assembly-screws"
+      ],
+      "selection": {
+        "shape": "sems",
+        "family": "assembly",
+        "diameters": {
+          "any": [
+            "M3",
+            "M4",
+            "M5",
+            "M6",
+            "M8"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Phillips Pan Head SEMS Screws"
+          ],
+          [
+            "Assembly notes",
+            "Specify the Phillips recess and the spring and flat washer sizes under the pan head."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Custom SEMS Assemblies",
+            "text": "Screw and captive-washer assemblies configured to your application: head and drive, flat or spring washers, material and finish. Confirm washer dimensions and assembly details in your drawing."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated",
+      "technicalGuides": [
+        {
+          "article": "sems-screw-selection",
+          "sections": [
+            "configuration",
+            "fit",
+            "batch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hex-head-sems-bolt",
+      "path": "/product/hex-head-sems-bolt",
+      "title": "Hex Head SEMS Bolts",
+      "description": "Allow wrench clearance around the hex head and check both washers against the seat.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/assembly-screws/hex-head-sems-bolt-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "assembly-screws",
+      "categoryIds": [
+        "assembly-screws"
+      ],
+      "selection": {
+        "shape": "hexSems",
+        "family": "assembly",
+        "diameters": {
+          "any": [
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Hex Head SEMS Bolts"
+          ],
+          [
+            "Assembly notes",
+            "Allow wrench clearance around the hex head and check both washers against the seat."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Custom SEMS Assemblies",
+            "text": "Screw and captive-washer assemblies configured to your application: head and drive, flat or spring washers, material and finish. Confirm washer dimensions and assembly details in your drawing."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated",
+      "technicalGuides": [
+        {
+          "article": "sems-screw-selection",
+          "sections": [
+            "configuration",
+            "fit",
+            "batch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "socket-head-sems-screw",
+      "path": "/product/socket-head-sems-screw",
+      "title": "Socket Head SEMS Screws",
+      "description": "Check hex key access and the combined height of the socket head and both washers.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/assembly-screws/socket-head-sems-screw-v1.webp",
+      "status": "published",
+      "primaryCategoryId": "assembly-screws",
+      "categoryIds": [
+        "assembly-screws"
+      ],
+      "selection": {
+        "shape": "socketSems",
+        "family": "assembly",
+        "diameters": {
+          "any": [
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Socket Head SEMS Screws"
+          ],
+          [
+            "Assembly notes",
+            "Check hex key access and the combined height of the socket head and both washers."
+          ],
+          [
+            "Dimensions and tolerances",
+            "To your drawing or agreed specification"
+          ],
+          [
+            "Material",
+            "Carbon steel, alloy steel or stainless steel; selection subject to technical review"
+          ],
+          [
+            "Surface Treatment",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Custom SEMS Assemblies",
+            "text": "Screw and captive-washer assemblies configured to your application: head and drive, flat or spring washers, material and finish. Confirm washer dimensions and assembly details in your drawing."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      },
+      "imageKind": "generated",
+      "technicalGuides": [
+        {
+          "article": "sems-screw-selection",
+          "sections": [
+            "configuration",
+            "fit",
+            "batch"
+          ]
+        }
+      ]
     }
   ],
   "standards": [

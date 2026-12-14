@@ -497,7 +497,7 @@
   },
   "/products/lock-nuts": {
     "title": "Lock Nuts | Near Fastener",
-    "description": "Hex nuts with a nylon locking insert; confirm thread fit, temperature and assembly requirements.",
+    "description": "Compare nylon insert and all-metal locking designs.",
     "file": "products/lock-nuts.html",
     "catalogGenerated": true
   },
@@ -515,7 +515,7 @@
   },
   "/products/flat-washers": {
     "title": "Flat Washers | Near Fastener",
-    "description": "Standard flat washer per DIN 125 (ISO 7089), used with bolts and nuts to distribute load.",
+    "description": "Compare standard, large and small outside diameters for the same bolt size.",
     "file": "products/flat-washers.html",
     "catalogGenerated": true
   },
@@ -672,6 +672,108 @@
     "title": "Twelve-Point Head Bolts | Near Fastener",
     "description": "External twelve-point heads for matching sockets. Confirm head profile, flange dimensions and tool access on your drawing.",
     "file": "product/twelve-point-bolt.html",
+    "catalogGenerated": true
+  },
+  "/products/specialty-nuts": {
+    "title": "Specialty Nuts | Near Fastener",
+    "description": "Wing, cap, square, weld, rivet and T-slot nuts.",
+    "file": "products/specialty-nuts.html",
+    "catalogGenerated": true
+  },
+  "/products/specialty-washers": {
+    "title": "Specialty Washers | Near Fastener",
+    "description": "Compare tapered, externally toothed and tabbed washer profiles.",
+    "file": "products/specialty-washers.html",
+    "catalogGenerated": true
+  },
+  "/product/wing-nut": {
+    "title": "Wing Nuts | Near Fastener",
+    "description": "Check the wing span and leave room for fingers to turn the nut.",
+    "file": "product/wing-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/cap-nut": {
+    "title": "Hex Cap Nuts | Near Fastener",
+    "description": "Compare the exposed bolt length with the usable depth inside the dome.",
+    "file": "product/cap-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/square-nut": {
+    "title": "Square Nuts | Near Fastener",
+    "description": "Match the width across flats and corner clearance to the recess.",
+    "file": "product/square-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/square-weld-nut": {
+    "title": "Square Weld Nuts | Near Fastener",
+    "description": "Send the panel hole size, sheet thickness and weld projection layout.",
+    "file": "product/square-weld-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/rivet-nut": {
+    "title": "Round Body Rivet Nuts | Near Fastener",
+    "description": "Specify the panel thickness, hole diameter and clearance behind the sheet.",
+    "file": "product/rivet-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/t-slot-nut": {
+    "title": "T-Slot Nuts | Near Fastener",
+    "description": "Match the neck to the slot opening and the base to the wider channel below.",
+    "file": "product/t-slot-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/all-metal-lock-nut": {
+    "title": "All-Metal Lock Nuts | Near Fastener",
+    "description": "Specify the metal locking feature, mating thread and required torque test.",
+    "file": "product/all-metal-lock-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/large-flat-washer": {
+    "title": "Large Series Flat Washers | Near Fastener",
+    "description": "Check that the wider rim fits the bearing surface without touching nearby edges.",
+    "file": "product/large-flat-washer.html",
+    "catalogGenerated": true
+  },
+  "/product/small-flat-washer": {
+    "title": "Small Series Flat Washers | Near Fastener",
+    "description": "For a recessed seat, provide the pocket diameter and depth as well as the bore.",
+    "file": "product/small-flat-washer.html",
+    "catalogGenerated": true
+  },
+  "/product/square-taper-washer": {
+    "title": "Square Taper Washers | Near Fastener",
+    "description": "Provide the square width, slope direction and thickness at both edges.",
+    "file": "product/square-taper-washer.html",
+    "catalogGenerated": true
+  },
+  "/product/external-tooth-washer": {
+    "title": "External Tooth Washers | Near Fastener",
+    "description": "Check the tooth envelope and whether the mating surface permits contact marks.",
+    "file": "product/external-tooth-washer.html",
+    "catalogGenerated": true
+  },
+  "/product/tab-washer": {
+    "title": "Tab Washers for Round Nuts | Near Fastener",
+    "description": "Match the inner tab to the shaft groove and the outer tabs to the nut slots.",
+    "file": "product/tab-washer.html",
+    "catalogGenerated": true
+  },
+  "/product/pan-head-sems-screw": {
+    "title": "Phillips Pan Head SEMS Screws | Near Fastener",
+    "description": "Specify the Phillips recess and the spring and flat washer sizes under the pan head.",
+    "file": "product/pan-head-sems-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/hex-head-sems-bolt": {
+    "title": "Hex Head SEMS Bolts | Near Fastener",
+    "description": "Allow wrench clearance around the hex head and check both washers against the seat.",
+    "file": "product/hex-head-sems-bolt.html",
+    "catalogGenerated": true
+  },
+  "/product/socket-head-sems-screw": {
+    "title": "Socket Head SEMS Screws | Near Fastener",
+    "description": "Check hex key access and the combined height of the socket head and both washers.",
+    "file": "product/socket-head-sems-screw.html",
     "catalogGenerated": true
   }
 }

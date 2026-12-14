@@ -6,10 +6,25 @@ function field([name, label, , attrs = '', options = []]) {
   ${options.length ? `<datalist id="sc-${name}">${options.map(value => `<option>${value}</option>`).join('')}</datalist>` : ''}</label>`;
 }
 
-function measurements({shape, inch}) {
+function measurements({shape, inch, family}) {
   const diameter = ['diameter','Diameter','d','dir="ltr"'];
   const pitch = ['thread_pitch','Thread Pitch','P',decimal + ' placeholder="mm"'];
   const length = ['length','Length (mm)','L',decimal];
+  if (family === 'nut') {
+    const extra = {
+      wing: ['span','Wing span (mm)','W'], cap: ['depth','Usable depth (mm)','H'],
+      squareNut: ['flats','Width across flats (mm)','s'], metalLock: ['flats','Width across flats (mm)','s'],
+      slotNut: ['slot','Slot width (mm)','s'], rivet: ['panel','Panel thickness (mm)','t'],
+      weld: ['panel','Panel thickness (mm)','t'],
+    }[shape];
+    return [diameter,pitch,['height','Nut height (mm)','m',decimal],[...extra,decimal]];
+  }
+  if (family === 'washer') {
+    const core = [['diameter','Nominal size','N','dir="ltr"'],['bore','Inside diameter (mm)','d',decimal]];
+    if (shape === 'taper') return [...core,['side','Side length (mm)','s',decimal],['thin','Thin edge (mm)','t₁',decimal],['thick','Thick edge (mm)','t₂',decimal]];
+    return [...core,['outside','Outside diameter (mm)','D',decimal],['thickness','Thickness (mm)','t',decimal]];
+  }
+  if (family === 'assembly') return [diameter,length,pitch,['flat_od','Flat washer OD (mm)','D₁',decimal],['spring_od','Spring washer OD (mm)','D₂',decimal]];
   if (inch) return [diameter,['length','Length (in)','L','dir="ltr"'],['thread_pitch','Threads per inch','TPI','type="number" min="1" step="1"']];
   if (['nut','flangeNut','coupling','lock'].includes(shape)) return [diameter,pitch,['height','Nut height (mm)','m',decimal]];
   if (['washer','split'].includes(shape)) return [
@@ -59,7 +74,7 @@ export function productConfigurator(product, crumbs, category, escape) {
   const dims = measurements(selection);
   const title = escape(product.title);
   const intro = selection.shape === 'socket' ? 'Measure length from under the head. Check head clearance and access for the hex key.' : escape(product.description);
-  const washer = ['washer','split'].includes(selection.shape);
+  const washer = selection.family === 'washer' || ['washer','split'].includes(selection.shape);
   const custom = product.standard === 'Drawing / specification';
   const fields = [
     ['material','Material',null,'',custom ? ['Carbon Steel','Alloy Steel','Stainless steel'] : []],
@@ -78,7 +93,7 @@ export function productConfigurator(product, crumbs, category, escape) {
         <form action="/rfq" method="get" data-product-request data-product-config>
           <input type="hidden" name="product_id" value="${escape(product.id)}"><input type="hidden" name="lang" value="en" data-request-language><input type="hidden" name="length_unit" value="${selection.inch ? 'in' : 'mm'}">
           <h2>Specify your requirement</h2>
-          <div class="sc-fields${dims.length === 3 ? '' : ' sc-pairs'}">${dims.map(field).join('')}</div>
+          <div class="sc-fields${dims.length === 3 || dims.length === 5 ? '' : ' sc-pairs'}">${dims.slice(0,dims.length === 5 ? 3 : dims.length).map(field).join('')}</div>${dims.length === 5 ? `<div class="sc-fields sc-pairs">${dims.slice(3).map(field).join('')}</div>` : ''}
           ${shortcuts(selection,escape)}
           ${threadControls(selection.thread)}
           <div class="sc-fields sc-pairs">${fields.map(field).join('')}</div>

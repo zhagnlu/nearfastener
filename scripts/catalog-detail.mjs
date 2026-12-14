@@ -74,5 +74,5 @@ export function detailPages(catalog) {
 }
 
 export function rfqContext(catalog) {
-  return `<section class="rfq-product-context" data-rfq-context hidden><h2>Selected product</h2>${catalog.products.filter((item) => item.status === 'published').map((item) => `<a hidden data-rfq-product-id="${e(item.id)}" data-product-title="${e(item.title)}" data-product-standard="${e(item.standard ?? '')}" href="${e(item.path)}">${e(item.title)}</a>`).join('')}</section>`;
+  return `<section class="rfq-product-context" data-rfq-context hidden><h2>Selected product</h2>${catalog.products.filter((item) => item.status === 'published').map((item) => `<a hidden data-rfq-product-id="${e(item.id)}" ${item.selection?.family === 'washer' ? 'data-nominal-size="true" ' : ''}data-product-title="${e(item.title)}" data-product-standard="${e(item.standard ?? '')}" href="${e(item.path)}">${e(item.title)}</a>`).join('')}</section>`;
 }

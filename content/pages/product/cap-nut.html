@@ -1,0 +1,41 @@
+<main id="main-content" class="flex-1 sc-page"><div class="max-w-max-content mx-auto px-4 lg:px-8">
+      <nav class="catalog-breadcrumb product-breadcrumb"><a href="/">Home</a><span class="catalog-separator" aria-hidden="true"></span><a href="/products">Products</a><span class="catalog-separator" aria-hidden="true"></span><a href="/products/nuts">Nuts</a><span class="catalog-separator" aria-hidden="true"></span><a href="/products/specialty-nuts">Specialty Nuts</a><span class="catalog-separator" aria-hidden="true"></span><span>Hex Cap Nuts</span></nav>
+    <div class="sc-grid">
+      <div class="sc-media"><img src="/assets/products/nuts/cap-nut-v1.webp" width="1200" height="800" alt="Hex Cap Nuts">
+        <figure class="sc-drawing"><figcaption><span>Dimension guide</span><small>Not to scale</small></figcaption>
+  <svg viewBox="0 0 500 156" aria-hidden="true" fill="none" stroke="#213952" stroke-width="1.6">
+  <polygon points="124,75 100,117 51,117 26,75 50,33 100,33"/><circle cx="75" cy="75" r="35"/><path d="M239 115V76h92v39ZM247 76V56a38 38 0 0 1 76 0v20"/><path stroke-dasharray="4 3" d="M265 50V115M305 50V115M265 50h40"/><path stroke="#b9540b" d="M265 115V138M305 115V138M265 132H305m-7-3 7 3-7 3M272 129l-7 3 7 3"/><text x="285" y="149" stroke="none" fill="#a84b08" font-size="16" font-weight="700" text-anchor="middle" direction="ltr">d</text><path stroke="#b9540b" d="M331 18h34m-8 0v97m8 0h-34m23-7 3 7 3-7M354 25l3-7 3 7"/><text x="374" y="60.5" stroke="none" fill="#a84b08" font-size="16" font-weight="700" text-anchor="middle" direction="ltr">m</text>
+  <path d="M12 75H485" stroke-dasharray="12 4 2 4" stroke-width=".8"/></svg>
+  <div><span><b data-symbol="d"></b><span>Diameter</span><strong data-reading="diameter"></strong></span><span><b data-symbol="P"></b><span>Thread Pitch</span><strong data-reading="thread_pitch"></strong></span><span><b data-symbol="m"></b><span>Nut height (mm)</span><strong data-reading="height"></strong></span><span><b data-symbol="H"></b><span>Usable depth (mm)</span><strong data-reading="depth"></strong></span></div></figure>
+      </div>
+      <section class="sc-config">
+        <p class="sc-kicker">Specialty Nuts</p><h1>Hex Cap Nuts</h1>
+        <p class="sc-intro">Compare the exposed bolt length with the usable depth inside the dome.</p>
+        <form action="/rfq" method="get" data-product-request data-product-config>
+          <input type="hidden" name="product_id" value="cap-nut"><input type="hidden" name="lang" value="en" data-request-language><input type="hidden" name="length_unit" value="mm">
+          <h2>Specify your requirement</h2>
+          <div class="sc-fields sc-pairs"><label><span>Diameter</span><input name="diameter" maxlength="160" dir="ltr" >
+  </label><label><span>Thread Pitch</span><input name="thread_pitch" maxlength="160" type="number" min="0.01" step="any" placeholder="mm" >
+  </label><label><span>Nut height (mm)</span><input name="height" maxlength="160" type="number" min="0.01" step="any" >
+  </label><label><span>Usable depth (mm)</span><input name="depth" maxlength="160" type="number" min="0.01" step="any" >
+  </label></div>
+          <div class="sc-sizes" hidden>
+  <p>Reference sizes only. Enter other sizes manually. Availability is subject to review.</p>
+  <button type="button" dir="ltr" data-size="M4" data-threads="any" aria-pressed="false">M4</button><button type="button" dir="ltr" data-size="M5" data-threads="any" aria-pressed="false">M5</button><button type="button" dir="ltr" data-size="M6" data-threads="any" aria-pressed="false">M6</button><button type="button" dir="ltr" data-size="M8" data-threads="any" aria-pressed="false">M8</button><button type="button" dir="ltr" data-size="M10" data-threads="any" aria-pressed="false">M10</button><button type="button" dir="ltr" data-size="M12" data-threads="any" aria-pressed="false">M12</button><button type="button" dir="ltr" data-size="M14" data-threads="any" aria-pressed="false">M14</button><button type="button" dir="ltr" data-size="M16" data-threads="any" aria-pressed="false">M16</button><button type="button" dir="ltr" data-size="M18" data-threads="any" aria-pressed="false">M18</button><button type="button" dir="ltr" data-size="M20" data-threads="any" aria-pressed="false">M20</button><button type="button" dir="ltr" data-size="M22" data-threads="any" aria-pressed="false">M22</button><button type="button" dir="ltr" data-size="M24" data-threads="any" aria-pressed="false">M24</button></div>
+
+          <div class="sc-fields sc-pairs"><label><span>Material</span><input name="material" maxlength="160"  list="sc-material">
+  <datalist id="sc-material"><option>Carbon Steel</option><option>Alloy Steel</option><option>Stainless steel</option></datalist></label><label><span>Property Class</span><input name="property_class" maxlength="160"  >
+  </label><label><span>Surface Treatment</span><input name="surface_treatment" maxlength="160"  list="sc-surface_treatment">
+  <datalist id="sc-surface_treatment"><option>Black Oxide</option><option>Zinc Plated</option><option>Zinc Flake</option></datalist></label><label><span>Quantity</span><input name="quantity" maxlength="160" type="number" min="1" step="1" >
+  </label></div>
+          <output dir="auto" aria-live="polite"></output>
+          <button class="product-button" type="submit">Continue to RFQ</button>
+          <p class="sc-help">Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification.</p>
+        </form>
+      </section>
+    </div>
+      <section class="sc-review"><h2>Specifications</h2><dl class="product-specs"><div><dt>Product family</dt><dd>Hex Cap Nuts</dd></div><div><dt>Assembly notes</dt><dd>Compare the exposed bolt length with the usable depth inside the dome.</dd></div><div><dt>Dimensions and tolerances</dt><dd>To your drawing or agreed specification</dd></div><div><dt>Material</dt><dd>Carbon steel, alloy steel or stainless steel; selection subject to technical review</dd></div><div><dt>Surface Treatment</dt><dd>To your drawing or agreed specification</dd></div></dl>
+      </section>
+      <div class="product-classification"><h2>Browse by category</h2><div class="product-tags"><a href="/products/specialty-nuts">Specialty Nuts</a></div></div>
+      <div class="product-notes"><article class="product-note"><h2>Ordering information</h2><p>Send the required dimensions, material, finish, quantity and application with your inquiry.</p></article></div>
+      <section class="product-buying-guide"><h2>Before You Order</h2><div class="product-buying-grid"><article><h3>Made to Your Drawing</h3><p>Specify head shape, drive, thread, material and finish. We review the drawing and manufacturing requirements before quotation.</p></article><article><h3>Factory Bulk Orders</h3><p>For OEM assembly lines and repeat production orders. Share batch quantity, annual demand, inspection requirements and delivery schedule.</p></article></div><p class="product-buying-terms">Order quantity, sample arrangements, inspection and delivery schedule are agreed for each project.</p></section><section class="product-recommendations"><h2>Related Products</h2><div class="product-recommendation-grid"><a href="/product/wing-nut"><img src="/assets/products/nuts/wing-nut-v1.webp" alt="Wing Nuts" width="1200" height="800" loading="lazy"><div><h3>Wing Nuts</h3><p>Check the wing span and leave room for fingers to turn the nut.</p></div></a><a href="/product/square-nut"><img src="/assets/products/nuts/square-nut-v1.webp" alt="Square Nuts" width="1200" height="800" loading="lazy"><div><h3>Square Nuts</h3><p>Match the width across flats and corner clearance to the recess.</p></div></a><a href="/product/square-weld-nut"><img src="/assets/products/nuts/square-weld-nut-v1.webp" alt="Square Weld Nuts" width="1200" height="800" loading="lazy"><div><h3>Square Weld Nuts</h3><p>Send the panel hole size, sheet thickness and weld projection layout.</p></div></a></div></section><section class="product-guides"><h2>More guides</h2><a href="/resources/custom-fastener-rfq-checklist"><h3>Custom Fastener RFQ Checklist for Factory Bulk Orders</h3><p>Prepare drawings, acceptance requirements and delivery information so a custom fastener enquiry can be reviewed efficiently.</p></a></section></div></main>

@@ -1,0 +1,188 @@
+{
+  "tool": "built-in image_gen",
+  "kind": "Illustrative renders only",
+  "output": "1200x800 WebP",
+  "referenceRoot": "reference/information-research/catalog-15-2026-12-14/",
+  "items": [
+    {
+      "id": "wing-nut",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/wing-nut.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One square-wing wing nut, two broad rectangular wings pointing upwards, visible internal threaded opening.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/9c99afeef0809bda5dcacd5595718441dcdc28e7.png",
+      "mode": "reference",
+      "file": "public/assets/products/nuts/wing-nut-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "cap-nut",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/cap-nut.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One domed closed cap nut, hemispherical dome on hex base.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/a46e60bee1ae367dfc5ffc231b7650f624ce7b73.png",
+      "mode": "reference",
+      "file": "public/assets/products/nuts/cap-nut-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "rivet-nut",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/rivet-nut.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. Two cylindrical flanged rivet nuts shown from opposite ends, partially ribbed external cylindrical walls under smooth round flange.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/d49eb383a80615f89fa2f282209880555e9cafb8.png",
+      "mode": "reference",
+      "file": "public/assets/products/nuts/rivet-nut-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "square-nut",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/square-nut.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One square nut, four sides, circular threaded hole.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/4baa92240b7ee083eb3626612047ceccee8347d5.png",
+      "mode": "reference",
+      "file": "public/assets/products/nuts/square-nut-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "square-weld-nut",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/square-weld-nut.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One square weld nut with four distinct small raised weld projections at the corners and raised pilot around tapped bore.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/dae666706be3a5de3d23258ce540946a82344dfe.png",
+      "mode": "reference",
+      "file": "public/assets/products/nuts/square-weld-nut-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "t-slot-nut",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/t-slot-nut.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One rectangular T-slot nut, accurately stepped shoulders on both sides, tapped vertical bore.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/d70155a84400994e29cdcc37df1ea0dfcf2edd70.png",
+      "mode": "reference",
+      "file": "public/assets/products/nuts/t-slot-nut-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "all-metal-lock-nut",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/all-metal-lock-nut.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One all-metal prevailing torque hex locknut with the split metallic locking plate at the top as shown; entirely steel.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/e032816c2309166b7958260f0093251b4081a189.png",
+      "mode": "reference",
+      "file": "public/assets/products/nuts/all-metal-lock-nut-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "large-flat-washer",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/large-flat-washer.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One wide thin flat round washer, small center hole one third of outside diameter.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/231660be79dadea7bd12af17c6ad452208538b86.png",
+      "mode": "reference",
+      "file": "public/assets/products/washers/large-flat-washer-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "small-flat-washer",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/small-flat-washer.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One narrow rim flat washer, large central opening about 62 percent of outside diameter.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/508e42c1dd66d06cdb68cf03e235bb2ff8788635.png",
+      "mode": "reference",
+      "file": "public/assets/products/washers/small-flat-washer-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "square-taper-washer",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/square-taper-washer.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One square bevel washer with a subtly tapered thickness and a round central hole.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/702d1561ee7629a068205590659fce029de8d893.png",
+      "mode": "reference",
+      "file": "public/assets/products/washers/square-taper-washer-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "external-tooth-washer",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/external-tooth-washer.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One external toothed washer, circular smooth bore, outward twisted teeth.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/d20b3534f1e09f5a9c14535c5e27381bd2a7786e.png",
+      "mode": "reference",
+      "file": "public/assets/products/washers/external-tooth-washer-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "tab-washer",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/tab-washer.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One round retaining washer with broad radial tabs and one bent internal tab, match reference.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/8d374812c14cdc1fe426565e2db7a3039834212b.png",
+      "mode": "reference",
+      "file": "public/assets/products/washers/tab-washer-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "hex-head-sems-bolt",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/hex-head-sems-bolt.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One external hex head bolt with exactly two captive washers under head: nearest head is split spring washer then plain flat washer, threaded shank to right.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/ea081042186f0f92fe2fe8e081ed4442c7a309cc.png",
+      "mode": "reference",
+      "file": "public/assets/products/assembly-screws/hex-head-sems-bolt-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "socket-head-sems-screw",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/socket-head-sems-screw.png",
+      "prompt": "Create one new high fidelity landscape 3:2 industrial catalogue product render, using the reference for precise fastener geometry. Render as realistic dark graphite gunmetal steel with subtle machining marks, softbox highlights and soft short contact shadow, sitting on a smooth light warm grey matte studio tabletop fading into a neutral warm grey backdrop. Crisp, excellent clarity on threads and edges. Entire part centered, about 65 percent of frame width or 74 percent height, generous margins. Reproduce the specific shape and view accurately. Do not introduce any markings, words, brand, numbers, other parts, frame or watermark. One socket cap screw, cylindrical head with internal hexagon drive, exactly two captive washers: split spring washer under head then flat washer. Threaded shank to right.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/d4baddcf4b99cad3753e4bc8cc83f009883031ed.png",
+      "mode": "reference",
+      "file": "public/assets/products/assembly-screws/socket-head-sems-screw-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "id": "pan-head-sems-screw",
+      "source": "reference/information-research/catalog-15-2026-12-14/originals/pan-head-sems-screw.png",
+      "prompt": "Photorealistic industrial catalog illustration of a single ordinary furniture assembly Phillips pan head machine screw with two preassembled washers. Rounded low pan head, single plus recess facing left toward the viewer. Directly beneath the head are two separate washers: one thin split spring washer then one larger plain flat washer. Short straight threaded shaft extends diagonally to the right, blunt flat end. Dark grey brushed steel, soft studio lighting, warm pale grey tabletop, subtle contact shadow. Landscape 3:2, centered, whole screw visible, no lettering or markings.",
+      "reference": "https://oss-public.668erp.com/Standard/Fastener/Standard/b792dd61d0be77d0287e7b6837eea0cf0f35fa12.png",
+      "mode": "text",
+      "file": "public/assets/products/assembly-screws/pan-head-sems-screw-v1.webp",
+      "sourceSize": [
+        1536,
+        1024
+      ]
+    }
+  ]
+}

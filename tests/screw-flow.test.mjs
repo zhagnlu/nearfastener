@@ -65,7 +65,8 @@ test('all product pages carry identity and specification fields into RFQ', async
     assert.equal((html.match(/data-product-request/g) ?? []).length, 1, item.id);
     assert.ok(html.includes(`name="product_id" value="${item.id}"`), item.id);
     const common = ['diameter', 'material', 'property_class', 'surface_treatment', 'quantity'];
-    const dimensions = item.id.includes('washer') ? ['bore','outside','thickness']
+    const dimensions = item.selection.shape === 'taper' ? ['bore','side','thin','thick']
+      : item.id.includes('washer') ? ['bore','outside','thickness']
       : item.id.includes('nut') ? ['height','thread_pitch']
       : item.id === 'shoulder-screw' ? ['shoulder_d','shoulder_l','thread_pitch']
       : ['length'];
@@ -88,4 +89,22 @@ test('size shortcuts are restricted to the matching product and thread group', (
   assert.doesNotMatch(detail('square-head-bolt'), /data-size=/);
   assert.doesNotMatch(detail('din-933-hex-bolt'), /value="partial"/);
   assert.match(detail('din-933-hex-bolt'), /name="thread_type" value="full"/);
+});
+
+test('specialty products expose their own dimensions and retain nominal sizes', () => {
+  const pages = catalogPages(catalog, routes);
+  const fields = {
+    'wing-nut': 'span', 'cap-nut': 'depth', 'square-nut': 'flats', 'square-weld-nut': 'panel',
+    'rivet-nut': 'panel', 't-slot-nut': 'slot', 'all-metal-lock-nut': 'flats',
+    'large-flat-washer': 'outside', 'small-flat-washer': 'outside', 'square-taper-washer': 'thick',
+    'external-tooth-washer': 'bore', 'tab-washer': 'thickness', 'pan-head-sems-screw': 'spring_od',
+    'hex-head-sems-bolt': 'flat_od', 'socket-head-sems-screw': 'spring_od',
+  };
+  for (const [id,field] of Object.entries(fields)) {
+    const html = pages.get('/product/' + id).html;
+    assert.ok(html.includes(`name="${field}"`), id);
+    assert.match(html, /data-size=/);
+    assert.doesNotMatch(html, /yzsdls|668erp/);
+    if (id.includes('washer')) assert.doesNotMatch(html, /data-size="M/);
+  }
 });
