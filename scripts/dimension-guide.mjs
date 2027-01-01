@@ -20,6 +20,10 @@ const sunk = '<path d="M188 26h6l29 25v48l-29 25h-6Z"/>';
 const star = polygon(12, 24, 16);
 const washerPair = '<rect x="223" y="34" width="11" height="82"/><rect x="234" y="24" width="8" height="102"/>';
 const heads = {
+  wingScrew: circle(75,28) + '<path d="M47 68H12v14h35m56 0h35V68h-35M223 47h-36v56h36ZM187 53l-37-30 14-14 48 38M187 97l-37 30 14 14 48-38"/>',
+  truss: circle(75,60) + cross + '<path d="M223 15q-66 60 0 120Z"/>',
+  flangedButton: circle(75,55) + round + socket + '<path d="M213 30q-71 45 0 90ZM213 19h10v112h-10Z"/>',
+  panDrill: round + cross + pan,
   hex: hex + block, flange: circle(75,54) + hex + block + flange,
   twelve: polygon(24,48,39) + block, square: '<rect x="33" y="33" width="84" height="84"/>' + cap,
   socket: round + socket + cap, low: round + socket + '<rect x="185" y="32" width="38" height="86"/>',
@@ -45,7 +49,17 @@ const vertical = (x, y, height, key='d') => `<path stroke="#b9540b" d="M${x} ${y
 const squareFace = '<rect x="31" y="31" width="88" height="88"/>';
 const roundHole = circle(75, 20);
 const projections = '<path d="M31 45l14-14m60 0 14 14m0 60-14 14m-60 0-14-14"/>';
+const lockFlange = 'M235 113v-12h10V52h80v49h10v12ZM245 101h80M251 52V37l8-6h52l8 6v15';
 const ends = {
+  jam: [hex,'M236 60h98v30h-98Z',60,90,334],
+  cage: [squareFace + '<path d="M31 44h14v62H31M119 44h-14v62h14"/>',
+    'M244 48h82v54h-82ZM231 35h14v9h-8v65h96V44h-8v-9h14',48,102,339],
+  hexWeld: [hex + [0,120,240].map(angle => `<path transform="rotate(${angle} 75 75)" d="M108 67l12 8-12 8Z"/>`).join(''),
+    'M236 49h98v52h-98ZM236 49l7-9 7 9m70 0 7-9 7 9M255 49v-8h60v8',40,101,334],
+  slottedNut: ['<path d="M67 24v11h16V24A52 52 0 0 1 126 67h-11v16h11A52 52 0 0 1 83 126v-11H67v11A52 52 0 0 1 24 83h11V67H24A52 52 0 0 1 67 24Z"/>',
+    'M225 53h120v44H225ZM277 53v44m16 0V53',53,97,345],
+  nylonFlange: [circle(75,55) + hex + circle(75,32) + circle(75,26), lockFlange + 'M251 39h68',31,113,335],
+  metalFlange: [circle(75,55) + hex + circle(75,32) + '<path d="M75 43v9M47 91l8-5M103 91l-8-5"/>',lockFlange + 'M280 31l5 8 5-8',31,113,335],
   wing: [circle(75,32) + '<path d="M44 66H9v18h35m62 0h35V66h-35"/>',
     'M252 105l8-59h50l8 59ZM259 56l-49-37-13 17 57 62M311 56l49-37 13 17-57 62',46,105,373],
   cap: [hex + circle(75,35), 'M239 115V76h92v39ZM247 76V56a38 38 0 0 1 76 0v20',50,115,331],
@@ -60,21 +74,29 @@ const ends = {
 function nutView([front,path,top,base,right], shape) {
   const bore = shape === 'cap' ? '' : roundHole;
   const blind = shape === 'cap' ? 'M265 50h40' : '';
+  const outside = ['slottedNut','nylonFlange','metalFlange'].includes(shape);
+  const width = shape === 'slottedNut' ? 120 : 100;
+  const extra = outside ? horizontal(285-width/2,base,285+width/2,'D') : '';
   return front + bore + `<path d="${path}"/><path stroke-dasharray="4 3" d="M265 ${top}V${base}M305 ${top}V${base}${blind}"/>` +
-    horizontal(265,base,305,'d') + vertical(right,shape === 'cap' ? 18 : shape === 'rivet' ? 22 : shape === 'wing' ? 19 : top,base-(shape === 'cap' ? 18 : shape === 'rivet' ? 22 : shape === 'wing' ? 19 : top),'m');
+    (outside ? horizontal(55,75,95,'d') : horizontal(265,base,305,'d')) + extra + vertical(right,shape === 'cap' ? 18 : shape === 'rivet' ? 22 : shape === 'wing' ? 19 : top,base-(shape === 'cap' ? 18 : shape === 'rivet' ? 22 : shape === 'wing' ? 19 : top),'m');
 }
 function washerView(shape) {
+  if (shape === 'wave') {
+    return circle(75,52) + circle(75,34) +
+      '<path d="M221 66q20-28 40 0t40 0t40 0v9q-20-28-40 0t-40 0t-40 0Z"/>' +
+      vertical(132,23,104,'D') + horizontal(41,75,109,'d') + vertical(341,66,9,'t');
+  }
   const radius = shape === 'wide' ? 16 : shape === 'narrow' ? 33 : 26;
   const rim = shape === 'taper' ? squareFace : shape === 'tooth' ? polygon(36,54,40) :
     shape === 'tab' ? circle(75,40) + Array.from({length:10},(_,i) => `<path transform="rotate(${i*36} 75 75)" d="M68 36V22h14v14"/>`).join('') + '<path d="M67 50v10h16V50"/>' : circle(75,52);
   const edge = shape === 'taper' ? 'M240 32l24-0v86h-12Z' : 'M246 23h18v104h-18Z';
-  return rim + circle(75,radius) + `<path d="${edge}"/><path stroke-dasharray="4 3" d="M246 ${75-radius}h18M246 ${75+radius}h18"/>` +
+  return rim + (shape === 'internalTooth' ? polygon(24,36,radius) : circle(75,radius)) + `<path d="${edge}"/><path stroke-dasharray="4 3" d="M246 ${75-radius}h18M246 ${75+radius}h18"/>` +
     vertical(269,75-radius,2*radius) + vertical(132,shape === 'taper'?31:23,shape === 'taper'?88:104,shape === 'taper'?'s':'D') +
     (shape === 'taper' ? '' : horizontal(246,127,264,'t'));
 }
 function outline(shape, partial) {
   if (Object.hasOwn(ends,shape)) return nutView(ends[shape],shape);
-  if (['wide','narrow','tooth','tab','taper'].includes(shape)) return washerView(shape);
+  if (['wide','wave','internalTooth','narrow','tooth','tab','taper'].includes(shape)) return washerView(shape);
   if (['washer','split','nut','lock','coupling','flangeNut'].includes(shape)) {
     const washer = ['washer','split'].includes(shape);
     const width = washer ? 18 : shape === 'coupling' ? 158 : 86;
@@ -93,7 +115,7 @@ function outline(shape, partial) {
   }
   if (shape === 'anchor') return '<path d="M82 15v84h350V51H130V15ZM298 56h132M298 94h132M298 51v48"/>' + vertical(432,51,48) + horizontal(82,102,432);
   const headless = ['flat','cone','cup','dog','rod'].includes(shape);
-  const tip = {cone:'l28 24-28 24',dog:'v10h28v28h-28v10',cup:'l20 3-10 21 10 21-20 3',tap:'l38 24-38 24',drill:'h19l13 24-13 24h-19',drillSunk:'h19l13 24-13 24h-19'}[shape];
+  const tip = {panDrill:'h19l13 24-13 24h-19',cone:'l28 24-28 24',dog:'v10h28v28h-28v10',cup:'l20 3-10 21 10 21-20 3',tap:'l38 24-38 24',drill:'h19l13 24-13 24h-19',drillSunk:'h19l13 24-13 24h-19'}[shape];
   const left = headless ? 156 : shape === 'carriage' ? 251 : ['sems','hexSems','socketSems'].includes(shape) ? 242 : 223;
   const right = tip ? 399 : 433;
   const face = headless ? circle(75,34) + (shape === 'rod' ? '' : socket) : heads[shape];
@@ -101,8 +123,9 @@ function outline(shape, partial) {
   const shank = ['shoulder','fitted'].includes(shape) ? '<rect x="223" y="44" width="110" height="62"/>' : '';
   const start = shank ? 333 : partial || shape === 'captive' ? 310 : left;
   const dimensionStart = ['sunk','crossSunk','starSunk','drillSunk'].includes(shape) ? 188 : shape === 'raised' ? 194 : headless ? left : 223;
-  const end = {tap:437,cup:419,drill:431,drillSunk:431,cone:427,dog:427,shoulder:333}[shape] ?? 438;
-  return face + shank + `<path d="M${shank ? 333 : left} 51H${right}${tip || 'l5 5v38l-5 5'}H${shank ? 333 : left}Z"/>
+  const end = {tap:437,panDrill:431,cup:419,drill:431,drillSunk:431,cone:427,dog:427,shoulder:333}[shape] ?? 438;
+  const wings = shape === 'wingScrew' ? horizontal(12,84,138,'W') : '';
+  return face + wings + shank + `<path d="M${shank ? 333 : left} 51H${right}${tip || 'l5 5v38l-5 5'}H${shank ? 333 : left}Z"/>
   <g stroke="#607991" stroke-width=".95" data-hatch data-left="${left}" data-right="${right}">
   ${hatching(start,right)}</g>` + vertical(440,51,48) +
   horizontal(dimensionStart,dimensionStart < 223 && !headless ? 124 : 107,end) +

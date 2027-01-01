@@ -180,7 +180,7 @@
       "id": "hex-nuts",
       "path": "/products/hex-nuts",
       "title": "Hex Nuts",
-      "description": "Standard and heavy hex nuts in carbon steel and alloy steel, Grades 4/8/10.",
+      "description": "Compare thin and standard hex nuts by height, thread and width across flats.",
       "image": "/assets/products/black-oxide/hex-nut-steel-machined-13f37182-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
@@ -295,7 +295,7 @@
       "id": "thumb-screws",
       "path": "/products/thumb-screws",
       "title": "Thumb Screws",
-      "description": "A knurled head supports manual adjustment and removable covers without a separate driver.",
+      "description": "Compare knurled heads and wing screws for manual adjustment.",
       "image": "/assets/products/thumb-screws/knurled-thumb-screw-v20261215.webp",
       "status": "published",
       "kind": "type",
@@ -439,7 +439,7 @@
       "id": "spring-washers",
       "path": "/products/spring-washers",
       "title": "Spring Washers",
-      "description": "Split helical washers; specify dimensions and validate their suitability for the complete joint.",
+      "description": "Compare split and wave spring washers by profile and installed height.",
       "image": "/assets/products/black-oxide/spring-washer-black-oxide-v1.jpg",
       "status": "published",
       "kind": "type",
@@ -512,7 +512,7 @@
       "id": "specialty-washers",
       "path": "/products/specialty-washers",
       "title": "Specialty Washers",
-      "description": "Compare tapered, externally toothed and tabbed washer profiles.",
+      "description": "Compare internal and external teeth, tabs and tapered profiles.",
       "image": "/assets/products/washers/external-tooth-washer-v1.webp",
       "status": "published",
       "kind": "type",
@@ -536,7 +536,7 @@
       "categoryIds": [
         "hex-bolts"
       ],
-      "selection": {"shape": "hex", "thread": "partial", "diameters": {"partial": ["M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48"]}},
+      "selection": {"requestLabel": "Unthreaded shank length (mm)", "shape": "hex", "thread": "partial", "diameters": {"partial": ["M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48"]}},
       "attributes": {
         "headStyle": [
           "hex"
@@ -689,7 +689,7 @@
       "categoryIds": [
         "hex-bolts"
       ],
-      "selection": {"shape": "hex", "thread": "full", "diameters": {"full": ["M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48"]}},
+      "selection": {"requestLabel": "Thread runout under head (mm)", "shape": "hex", "thread": "full", "diameters": {"full": ["M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48"]}},
       "attributes": {
         "headStyle": [
           "hex"
@@ -820,7 +820,7 @@
       "categoryIds": [
         "hex-nuts"
       ],
-      "selection": {"shape": "nut", "diameters": {"any": ["M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48", "M52", "M56", "M60", "M64"]}},
+      "selection": {"requestLabel": "Nut style and thread series", "shape": "nut", "diameters": {"any": ["M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48", "M52", "M56", "M60", "M64"]}},
       "attributes": {}
     },
     {
@@ -836,7 +836,7 @@
       "categoryIds": [
         "stud-bolts"
       ],
-      "selection": {"shape": "rod", "inch": true, "diameters": {"any": ["1/2\"", "5/8\"", "3/4\"", "1\"", "1-1/4\"", "1-1/2\"", "2\"", "2-1/2\"", "3\"", "4\""]}},
+      "selection": {"requestLabel": "Mating nut grade and quantity per stud", "shape": "rod", "inch": true, "diameters": {"any": ["1/2\"", "5/8\"", "3/4\"", "1\"", "1-1/4\"", "1-1/2\"", "2\"", "2-1/2\"", "3\"", "4\""]}},
       "attributes": {}
     },
     {
@@ -851,7 +851,7 @@
       "categoryIds": [
         "threaded-rods"
       ],
-      "selection": {"shape": "rod", "thread": "full", "diameters": {"any": ["M6", "M8", "M10", "M12", "M16", "M20", "M24", "M30", "M36"]}},
+      "selection": {"requestLabel": "Cut length tolerance and end finish", "shape": "rod", "thread": "full", "diameters": {"any": ["M6", "M8", "M10", "M12", "M16", "M20", "M24", "M30", "M36"]}},
       "attributes": {}
     },
     {
@@ -866,7 +866,7 @@
       "categoryIds": [
         "flat-washers"
       ],
-      "selection": {"shape": "washer", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36"]}},
+      "selection": {"requestLabel": "Edge profile and thickness tolerance", "shape": "washer", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36"]}},
       "attributes": {}
     },
     {
@@ -942,7 +942,7 @@
       "categoryIds": [
         "hex-socket-screws"
       ],
-      "selection": {"shape": "socket", "thread": "select", "diameters": {"full": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M36"], "partial": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M36", "M42", "M48"]}},
+      "selection": {"requestLabel": "Head finish (smooth or knurled)", "shape": "socket", "thread": "select", "diameters": {"full": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M36"], "partial": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M36", "M42", "M48"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1049,7 +1049,7 @@
       "categoryIds": [
         "hex-socket-screws"
       ],
-      "selection": {"shape": "low", "thread": "select", "diameters": {"full": ["M5", "M6", "M8", "M10", "M12"]}},
+      "selection": {"requestLabel": "Head height limit (mm)", "shape": "low", "thread": "select", "diameters": {"full": ["M5", "M6", "M8", "M10", "M12"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1226,7 +1226,7 @@
       "categoryIds": [
         "shoulder-screws"
       ],
-      "selection": {"shape": "shoulder", "diameters": {"any": ["M8", "M10", "M12", "M16"]}},
+      "selection": {"requestLabel": "Shoulder fit and tolerance", "shape": "shoulder", "diameters": {"any": ["M8", "M10", "M12", "M16"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1640,7 +1640,7 @@
       "categoryIds": [
         "self-drilling-screws"
       ],
-      "selection": {"shape": "drill", "diameters": {"any": ["ST4.6", "ST4.8", "ST5.5", "ST6.3"]}},
+      "selection": {"requestLabel": "Washer material and outside diameter", "shape": "drill", "diameters": {"any": ["ST4.6", "ST4.8", "ST5.5", "ST6.3"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1684,7 +1684,7 @@
       "categoryIds": [
         "machine-screws"
       ],
-      "selection": {"shape": "pan", "thread": "select", "diameters": {"full": ["M3", "M4", "M5", "M6", "M8"], "partial": ["M5", "M6"]}},
+      "selection": {"requestLabel": "Phillips recess size", "shape": "pan", "thread": "select", "diameters": {"full": ["M3", "M4", "M5", "M6", "M8"], "partial": ["M5", "M6"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1727,7 +1727,7 @@
       "categoryIds": [
         "self-tapping-screws"
       ],
-      "selection": {"shape": "tap", "diameters": {"any": ["ST2.9", "ST3", "ST3.5", "ST3.9", "ST4", "ST4.2", "ST4.8", "ST5", "ST6", "ST6.3"]}},
+      "selection": {"requestLabel": "Head style and pilot hole diameter", "shape": "tap", "diameters": {"any": ["ST2.9", "ST3", "ST3.5", "ST3.9", "ST4", "ST4.2", "ST4.8", "ST5", "ST6", "ST6.3"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -1899,7 +1899,7 @@
       "categoryIds": [
         "flange-bolts"
       ],
-      "selection": {"shape": "flange", "thread": "select", "diameters": {"partial": ["M5", "M8", "M10", "M12", "M14", "M16"], "full": ["M5", "M6", "M8", "M10", "M12", "M14", "M16"]}},
+      "selection": {"requestLabel": "Flange face (smooth or serrated)", "shape": "flange", "thread": "select", "diameters": {"partial": ["M5", "M8", "M10", "M12", "M14", "M16"], "full": ["M5", "M6", "M8", "M10", "M12", "M14", "M16"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2028,7 +2028,7 @@
       "categoryIds": [
         "lock-nuts"
       ],
-      "selection": {"shape": "lock", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27"]}},
+      "selection": {"requestLabel": "Insert color and nut height class", "shape": "lock", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2071,7 +2071,7 @@
       "categoryIds": [
         "flange-nuts"
       ],
-      "selection": {"shape": "flangeNut", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M24"]}},
+      "selection": {"requestLabel": "Flange face (smooth or serrated)", "shape": "flangeNut", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M24"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2157,7 +2157,7 @@
       "categoryIds": [
         "spring-washers"
       ],
-      "selection": {"shape": "split", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48", "M56"]}},
+      "selection": {"requestLabel": "Spring washer series (standard or heavy)", "shape": "split", "diameters": {"any": ["M3", "M4", "M5", "M6", "M8", "M10", "M12", "M14", "M16", "M18", "M20", "M22", "M24", "M27", "M30", "M33", "M36", "M39", "M42", "M45", "M48", "M56"]}},
       "attributes": {},
       "detail": {
         "specifications": [
@@ -2966,8 +2966,7 @@
       "categoryIds": [
         "specialty-nuts"
       ],
-      "selection": {
-        "shape": "rivet",
+      "selection": {"requestLabel": "Head and body profile (round, half hex or hex)", "shape": "rivet",
         "family": "nut",
         "diameters": {
           "any": [
@@ -3513,8 +3512,7 @@
       "categoryIds": [
         "assembly-screws"
       ],
-      "selection": {
-        "shape": "sems",
+      "selection": {"requestLabel": "Recess and washer stack order", "shape": "sems",
         "family": "assembly",
         "diameters": {
           "any": [
@@ -3651,8 +3649,7 @@
       "categoryIds": [
         "assembly-screws"
       ],
-      "selection": {
-        "shape": "socketSems",
+      "selection": {"requestLabel": "Head finish (smooth or knurled)", "shape": "socketSems",
         "family": "assembly",
         "diameters": {
           "any": [
@@ -3708,6 +3705,779 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hex-jam-nut",
+      "path": "/product/hex-jam-nut",
+      "title": "Hex Jam Nuts",
+      "description": "Check the available height and thread engagement when pairing two nuts.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/hex-nuts/hex-jam-nut-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "hex-nuts",
+      "categoryIds": [
+        "hex-nuts"
+      ],
+      "selection": {
+        "shape": "jam",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12",
+            "M14",
+            "M16",
+            "M18",
+            "M20",
+            "M22",
+            "M24",
+            "M27",
+            "M30",
+            "M36",
+            "M42",
+            "M45",
+            "M48"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Hex Jam Nuts"
+          ],
+          [
+            "Design",
+            "Low hex body"
+          ],
+          [
+            "Reference sizes",
+            "M5 · M6 · M8 · M10 · M12 · M14 · M16 · M18 · M20 · M22 · M24 · M27 · M30 · M36 · M42 · M45 · M48"
+          ],
+          [
+            "Key dimensions",
+            "Thread Pitch · Nut height (mm) · Width across flats (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "hex-weld-nut",
+      "path": "/product/hex-weld-nut",
+      "title": "Hex Weld Nuts",
+      "description": "Specify the sheet thickness, pilot hole and weld projection layout.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/specialty-nuts/hex-weld-nut-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "hexWeld",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12",
+            "M14",
+            "M16"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Hex Weld Nuts"
+          ],
+          [
+            "Design",
+            "Hex body with weld projections"
+          ],
+          [
+            "Reference sizes",
+            "M4 · M5 · M6 · M8 · M10 · M12 · M14 · M16"
+          ],
+          [
+            "Key dimensions",
+            "Thread Pitch · Nut height (mm) · Panel thickness (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "cage-nut",
+      "path": "/product/cage-nut",
+      "title": "Cage Nuts",
+      "description": "Match the spring cage to the square cutout and panel thickness.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/specialty-nuts/cage-nut-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "cage",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M3",
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12"
+          ]
+        },
+        "requestLabel": "Panel cutout (mm)"
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Cage Nuts"
+          ],
+          [
+            "Design",
+            "Square nut in a spring cage"
+          ],
+          [
+            "Reference sizes",
+            "M3 · M4 · M5 · M6 · M8 · M10 · M12"
+          ],
+          [
+            "Key dimensions",
+            "Thread Pitch · Nut height (mm) · Panel thickness (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "round-slotted-nut",
+      "path": "/product/round-slotted-nut",
+      "title": "Round Slotted Nuts",
+      "description": "Check the shaft thread, spanner slots and locking washer fit.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/specialty-nuts/round-slotted-nut-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "specialty-nuts",
+      "categoryIds": [
+        "specialty-nuts"
+      ],
+      "selection": {
+        "shape": "slottedNut",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M16",
+            "M20",
+            "M22",
+            "M24",
+            "M25",
+            "M27",
+            "M30",
+            "M33",
+            "M35",
+            "M36",
+            "M39",
+            "M40",
+            "M45",
+            "M48",
+            "M50",
+            "M52",
+            "M55",
+            "M56",
+            "M60",
+            "M64",
+            "M65",
+            "M68",
+            "M72",
+            "M75",
+            "M76",
+            "M80",
+            "M85",
+            "M90",
+            "M95",
+            "M100",
+            "M105",
+            "M110",
+            "M115",
+            "M120",
+            "M125",
+            "M130",
+            "M140",
+            "M150",
+            "M160",
+            "M170",
+            "M180",
+            "M190",
+            "M200",
+            "M210",
+            "M230",
+            "M240"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Round Slotted Nuts"
+          ],
+          [
+            "Design",
+            "Peripheral spanner slots"
+          ],
+          [
+            "Reference sizes",
+            "M16 · M20 · M22 · M24 · M25 · M27 · M30 · M33 · M35 · M36 · M39 · M40 · M45 · M48 · M50 · M52 · M55 · M56 · M60 · M64 · M65 · M68 · M72 · M75 · M76 · M80 · M85 · M90 · M95 · M100 · M105 · M110 · M115 · M120 · M125 · M130 · M140 · M150 · M160 · M170 · M180 · M190 · M200 · M210 · M230 · M240"
+          ],
+          [
+            "Key dimensions",
+            "Thread Pitch · Nut height (mm) · Outside diameter (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "nylon-flange-lock-nut",
+      "path": "/product/nylon-flange-lock-nut",
+      "title": "Nylon Insert Flange Lock Nuts",
+      "description": "Specify the flange diameter and operating temperature for nylon insert review.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/lock-nuts/nylon-flange-lock-nut-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "lock-nuts",
+      "categoryIds": [
+        "lock-nuts",
+        "flange-nuts"
+      ],
+      "selection": {
+        "shape": "nylonFlange",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12",
+            "M14",
+            "M16"
+          ]
+        },
+        "requestLabel": "Operating temperature range"
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Nylon Insert Flange Lock Nuts"
+          ],
+          [
+            "Design",
+            "Nylon locking ring and integral flange"
+          ],
+          [
+            "Reference sizes",
+            "M5 · M6 · M8 · M10 · M12 · M14 · M16"
+          ],
+          [
+            "Key dimensions",
+            "Thread Pitch · Nut height (mm) · Outside diameter (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "metal-flange-lock-nut",
+      "path": "/product/metal-flange-lock-nut",
+      "title": "All-Metal Flange Lock Nuts",
+      "description": "Specify the metal locking feature and prevailing torque test requirements.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/lock-nuts/metal-flange-lock-nut-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "lock-nuts",
+      "categoryIds": [
+        "lock-nuts",
+        "flange-nuts"
+      ],
+      "selection": {
+        "shape": "metalFlange",
+        "family": "nut",
+        "diameters": {
+          "any": [
+            "M5",
+            "M6",
+            "M8",
+            "M10",
+            "M12",
+            "M14",
+            "M16",
+            "M20"
+          ]
+        },
+        "requestLabel": "Prevailing torque requirements"
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "All-Metal Flange Lock Nuts"
+          ],
+          [
+            "Design",
+            "Metal locking section and integral flange"
+          ],
+          [
+            "Reference sizes",
+            "M5 · M6 · M8 · M10 · M12 · M14 · M16 · M20"
+          ],
+          [
+            "Key dimensions",
+            "Thread Pitch · Nut height (mm) · Outside diameter (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "wing-screw",
+      "path": "/product/wing-screw",
+      "title": "Wing Screws",
+      "description": "Allow clearance for both wings to turn through a full circle.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/thumb-screws/wing-screw-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "thumb-screws",
+      "categoryIds": [
+        "thumb-screws"
+      ],
+      "selection": {
+        "shape": "wingScrew",
+        "diameters": {
+          "any": [
+            "M4",
+            "M5",
+            "M6",
+            "M8",
+            "M10"
+          ]
+        },
+        "thread": "select"
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Wing Screws"
+          ],
+          [
+            "Design",
+            "Two wings for hand tightening"
+          ],
+          [
+            "Reference sizes",
+            "M4 · M5 · M6 · M8 · M10"
+          ],
+          [
+            "Key dimensions",
+            "Length (mm) · Thread Pitch · Wing span (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "phillips-truss-screw",
+      "path": "/product/phillips-truss-screw",
+      "title": "Phillips Truss Head Machine Screws",
+      "description": "Check the wide head diameter and clearance above the panel.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/machine-screws/phillips-truss-screw-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "machine-screws",
+      "categoryIds": [
+        "machine-screws"
+      ],
+      "selection": {
+        "shape": "truss",
+        "diameters": {
+          "any": [
+            "M3",
+            "M4",
+            "M5",
+            "M6"
+          ]
+        },
+        "requestLabel": "Phillips recess size",
+        "thread": "select"
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Phillips Truss Head Machine Screws"
+          ],
+          [
+            "Design",
+            "Wide low dome with Phillips recess"
+          ],
+          [
+            "Reference sizes",
+            "M3 · M4 · M5 · M6"
+          ],
+          [
+            "Key dimensions",
+            "Length (mm) · Thread Pitch"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "flanged-button-screw",
+      "path": "/product/flanged-button-screw",
+      "title": "Flanged Button Head Socket Screws",
+      "description": "Check the integral flange diameter and hex key access.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/hex-socket-screws/flanged-button-screw-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "hex-socket-screws",
+      "categoryIds": [
+        "hex-socket-screws"
+      ],
+      "selection": {
+        "shape": "flangedButton",
+        "diameters": {
+          "any": [
+            "M5",
+            "M6",
+            "M8"
+          ]
+        },
+        "thread": "select"
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Flanged Button Head Socket Screws"
+          ],
+          [
+            "Design",
+            "Hex socket with integral flange"
+          ],
+          [
+            "Reference sizes",
+            "M5 · M6 · M8"
+          ],
+          [
+            "Key dimensions",
+            "Length (mm) · Thread Pitch"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "pan-head-drilling-screw",
+      "path": "/product/pan-head-drilling-screw",
+      "title": "Phillips Pan Head Self-Drilling Screws",
+      "description": "Specify sheet material and total thickness to select the drill point.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/self-drilling-screws/pan-head-drilling-screw-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "self-drilling-screws",
+      "categoryIds": [
+        "self-drilling-screws"
+      ],
+      "selection": {
+        "shape": "panDrill",
+        "diameters": {
+          "any": [
+            "ST4.2",
+            "ST4.8"
+          ]
+        },
+        "requestLabel": "Sheet material and total thickness"
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Phillips Pan Head Self-Drilling Screws"
+          ],
+          [
+            "Design",
+            "Phillips pan head and fluted drill point"
+          ],
+          [
+            "Reference sizes",
+            "ST4.2 · ST4.8"
+          ],
+          [
+            "Key dimensions",
+            "Length (mm) · Sheet material and total thickness"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "internal-tooth-washer",
+      "path": "/product/internal-tooth-washer",
+      "title": "Internal Tooth Lock Washers",
+      "description": "Check the clearance at the inward teeth and permitted surface marks.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/specialty-washers/internal-tooth-washer-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "specialty-washers",
+      "categoryIds": [
+        "specialty-washers"
+      ],
+      "selection": {
+        "shape": "internalTooth",
+        "family": "washer",
+        "diameters": {
+          "any": [
+            "5",
+            "6",
+            "8",
+            "10",
+            "12",
+            "14",
+            "16",
+            "18",
+            "20",
+            "24"
+          ]
+        }
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Internal Tooth Lock Washers"
+          ],
+          [
+            "Design",
+            "Inward teeth with a smooth outer rim"
+          ],
+          [
+            "Reference sizes",
+            "5 · 6 · 8 · 10 · 12 · 14 · 16 · 18 · 20 · 24"
+          ],
+          [
+            "Key dimensions",
+            "Inside diameter (mm) · Outside diameter (mm) · Thickness (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
+    },
+    {
+      "id": "wave-washer",
+      "path": "/product/wave-washer",
+      "title": "Wave Spring Washers",
+      "description": "Specify free height and required load at the installed height.",
+      "standard": "Drawing / specification",
+      "image": "/assets/products/spring-washers/wave-washer-v1.webp",
+      "imageKind": "generated",
+      "status": "published",
+      "primaryCategoryId": "spring-washers",
+      "categoryIds": [
+        "spring-washers"
+      ],
+      "selection": {
+        "shape": "wave",
+        "family": "washer",
+        "diameters": {
+          "any": [
+            "14"
+          ]
+        },
+        "requestLabel": "Free height and load at working height"
+      },
+      "attributes": {},
+      "detail": {
+        "specifications": [
+          [
+            "Product family",
+            "Wave Spring Washers"
+          ],
+          [
+            "Design",
+            "Continuous ring with axial waves"
+          ],
+          [
+            "Reference sizes",
+            "14"
+          ],
+          [
+            "Key dimensions",
+            "Inside diameter (mm) · Outside diameter (mm) · Thickness (mm)"
+          ],
+          [
+            "Material and finish",
+            "To your drawing or agreed specification"
+          ]
+        ],
+        "notes": [
+          {
+            "title": "Ordering information",
+            "text": "Send the required dimensions, material, finish, quantity and application with your inquiry."
+          }
+        ],
+        "availability": "Manufacturing feasibility, material options and delivery are confirmed after review of your drawing or specification."
+      }
     }
   ],
   "standards": [

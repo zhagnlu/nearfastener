@@ -1,0 +1,504 @@
+{
+  "date": "2027-01-01",
+  "source": "圣达螺丝公开商品列表的直径筛选项。仅作询价参考，不代表供货、标准符合性或尺寸组合。无产品 ID 的条目未用于页面。",
+  "files": "reference/information-research/expansion-2027-01-01/list-{id}.html",
+  "excluded": "不合并无焊点、市场标注圆螺母及未列标准的 M280。",
+  "existing": [
+    {
+      "id": "gb-t-5782-hex-bolt",
+      "field": "Unthreaded shank length (mm)"
+    },
+    {
+      "id": "gb-t-5783-hex-bolt",
+      "field": "Thread runout under head (mm)"
+    },
+    {
+      "id": "hex-nut-gb-t-6170",
+      "field": "Nut style and thread series"
+    },
+    {
+      "id": "stud-bolt-astm-a193",
+      "field": "Mating nut grade and quantity per stud"
+    },
+    {
+      "id": "threaded-rod-din-976",
+      "field": "Cut length tolerance and end finish"
+    },
+    {
+      "id": "flat-washer-din-125",
+      "field": "Edge profile and thickness tolerance"
+    },
+    {
+      "id": "socket-cap-screw",
+      "field": "Head finish (smooth or knurled)"
+    },
+    {
+      "id": "low-head-socket-screw",
+      "field": "Head height limit (mm)"
+    },
+    {
+      "id": "shoulder-screw",
+      "field": "Shoulder fit and tolerance"
+    },
+    {
+      "id": "hex-head-drilling-screw",
+      "field": "Washer material and outside diameter"
+    },
+    {
+      "id": "pan-head-machine-screw",
+      "field": "Phillips recess size"
+    },
+    {
+      "id": "self-tapping-screw",
+      "field": "Head style and pilot hole diameter"
+    },
+    {
+      "id": "hex-flange-bolt",
+      "field": "Flange face (smooth or serrated)"
+    },
+    {
+      "id": "lock-nut",
+      "field": "Insert color and nut height class"
+    },
+    {
+      "id": "flange-nut",
+      "field": "Flange face (smooth or serrated)"
+    },
+    {
+      "id": "spring-washer",
+      "field": "Spring washer series (standard or heavy)"
+    },
+    {
+      "id": "rivet-nut",
+      "field": "Head and body profile (round, half hex or hex)"
+    },
+    {
+      "id": "pan-head-sems-screw",
+      "field": "Recess and washer stack order"
+    },
+    {
+      "id": "socket-head-sems-screw",
+      "field": "Head finish (smooth or knurled)"
+    }
+  ],
+  "items": [
+    {
+      "product": "hex-jam-nut",
+      "id": 1692,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=103&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=1692&standardids=1692",
+      "group": "GB54",
+      "sizes": [
+        "M8",
+        "M10",
+        "M12",
+        "M14",
+        "M16",
+        "M18",
+        "M20",
+        "M22",
+        "M27",
+        "M30",
+        "M42",
+        "M45",
+        "M48"
+      ]
+    },
+    {
+      "product": "hex-jam-nut",
+      "id": 854,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=103&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=854&standardids=854",
+      "group": "GB6172.1",
+      "sizes": [
+        "M10",
+        "M12",
+        "M14",
+        "M16",
+        "M18",
+        "M20",
+        "M24",
+        "M27",
+        "M30"
+      ]
+    },
+    {
+      "product": "hex-jam-nut",
+      "id": 860,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=103&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=860&standardids=860",
+      "group": "GB6173",
+      "sizes": [
+        "M10",
+        "M20",
+        "M24",
+        "M27",
+        "M30",
+        "M36",
+        "M48"
+      ]
+    },
+    {
+      "product": "hex-jam-nut",
+      "id": 4111,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=103&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=4111&standardids=4111",
+      "group": "DIN439-2",
+      "sizes": [
+        "M5",
+        "M6",
+        "M8",
+        "M10",
+        "M12",
+        "M14",
+        "M16",
+        "M18",
+        "M20",
+        "M22",
+        "M24"
+      ]
+    },
+    {
+      "product": "cage-nut",
+      "id": 13374,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=285&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=13374&standardids=13374",
+      "group": "卡式螺母",
+      "sizes": [
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M8",
+        "M10",
+        "M12"
+      ]
+    },
+    {
+      "product": "nylon-flange-lock-nut",
+      "id": 73663,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=173&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=73663&standardids=73663",
+      "group": "GB6183.1 白尼",
+      "sizes": [
+        "M6",
+        "M8",
+        "M10",
+        "M12",
+        "M14",
+        "M16"
+      ]
+    },
+    {
+      "product": "nylon-flange-lock-nut",
+      "id": 73665,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=173&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=73665&standardids=73665",
+      "group": "GB6183.2 白尼",
+      "sizes": [
+        "M10",
+        "M12",
+        "M14",
+        "M16"
+      ]
+    },
+    {
+      "product": "metal-flange-lock-nut",
+      "id": 896,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=173&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=896&standardids=896",
+      "group": "GB6187.1-A",
+      "sizes": [
+        "M5",
+        "M6",
+        "M8",
+        "M10",
+        "M12",
+        "M14",
+        "M16",
+        "M20"
+      ]
+    },
+    {
+      "product": "metal-flange-lock-nut",
+      "id": 898,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=173&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=898&standardids=898",
+      "group": "GB6187.2-A",
+      "sizes": [
+        "M10",
+        "M12",
+        "M14",
+        "M16"
+      ]
+    },
+    {
+      "product": "nylon-flange-lock-nut",
+      "id": 4250,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=173&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=4250&standardids=4250",
+      "group": "DIN6926 蓝尼",
+      "sizes": [
+        "M5",
+        "M6",
+        "M8",
+        "M10",
+        "M12"
+      ]
+    },
+    {
+      "product": "nylon-flange-lock-nut",
+      "id": 88526,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=173&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=88526&standardids=88526",
+      "group": "DIN6926 蓝尼带花齿",
+      "sizes": [
+        "M6",
+        "M8",
+        "M10",
+        "M12"
+      ]
+    },
+    {
+      "product": "hex-weld-nut",
+      "id": 908,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=410&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=908&standardids=908",
+      "group": "GB13681",
+      "sizes": [
+        "M4",
+        "M5",
+        "M6",
+        "M8",
+        "M10",
+        "M12",
+        "M14",
+        "M16"
+      ]
+    },
+    {
+      "product": null,
+      "id": 108887,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=410&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=108887&standardids=108887",
+      "group": "GB13681无焊点",
+      "sizes": [
+        "M4",
+        "M5",
+        "M6",
+        "M8",
+        "M10",
+        "M12",
+        "M14",
+        "M16"
+      ]
+    },
+    {
+      "product": "hex-weld-nut",
+      "id": 13481,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=410&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=13481&standardids=13481",
+      "group": "DIN929",
+      "sizes": [
+        "M6",
+        "M8",
+        "M10",
+        "M12"
+      ]
+    },
+    {
+      "product": "hex-weld-nut",
+      "id": 92285,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=410&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=92285&standardids=92285",
+      "group": "焊接六角螺母",
+      "sizes": [
+        "M5",
+        "M6",
+        "M8",
+        "M10",
+        "M12"
+      ]
+    },
+    {
+      "product": "round-slotted-nut",
+      "id": 834,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=264&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=834&standardids=834",
+      "group": "GB812",
+      "sizes": [
+        "M16",
+        "M20",
+        "M22",
+        "M24",
+        "M25",
+        "M27",
+        "M30",
+        "M33",
+        "M35",
+        "M36",
+        "M39",
+        "M40",
+        "M45",
+        "M48",
+        "M50",
+        "M52",
+        "M55",
+        "M56",
+        "M60",
+        "M64",
+        "M65",
+        "M68",
+        "M72",
+        "M75",
+        "M76",
+        "M80",
+        "M85",
+        "M90",
+        "M95",
+        "M100",
+        "M105",
+        "M110",
+        "M115",
+        "M120",
+        "M125",
+        "M130",
+        "M140",
+        "M150",
+        "M160",
+        "M170",
+        "M180",
+        "M190",
+        "M200",
+        "M210",
+        "M230",
+        "M240"
+      ]
+    },
+    {
+      "product": null,
+      "id": 85479,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=264&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=85479&standardids=85479",
+      "group": "GB812(市场国标)",
+      "sizes": [
+        "M10",
+        "M12",
+        "M14",
+        "M16",
+        "M18",
+        "M20",
+        "M22",
+        "M24",
+        "M25",
+        "M27",
+        "M30",
+        "M33",
+        "M35",
+        "M36",
+        "M39",
+        "M40",
+        "M42",
+        "M45",
+        "M48",
+        "M50",
+        "M52",
+        "M55",
+        "M56",
+        "M60",
+        "M64",
+        "M65",
+        "M68",
+        "M70",
+        "M72",
+        "M75",
+        "M76",
+        "M80",
+        "M85",
+        "M90",
+        "M95",
+        "M100",
+        "M105",
+        "M110",
+        "M115",
+        "M120",
+        "M125",
+        "M130",
+        "M140",
+        "M145",
+        "M150",
+        "M160",
+        "M170",
+        "M180",
+        "M200",
+        "M220",
+        "M230"
+      ]
+    },
+    {
+      "product": null,
+      "id": 69437,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=102&Category_Sec_ID=264&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=69437&standardids=69437",
+      "group": "圆螺母",
+      "sizes": [
+        "M280"
+      ]
+    },
+    {
+      "product": "flanged-button-screw",
+      "id": 49189,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=306&Category_Sec_ID=320&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=49189&standardids=49189",
+      "group": "ISO 7380.2 全牙",
+      "sizes": [
+        "M5",
+        "M6",
+        "M8"
+      ]
+    },
+    {
+      "product": "wing-screw",
+      "id": 3717,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=306&Category_Sec_ID=324&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=3717&standardids=3717",
+      "group": "DIN318",
+      "sizes": [
+        "M4",
+        "M5",
+        "M6",
+        "M8",
+        "M10"
+      ]
+    },
+    {
+      "product": "phillips-truss-screw",
+      "id": 13333,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=306&Category_Sec_ID=319&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=13333&standardids=13333",
+      "group": "JIS B 1111-4 全牙",
+      "sizes": [
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ]
+    },
+    {
+      "product": "internal-tooth-washer",
+      "id": 1106,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=307&Category_Sec_ID=372&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=1106&standardids=1106",
+      "group": "GB861.2",
+      "sizes": [
+        "5",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18",
+        "20",
+        "24"
+      ]
+    },
+    {
+      "product": "wave-washer",
+      "id": 4479,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=307&Category_Sec_ID=367&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=4479&standardids=4479",
+      "group": "JB /T 7590",
+      "sizes": [
+        "14"
+      ]
+    },
+    {
+      "product": "pan-head-drilling-screw",
+      "id": 7665,
+      "url": "https://www.yzsdls.cn/RegionGoods/Goods?Category_Top_ID=647&Category_Sec_ID=651&CustomCategoryTopId=0&CustomCategorySecondId=0&Standard_ID=7665&standardids=7665",
+      "group": "GB15856.1",
+      "sizes": [
+        "ST4.2",
+        "ST4.8"
+      ]
+    }
+  ]
+}

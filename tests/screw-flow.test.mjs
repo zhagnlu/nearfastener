@@ -123,3 +123,35 @@ test('specialty products expose their own dimensions and retain nominal sizes', 
     if (id.includes('washer')) assert.doesNotMatch(html, /data-size="M/);
   }
 });
+
+test('catalog expansion uses distinct drawings and preserves diameter conventions', () => {
+  const pages = catalogPages(catalog, routes);
+  const examples = {
+    'hex-jam-nut': 'M5', 'hex-weld-nut': 'M4', 'cage-nut': 'M3', 'round-slotted-nut': 'M25',
+    'nylon-flange-lock-nut': 'M6', 'metal-flange-lock-nut': 'M5', 'wing-screw': 'M4',
+    'phillips-truss-screw': 'M3', 'flanged-button-screw': 'M5', 'pan-head-drilling-screw': 'ST4.2',
+    'internal-tooth-washer': '5', 'wave-washer': '14',
+  };
+  const drawings = new Set();
+  for (const [id, size] of Object.entries(examples)) {
+    const html = pages.get('/product/' + id).html;
+    assert.ok(html.includes(`data-size="${size}"`), id);
+    const item = catalog.products.find(p => p.id === id);
+    const references = item.detail.specifications.find(([label]) => label === 'Reference sizes');
+    assert.equal(references[1], item.selection.diameters.any.join(' · '), id);
+    drawings.add(html.match(/<svg[^>]*>[\s\S]*?<\/svg>/)[0]);
+    assert.doesNotMatch(html, /yzsdls|668erp/);
+  }
+  assert.equal(drawings.size, Object.keys(examples).length);
+  assert.doesNotMatch(pages.get('/product/pan-head-drilling-screw').html, /data-size="M|name="thread_pitch"/);
+});
+
+test('variant input has a matching RFQ label for each configured product', async () => {
+  const context = rfqContext(catalog);
+  for (const item of catalog.products.filter(p => p.status === 'published' && p.selection.requestLabel)) {
+    const html = await readFile(resolve(root, 'content/pages', routes[item.path].file), 'utf8');
+    assert.ok(html.includes(`<span>${item.selection.requestLabel}</span><input name="variant"`), item.id);
+    const link = context.split(`data-rfq-product-id="${item.id}"`)[1].split('>')[0];
+    assert.ok(link.includes(`data-variant-label="${item.selection.requestLabel}"`), item.id);
+  }
+});

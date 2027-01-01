@@ -1,0 +1,91 @@
+{
+  "tool": "image_gen",
+  "kind": "Illustrative renders, not product measurements or manufacturing evidence",
+  "output": "1200x800 WebP",
+  "items": [
+    {
+      "id": "hex-jam-nut",
+      "source": "reference/information-research/expansion-2027-01-01/hex-jam-nut.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of a low-profile thin hexagon jam nut with six precise exterior flats. Height about 30% of width across flats, one concentric circular internally machine threaded through hole. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/hex-nuts/hex-jam-nut-v1.webp",
+      "profile": "jam"
+    },
+    {
+      "id": "hex-weld-nut",
+      "source": "reference/information-research/expansion-2027-01-01/hex-weld-nut.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of an external hex weld nut, six flat sides, central threaded hole. Projection side facing up with three discrete small independent raised triangular welding projections on alternate corners at 120 degree spacing. Central short circular pilot lip. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/specialty-nuts/hex-weld-nut-v1.webp",
+      "profile": "hexWeld"
+    },
+    {
+      "id": "cage-nut",
+      "source": "reference/information-research/expansion-2027-01-01/cage-nut.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of a single server rack cage nut: one square silver threaded block retained in a stamped spring steel cage, threaded hole up, two symmetric curved thin spring steel snap-in ears folded over the two opposite sides leaving the circular hole entirely clear, realistic sheet bends. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/specialty-nuts/cage-nut-v1.webp",
+      "profile": "cage"
+    },
+    {
+      "id": "round-slotted-nut",
+      "source": "reference/information-research/expansion-2027-01-01/round-slotted-nut.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of one round slotted shaft nut lying flat. A short thick annular turned cylindrical steel locknut with a large internally threaded circular bore and exactly FOUR equally spaced shallow rectangular radial spanner notches at 90 degree intervals cut into the outer cylindrical rim only, smooth flat annular top. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/specialty-nuts/round-slotted-nut-v1.webp",
+      "profile": "slottedNut"
+    },
+    {
+      "id": "nylon-flange-lock-nut",
+      "source": "reference/information-research/expansion-2027-01-01/nylon-flange-lock-nut.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of one nylon insert hex flange lock nut standing upright on a broad circular integral steel bottom flange, six-sided hex body, narrow raised cylindrical steel lip retaining a visible continuous blue nylon ring around a concentric open bore, no loose washers. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/lock-nuts/nylon-flange-lock-nut-v1.webp",
+      "profile": "nylonFlange"
+    },
+    {
+      "id": "metal-flange-lock-nut",
+      "source": "reference/information-research/expansion-2027-01-01/metal-flange-lock-nut.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of a single all-metal prevailing torque hex flange lock nut with a wide smooth circular integral flange at bottom, hexagonal body, slightly deformed crimped steel top locking collar around an open threaded bore. All steel. No plastic, no color ring. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/lock-nuts/metal-flange-lock-nut-v1.webp",
+      "profile": "metalFlange"
+    },
+    {
+      "id": "wing-screw",
+      "source": "reference/information-research/expansion-2027-01-01/wing-screw.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of one wing screw standing upright on the flat blunt end of its vertical fully threaded stud, two symmetric flat rectangular butterfly wings flare upward and outward on both sides of a short round central boss at top. Equal wings. One piece. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/thumb-screws/wing-screw-v1.webp",
+      "profile": "wingScrew"
+    },
+    {
+      "id": "phillips-truss-screw",
+      "source": "reference/information-research/expansion-2027-01-01/phillips-truss-screw.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of one Phillips truss head machine screw standing vertically on the blunt flat end of the shaft, extra wide low shallow domed truss head at the top diameter 2.8 shank diameters with clean centered four arm Phillips cruciform drive. No washer. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/machine-screws/phillips-truss-screw-v1.webp",
+      "profile": "truss"
+    },
+    {
+      "id": "flanged-button-screw",
+      "source": "reference/information-research/expansion-2027-01-01/flanged-button-screw.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of one hex socket button head machine screw standing upright on flat blunt threaded tip. Low smoothly rounded domed button head with a thin integral circular flange extending beyond its base. Clear single recessed six sided regular internal hexagonal Allen socket on top with six straight edges. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/hex-socket-screws/flanged-button-screw-v1.webp",
+      "profile": "flangedButton"
+    },
+    {
+      "id": "pan-head-drilling-screw",
+      "source": "reference/information-research/expansion-2027-01-01/pan-head-drilling-screw-v3.png",
+      "prompt": "Single real industrial self drilling machine screw with rounded pan head and a recessed four-arm Phillips cross entirely on the flat circular FRONT END FACE of head on left, never on sidewall. Photograph it resting naturally diagonally on its side on a seamless light taupe tabletop. Three-quarter elevated macro view from LEFT END, facing the broad circular head, see the cross recess only on FRONT. Straight shank slopes gently down from left to right INTO contact with table near far right, no floating. One continuous axis. Even coarse sharp helical screw thread along shaft, terminating at a short metallic self drilling two flute cutting point on right, no washer. Accurate photographic perspective. Neutral brushed grey steel. Entire fastener in focus. 3:2 landscape, no graphics or text.",
+      "output": "/assets/products/self-drilling-screws/pan-head-drilling-screw-v1.webp",
+      "profile": "panDrill"
+    },
+    {
+      "id": "internal-tooth-washer",
+      "source": "reference/information-research/expansion-2027-01-01/internal-tooth-washer.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of a single very thin stamped internal tooth lock washer lying flat, completely smooth circular unbroken outer rim, 12 equally spaced short rectangular sharp twisted teeth projecting INWARD into the center hole only. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow. Straight-on centered view from slightly above about 33 degrees, long telephoto lens. Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/specialty-washers/internal-tooth-washer-v1.webp",
+      "profile": "internalTooth"
+    },
+    {
+      "id": "wave-washer",
+      "source": "reference/information-research/expansion-2027-01-01/wave-washer.png",
+      "prompt": "Create an original precise realistic industrial product catalogue image of a single thin single-turn continuous uncut wavy spring washer, a narrow annular strip of flat sheet steel formed into exactly three gentle sinusoidal waves around its circumference, soft flowing low crests and three troughs touching the table. Low angle so ripples are visible. No teeth, no split. Landscape 3:2. Single centered object, fills 76% of the shorter dimension, complete silhouette and margins all around. Realistic satin machined graphite grey steel, clean restrained brushed highlights, seamless warm pale taupe tabletop and background, soft studio lighting from upper left and tight grounded contact shadow.  Mechanically precise, truly concentric, all parts share one center axis, real helical threads where applicable, no tilt or floating. No text, lettering, stamps, other items or labels.",
+      "output": "/assets/products/spring-washers/wave-washer-v1.webp",
+      "profile": "wave"
+    }
+  ]
+}

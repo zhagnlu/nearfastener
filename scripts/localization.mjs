@@ -73,7 +73,7 @@ export function localizeHtml(html, language = 'en', transform, t = translator(la
       const text = node.value.trim();
       if (text) node.value = node.value.replace(text, () => t(text));
     }
-    if (!skip) for (const attr of attrs) if (['alt', 'title', 'placeholder', 'aria-label', 'data-product-title'].includes(attr.name)) attr.value = t(attr.value);
+    if (!skip) for (const attr of attrs) if (['alt', 'title', 'placeholder', 'aria-label', 'data-product-title', 'data-variant-label'].includes(attr.name)) attr.value = t(attr.value);
     if (node.tagName) transform?.(node);
     for (const child of node.childNodes ?? []) visit(child, skip);
   }

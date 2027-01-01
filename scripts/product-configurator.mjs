@@ -12,6 +12,9 @@ function measurements({shape, inch, family}) {
   const length = ['length','Length (mm)','L',decimal];
   if (family === 'nut') {
     const extra = {
+      jam: ['flats','Width across flats (mm)','s'], hexWeld: ['panel','Panel thickness (mm)','t'],
+      cage: ['panel','Panel thickness (mm)','t'], slottedNut: ['outside','Outside diameter (mm)','D'],
+      nylonFlange: ['outside','Outside diameter (mm)','D'], metalFlange: ['outside','Outside diameter (mm)','D'],
       wing: ['span','Wing span (mm)','W'], cap: ['depth','Usable depth (mm)','H'],
       squareNut: ['flats','Width across flats (mm)','s'], metalLock: ['flats','Width across flats (mm)','s'],
       slotNut: ['slot','Slot width (mm)','s'], rivet: ['panel','Panel thickness (mm)','t'],
@@ -32,7 +35,8 @@ function measurements({shape, inch, family}) {
     ['outside','Outside diameter (mm)','D',decimal],['thickness','Thickness (mm)','t',decimal],
   ];
   if (shape === 'shoulder') return [diameter, pitch,['shoulder_d','Shoulder diameter (mm)','D',decimal],['shoulder_l','Shoulder length (mm)','L',decimal]];
-  if (['tap','drill','drillSunk'].includes(shape)) return [diameter,length];
+  if (shape === 'wingScrew') return [diameter,length,pitch,['span','Wing span (mm)','W',decimal]];
+  if (['tap','drill','drillSunk','panDrill'].includes(shape)) return [diameter,length];
   return [diameter,length,pitch];
 }
 
@@ -97,7 +101,7 @@ export function productConfigurator(product, crumbs, specs, escape) {
           <h2>Request a Quote</h2>
           <div class="sc-fields${dims.length === 3 || dims.length === 5 ? '' : ' sc-pairs'}">${dims.slice(0,dims.length === 5 ? 3 : dims.length).map(field).join('')}</div>${dims.length === 5 ? `<div class="sc-fields sc-pairs">${dims.slice(3).map(field).join('')}</div>` : ''}
           ${shortcuts(selection,escape)}
-          ${threadControls(selection.thread)}
+          ${threadControls(selection.thread)}${selection.requestLabel ? `<label class="sc-request"><span>${escape(selection.requestLabel)}</span><input name="variant" maxlength="160" dir="auto"></label>` : ''}
           <div class="sc-fields sc-pairs">${fields.map(field).join('')}</div>
           <output dir="auto" aria-live="polite"></output>
           <button class="product-button" type="submit">Continue to RFQ</button>

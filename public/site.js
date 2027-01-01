@@ -117,6 +117,7 @@ function initNearFastener() {
     height: t('Nut height (mm)'), bore: t('Inside diameter (mm)'), outside: t('Outside diameter (mm)'),
     thickness: t('Thickness (mm)'), shoulder_d: t('Shoulder diameter (mm)'), shoulder_l: t('Shoulder length (mm)'),
   };
+  const variantNote = (label, value) => label && value?.trim() && value.length <= 160 ? label + ' · ' + value.trim() : '';
   const dimensionNotes = get => Object.entries(extraDimensions).flatMap(([name,label]) => {
     const value = get(name);
     return value && value.length <= 32 && Number(value) > 0 && Number.isFinite(Number(value)) ? [label + ' ' + value] : [];
@@ -172,7 +173,7 @@ function initNearFastener() {
       const pitch = field('thread_pitch');
       form.querySelector('output').textContent = [
         dimensions, pitch && (field('length_unit') === 'in' ? pitch + ' TPI' : 'P ' + pitch + ' mm'),
-        ...dimensionNotes(field), threadDescription(type, field('thread_length')), field('material'),
+        variantNote(form.querySelector('.sc-request span')?.textContent, field('variant')), ...dimensionNotes(field), threadDescription(type, field('thread_length')), field('material'),
         field('property_class'), field('surface_treatment'), field('quantity') && t('Quantity') + ' ' + field('quantity'),
       ].filter(Boolean).join('  /  ');
     };
@@ -199,7 +200,7 @@ function initNearFastener() {
           form.querySelector('label[for="field-diameter"]').textContent = product.dataset.nominalSize ? t('Nominal size') : t('Bolt size');
           if (product.dataset.nominalSize) form.elements.namedItem('diameter').removeAttribute('placeholder');
         }
-        const notes = [threadDescription(params.get('thread_type'), params.get('thread_length')), ...dimensionNotes(name => params.get(name))].filter(Boolean);
+        const notes = [variantNote(product.dataset.variantLabel, params.get('variant')), threadDescription(params.get('thread_type'), params.get('thread_length')), ...dimensionNotes(name => params.get(name))].filter(Boolean);
         const message = form.elements.namedItem('message');
         if (notes.length && !message.value) message.value = notes.join('\n');
         const productField = form.elements.namedItem('product');

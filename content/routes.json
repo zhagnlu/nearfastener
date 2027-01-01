@@ -71,7 +71,7 @@
   },
   "/products/hex-nuts": {
     "title": "Hex Nuts | Near Fastener",
-    "description": "Standard and heavy hex nuts in carbon steel and alloy steel, Grades 4/8/10.",
+    "description": "Compare thin and standard hex nuts by height, thread and width across flats.",
     "file": "products/hex-nuts.html",
     "catalogGenerated": true
   },
@@ -311,7 +311,7 @@
   },
   "/products/thumb-screws": {
     "title": "Thumb Screws | Near Fastener",
-    "description": "A knurled head supports manual adjustment and removable covers without a separate driver.",
+    "description": "Compare knurled heads and wing screws for manual adjustment.",
     "file": "products/thumb-screws.html",
     "catalogGenerated": true
   },
@@ -521,7 +521,7 @@
   },
   "/products/spring-washers": {
     "title": "Spring Washers | Near Fastener",
-    "description": "Split helical washers; specify dimensions and validate their suitability for the complete joint.",
+    "description": "Compare split and wave spring washers by profile and installed height.",
     "file": "products/spring-washers.html",
     "catalogGenerated": true
   },
@@ -682,7 +682,7 @@
   },
   "/products/specialty-washers": {
     "title": "Specialty Washers | Near Fastener",
-    "description": "Compare tapered, externally toothed and tabbed washer profiles.",
+    "description": "Compare internal and external teeth, tabs and tapered profiles.",
     "file": "products/specialty-washers.html",
     "catalogGenerated": true
   },
@@ -774,6 +774,78 @@
     "title": "Socket Head SEMS Screws | Near Fastener",
     "description": "Check hex key access and the combined height of the socket head and both washers.",
     "file": "product/socket-head-sems-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/hex-jam-nut": {
+    "title": "Hex Jam Nuts | Near Fastener",
+    "description": "Check the available height and thread engagement when pairing two nuts.",
+    "file": "product/hex-jam-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/hex-weld-nut": {
+    "title": "Hex Weld Nuts | Near Fastener",
+    "description": "Specify the sheet thickness, pilot hole and weld projection layout.",
+    "file": "product/hex-weld-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/cage-nut": {
+    "title": "Cage Nuts | Near Fastener",
+    "description": "Match the spring cage to the square cutout and panel thickness.",
+    "file": "product/cage-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/round-slotted-nut": {
+    "title": "Round Slotted Nuts | Near Fastener",
+    "description": "Check the shaft thread, spanner slots and locking washer fit.",
+    "file": "product/round-slotted-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/nylon-flange-lock-nut": {
+    "title": "Nylon Insert Flange Lock Nuts | Near Fastener",
+    "description": "Specify the flange diameter and operating temperature for nylon insert review.",
+    "file": "product/nylon-flange-lock-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/metal-flange-lock-nut": {
+    "title": "All-Metal Flange Lock Nuts | Near Fastener",
+    "description": "Specify the metal locking feature and prevailing torque test requirements.",
+    "file": "product/metal-flange-lock-nut.html",
+    "catalogGenerated": true
+  },
+  "/product/wing-screw": {
+    "title": "Wing Screws | Near Fastener",
+    "description": "Allow clearance for both wings to turn through a full circle.",
+    "file": "product/wing-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/phillips-truss-screw": {
+    "title": "Phillips Truss Head Machine Screws | Near Fastener",
+    "description": "Check the wide head diameter and clearance above the panel.",
+    "file": "product/phillips-truss-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/flanged-button-screw": {
+    "title": "Flanged Button Head Socket Screws | Near Fastener",
+    "description": "Check the integral flange diameter and hex key access.",
+    "file": "product/flanged-button-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/pan-head-drilling-screw": {
+    "title": "Phillips Pan Head Self-Drilling Screws | Near Fastener",
+    "description": "Specify sheet material and total thickness to select the drill point.",
+    "file": "product/pan-head-drilling-screw.html",
+    "catalogGenerated": true
+  },
+  "/product/internal-tooth-washer": {
+    "title": "Internal Tooth Lock Washers | Near Fastener",
+    "description": "Check the clearance at the inward teeth and permitted surface marks.",
+    "file": "product/internal-tooth-washer.html",
+    "catalogGenerated": true
+  },
+  "/product/wave-washer": {
+    "title": "Wave Spring Washers | Near Fastener",
+    "description": "Specify free height and required load at the installed height.",
+    "file": "product/wave-washer.html",
     "catalogGenerated": true
   }
 }
